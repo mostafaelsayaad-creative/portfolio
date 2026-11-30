@@ -262,3 +262,44 @@ html[lang=ar] .clip-meta{letter-spacing:0;font-family:var(--f-body);font-size:13
 .feat .ctas{margin-top:24px}
 .sv-title{font-size:clamp(26px,3vw,40px);margin:clamp(64px,8vw,110px) 0 24px}
 @media(max-width:900px){.feat{grid-template-columns:1fr}.feat.flip .feat-media{order:0}}
+
+/* Ten Thousand Drinks to Revenge: branded micro-drama, in the series' teal, brass and cream */
+.tdx{position:relative;overflow:hidden;background:#0D1716;isolation:isolate}
+.tdx-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.22;z-index:-2}
+.tdx::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,var(--ink) 0%,rgba(13,23,22,.6) 22%,rgba(13,23,22,.85) 75%,var(--ink) 100%)}
+.tdx .eyebrow{color:#C9A15B}
+.tdx-new{background:#C9A15B;color:#0D1716;border-radius:4px;padding:2px 7px;font-weight:700}
+.tdx-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.tdx-h{font:600 clamp(48px,6.6vw,104px)/.92 "Cormorant Garamond",Georgia,serif;letter-spacing:-.01em;color:#F4ECDF;margin-top:16px;max-width:11ch}
+html[lang=ar] .tdx-h{font-family:var(--f-display);font-weight:700;line-height:1.1}
+.tdx-tag{font:italic 500 clamp(20px,2.1vw,28px) "Cormorant Garamond",Georgia,serif;color:#D8B46E;margin-top:14px}
+html[lang=ar] .tdx-tag{font-style:normal;font-family:var(--f-body)}
+.tdx-p{color:#D7D0C3;font-size:17px;max-width:52ch;margin-top:18px}
+.tdx-jar{display:flex;align-items:flex-end;gap:18px;margin-top:26px;padding:16px 20px;border:1px solid rgba(201,161,91,.25);border-radius:16px;background:rgba(13,23,22,.55);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);max-width:520px}
+.tdx-num{font:600 clamp(48px,5vw,72px)/.85 "Cormorant Garamond",Georgia,serif;color:#F4ECDF;font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1;min-width:5.2ch;direction:ltr}
+.tdx-of{display:grid;gap:8px;flex:1;padding-bottom:6px;font:500 11.5px var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:#A9B5B1}
+html[lang=ar] .tdx-of{letter-spacing:0;font-family:var(--f-body);font-size:13px}
+.tdx-fill{height:6px;border-radius:6px;background:rgba(244,236,223,.12);overflow:hidden}
+.tdx-fill b{display:block;height:100%;width:0;background:linear-gradient(90deg,#C9A15B,#E7CF9C)}
+.tdx .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn-brass{background:#C9A15B;color:#0D1716}
+.tdx-note{font:500 12px var(--f-mono);letter-spacing:.05em;color:#7F918D;margin-top:16px;max-width:60ch}
+html[lang=ar] .tdx-note{font-family:var(--f-body);letter-spacing:0;font-size:13px}
+.tdx-stage{position:relative;height:clamp(420px,46vw,640px)}
+.tdx-ph{position:absolute;top:50%;aspect-ratio:9/16;height:78%;border-radius:26px;overflow:hidden;border:8px solid #15201F;background:#15201F;padding:0;cursor:pointer;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px rgba(201,161,91,.22);transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.tdx-ph img,.tdx-ph video{width:100%;height:100%;object-fit:cover;display:block}
+.tdx-ph.c{left:50%;height:100%;z-index:2;transform:translate(-50%,-50%)}
+.tdx-ph.l{left:6%;transform:translateY(-50%) rotate(-7deg);filter:brightness(.8)}
+.tdx-ph.r{right:6%;transform:translateY(-50%) rotate(7deg);filter:brightness(.8)}
+.tdx-stage:hover .tdx-ph.l{transform:translate(-14px,-50%) rotate(-10deg)}
+.tdx-stage:hover .tdx-ph.r{transform:translate(14px,-50%) rotate(10deg)}
+.tdx-ph span{position:absolute;inset:auto 10px 12px;font:600 10.5px var(--f-mono);letter-spacing:.1em;color:#F4ECDF;text-shadow:0 1px 6px #000;text-transform:uppercase}
+.tdx-ph .rec{inset:12px auto auto 12px;display:flex;align-items:center;gap:7px;background:rgba(13,23,22,.6);border-radius:99px;padding:5px 9px;text-shadow:none}
+.tdx-ph .rec i{width:8px;height:8px;border-radius:50%;background:#B8262B;box-shadow:0 0 8px #B8262B;animation:tdxBlink 1.2s steps(1) infinite}
+@keyframes tdxBlink{50%{opacity:0}}
+.tdx-cans{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:clamp(40px,5vw,72px)}
+.tdx-cans figure{margin:0;border-radius:18px;padding:12px 12px 14px;background:var(--b);display:grid;gap:10px;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.tdx-cans figure:hover{transform:translateY(-6px) rotate(-1deg)}
+.tdx-cans img{width:100%;aspect-ratio:440/600;object-fit:cover;object-position:center 30%;border-radius:10px}
+.tdx-cans figcaption{font:600 22px/1 "Cormorant Garamond",Georgia,serif;color:#F4ECDF;text-align:center}
+@media(max-width:900px){.tdx-grid{grid-template-columns:1fr}.tdx-stage{order:-1;height:min(520px,120vw)}.tdx-cans{grid-template-columns:repeat(5,minmax(120px,1fr));overflow-x:auto;padding-bottom:10px}}

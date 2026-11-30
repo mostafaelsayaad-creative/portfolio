@@ -8,6 +8,16 @@
 
   var T = {
     en: {
+      tdNew: "New",
+      tdE: "Branded micro-drama · Product placement",
+      tdH: "Ten Thousand Drinks to Revenge",
+      tdTag: "Framed in one hour. Thirty days to pour her way back.",
+      tdP: "A ten-episode vertical drama set in Dubai, written so the brand drives the plot instead of interrupting it. Every can of Mai Dubai that Lucía opens drops a ring-pull in the jar, and the jar is the countdown.",
+      tdJar: "ring-pulls in the jar · target 10,000",
+      tdW1: "Watch episode 1",
+      tdW2: "Episode 2",
+      tdCase: "Full case and brand deck",
+      tdNote: "Spec branded series. Mai Dubai is the example brand, not a commissioned campaign.",
       navServices: "Services",
       navPress: "Press",
       prE: "In the press",
@@ -74,6 +84,16 @@
       close: 'Close', behance: 'See this project on Behance', film: 'Film', photo: 'Photo', lang: 'العربية'
     },
     ar: {
+      tdNew: "جديد",
+      tdE: "دراما قصيرة بعلامة تجارية · إدماج المنتج",
+      tdH: "عشرة آلاف مشروب نحو الانتقام",
+      tdTag: "لُفّقت لها التهمة في ساعة، وأمامها ثلاثون يوماً لتستعيد حياتها كوباً بعد كوب.",
+      tdP: "مسلسل عمودي من عشر حلقات تدور أحداثه في دبي، كُتب لتقود العلامة التجارية الحبكة بدل أن تقطعها. كل علبة «ماي دبي» تفتحها لوسيا تُسقط حلقتها في الجرة، والجرة هي العدّ التنازلي.",
+      tdJar: "حلقة علبة في الجرة · الهدف ١٠٬٠٠٠",
+      tdW1: "شاهد الحلقة الأولى",
+      tdW2: "الحلقة الثانية",
+      tdCase: "دراسة الحالة وعرض العلامة كاملين",
+      tdNote: "مسلسل مقترح بعلامة تجارية، و«ماي دبي» فيه مثال توضيحي، وليس حملة بتكليف من العلامة.",
       navServices: "الخدمات",
       navPress: "الصحافة",
       prE: "في الصحافة",
@@ -161,8 +181,8 @@
       en: ['Music videos', 'Songs written for brands and shot as full music videos: the Treva rap for Saudi homemakers, and Just One Tweak, which I wrote and directed.'],
       ar: ['الأغاني المصوّرة', 'أغانٍ تُكتب للعلامات وتُصوَّر فيديو كليب كاملًا، مثل أغنية الراب لتريفا في السعودية، وأغنية Just One Tweak التي كتبتها وأخرجتها.'] },
     { id: 'drama', kind: 'drama',
-      en: ['Micro-drama', 'Three original vertical series that I write and direct, made with AI. Each episode runs about a minute.'],
-      ar: ['الدراما القصيرة', 'ثلاثة مسلسلات عمودية أصلية أكتبها وأخرجها، مصنوعة بالذكاء الاصطناعي. مدة الحلقة نحو دقيقة.'] },
+      en: ['Micro-drama', 'Vertical series that I write and direct with AI: three originals, and one branded series built around product placement. Episodes run one to two minutes.'],
+      ar: ['الدراما القصيرة', 'مسلسلات عمودية أكتبها وأخرجها بالذكاء الاصطناعي: ثلاثة أصلية، ومسلسل رابع بعلامة تجارية مبني على إدماج المنتج. مدة الحلقة من دقيقة إلى دقيقتين.'] },
     { id: 'social', kind: 'tall',
       en: ['Short formats', 'Reels, TikToks and daily event coverage. At Dubai Mallathon my team filmed six malls and delivered new content every day.'],
       ar: ['المحتوى القصير', 'ريلز وتيك توك وتغطيات يومية للفعاليات. في دبي مولاثون صوّر فريقي في ستة مولات وسلّم محتوى جديدًا كل يوم.'] },
@@ -381,7 +401,7 @@
 
   /* ---------- section tabs ---------- */
   var TABS = [
-    ['work', 'Selected work', 'أعمال مختارة'], ['press', 'Press', 'الصحافة'], ['ai', 'AI Studio', 'استوديو الذكاء الاصطناعي'], '|',
+    ['work', 'Selected work', 'أعمال مختارة'], ['press', 'Press', 'الصحافة'], ['ai', 'AI Studio', 'استوديو الذكاء الاصطناعي'], ['branded', 'Branded drama', 'دراما العلامات'], '|',
     ['sec-tvc', 'TVCs', 'الإعلانات'], ['sec-music', 'Music videos', 'الأغاني المصوّرة'], ['sec-drama', 'Micro-drama', 'الدراما القصيرة'],
     ['sec-social', 'Short formats', 'المحتوى القصير'], ['sec-cgi', 'CGI', 'CGI'], ['sec-doc', 'Documentaries', 'الوثائقيات'],
     ['sec-photo', 'Photography', 'التصوير الفوتوغرافي'], '|',
@@ -426,6 +446,28 @@
     requestAnimationFrame(function () { spyQueued = false; spy(); });
   }, { passive: true });
   window.addEventListener('resize', spy);
+
+  /* ---------- branded drama: ring-pull counter and teaser ---------- */
+  (function () {
+    var sec = $('#branded'); if (!sec) return;
+    var num = $('#tdxNum'), fill = $('#tdxFill'), vid = $('#tdxVid'), done = false;
+    var fmtN = function (n) { return n < 10000 ? ('000' + n).slice(-4) : '10,000'; };
+    function count() {
+      if (done) return; done = true;
+      if (reduce) { num.textContent = fmtN(10000); fill.style.width = '100%'; return; }
+      var t0 = performance.now(), D = 2600;
+      (function step(now) { var k = Math.min(1, (now - t0) / D), e = 1 - Math.pow(1 - k, 3);
+        num.textContent = fmtN(Math.max(1, Math.round(e * 10000))); fill.style.width = (e * 100) + '%';
+        if (k < 1) requestAnimationFrame(step); })(t0);
+    }
+    if (!('IntersectionObserver' in window)) { count(); return; }
+    new IntersectionObserver(function (es, o) { es.forEach(function (en) { if (en.isIntersecting) { count(); o.disconnect(); } }); }, { threshold: 0.35 }).observe($('.tdx-jar', sec));
+    new IntersectionObserver(function (es) { es.forEach(function (en) {
+      if (reduce) return;
+      if (en.isIntersecting) { if (!vid.src) vid.src = vid.getAttribute('data-src'); var pr = vid.play(); if (pr && pr.catch) pr.catch(function () {}); }
+      else vid.pause();
+    }); }, { threshold: 0.3 }).observe(vid);
+  })();
 
   /* ---------- language ---------- */
   function applyText() {

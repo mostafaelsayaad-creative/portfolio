@@ -176,6 +176,8 @@ ai("sorbonne-abu-dhabi", "Sorbonne University Abu Dhabi", "Weaving Tomorrow", "a
    [("suadwomen", "Weaving Tomorrow"), ("suadasmr", ""), ("suadorient", "")], DIR)
 ai("icaur", "iCAUR", "Mission Complete", "ai", [("mission", "Mission Complete"), ("gameplay", ""), ("reev", ""), ("sf17", "")], DIR)
 ai("equestrian-heritage", "Equestrian heritage", "Heritage in Motion", "ai", [("horses", "Heritage in Motion"), ("hf0421", "")], DIR)
+ai("ten-thousand-drinks-to-revenge", "Ten Thousand Drinks to Revenge", "Branded micro-drama", "drama",
+   [("td-hook", "Teaser"), ("td-ep1", "Episode 1"), ("td-ep2", "Episode 2")], MADE + ["Spec branded series. Mai Dubai is the example brand, not a commissioned campaign."], line="Framed in one hour. Thirty days to pour her way back.")
 ai("six-seconds", "Six Seconds", "Original micro-drama", "drama",
    [("sixseconds", "Trailer")] + [(f"ss-ep{i}", f"Episode {i}") for i in range(1, 7)], MADE, line="Saving his brother means forgetting him.")
 ai("seven-lives", "Seven Lives", "Original micro-drama", "drama",

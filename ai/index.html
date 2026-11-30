@@ -266,6 +266,87 @@ html[lang="ar"] .slep h3{font:700 clamp(17px,1.6vw,22px) var(--f-display);letter
 @media(max-width:860px){.slgrid{grid-template-columns:1fr}.slgrid .slvid{order:-1}.sleps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:860px){.ssgrid{grid-template-columns:1fr}.sseps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:861px) and (max-width:1100px){.sseps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Ten Thousand Drinks to Revenge — branded micro-drama (teal, brass, cream) */
+.td{position:relative;overflow:hidden;background:#0D1716;color:#F4ECDF;padding-top:clamp(40px,5vw,72px)}
+.td .tdbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.2;z-index:0;pointer-events:none}
+.td::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,var(--ink) 0%,rgba(13,23,22,.62) 26%,rgba(13,23,22,.86) 70%,var(--ink) 100%)}
+.td>*{position:relative;z-index:1}
+.td .eyebrow{color:#C9A15B;display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap}
+.td .new{background:#C9A15B;color:#0D1716;border-radius:4px;padding:3px 8px;font-weight:700}
+.td .bb{background:transparent;border:1px solid rgba(201,161,91,.6);color:#E7CF9C;border-radius:4px;padding:2px 8px}
+.tdgrid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(28px,5vw,80px);align-items:center}
+.td h2{font:600 clamp(54px,7.6vw,120px)/.9 "Cormorant Garamond",Georgia,serif;letter-spacing:-.01em;margin-top:16px;color:#F4ECDF;max-width:11ch}
+html[lang="ar"] .td h2{font-family:var(--f-display);font-weight:700;line-height:1.1}
+.td .tagline{font:italic 500 clamp(22px,2.3vw,32px) "Cormorant Garamond",Georgia,serif;color:#D8B46E;margin-top:14px}
+html[lang="ar"] .td .tagline{font-style:normal;font-family:var(--f-body);font-weight:500}
+.td p.lead2{color:#D7D0C3;font-size:18px;max-width:56ch;margin-top:20px}
+.td .ostats b{color:#F4ECDF}.td .ostats span{color:#A9B5B1}
+.td .credits{border-top-color:rgba(201,161,91,.22)}.td .credits dt{color:#A9B5B1}
+.btn-brass{background:#C9A15B;color:#0D1716}.btn-brass:hover{background:#D8B46E}
+.tdnote{font:500 12px var(--f-mono);letter-spacing:.06em;color:#7F918D;margin-top:18px;max-width:60ch}
+html[lang="ar"] .tdnote{font-family:var(--f-body);letter-spacing:0;font-size:13px}
+/* the jar counter */
+.tdjar{display:flex;align-items:flex-end;gap:18px;margin-top:30px;padding:18px 20px;border:1px solid rgba(201,161,91,.25);border-radius:18px;background:rgba(13,23,22,.55);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);max-width:560px}
+.tdjar .num{font:600 clamp(54px,6vw,84px)/.85 "Cormorant Garamond",Georgia,serif;color:#F4ECDF;font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1;min-width:5.2ch}
+.tdjar .of{font:500 12px var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:#A9B5B1;display:grid;gap:8px;flex:1;padding-bottom:6px}
+html[lang="ar"] .tdjar .of{letter-spacing:0;font-family:var(--f-body);font-size:13px}
+.tdjar .fill{height:6px;border-radius:6px;background:rgba(244,236,223,.12);overflow:hidden}
+.tdjar .fill b{display:block;height:100%;width:0;background:linear-gradient(90deg,#C9A15B,#E7CF9C)}
+.tdjar .pull{width:34px;height:34px;flex:none;align-self:center;border:5px solid #C9A15B;border-radius:50%;position:relative}
+.tdjar .pull::after{content:"";position:absolute;left:50%;top:100%;width:12px;height:16px;margin-left:-6px;border:5px solid #C9A15B;border-top:0;border-radius:0 0 8px 8px}
+/* phone */
+.tdphone{position:relative;display:block;border-radius:34px;overflow:hidden;aspect-ratio:9/16;width:100%;max-width:390px;margin-inline:auto;background:#15201F;border:10px solid #15201F;box-shadow:0 40px 90px rgba(0,0,0,.55),0 0 0 1px rgba(201,161,91,.25);padding:0;cursor:pointer}
+.tdphone video{width:100%;height:100%;object-fit:cover}
+.tdphone .tc{position:absolute;top:14px;inset-inline-start:14px;font:600 11px var(--f-mono);letter-spacing:.12em;color:#F4ECDF;display:flex;align-items:center;gap:8px;background:rgba(13,23,22,.6);border-radius:99px;padding:6px 10px}
+.tdphone .tc i{width:9px;height:9px;border-radius:50%;background:#B8262B;box-shadow:0 0 8px #B8262B;animation:blink 1.2s steps(1) infinite}
+.tdphone .sub{position:absolute;left:8%;right:8%;bottom:9%;text-align:center;font:700 15px/1.3 var(--f-body);color:#fff;text-shadow:0 0 4px #000,0 0 2px #000}
+.tdphone .pl{position:absolute;bottom:22px;inset-inline-end:18px;width:46px;height:46px;border-radius:50%;background:#C9A15B;display:grid;place-items:center}
+.tdphone .pl svg{width:15px;height:15px;fill:#0D1716}
+/* episodes */
+.tdeps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.6vw,22px);margin-top:clamp(48px,6vw,88px)}
+.tdep{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid rgba(201,161,91,.22);padding:0;background:#15201F;cursor:pointer;color:inherit;text-align:start;font:inherit}
+.tdep img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.tdep:hover img{transform:scale(1.05)}
+.tdep .m{position:absolute;inset:auto 0 0 0;padding:80px 18px 18px;display:grid;gap:6px;background:linear-gradient(0deg,rgba(13,23,22,.97) 35%,rgba(13,23,22,0))}
+.tdep .n{font:600 11px var(--f-mono);letter-spacing:.12em;color:#C9A15B}
+html[lang="ar"] .tdep .n{letter-spacing:0;font-family:var(--f-body)}
+.tdep h3{font:600 clamp(24px,2.2vw,34px)/1.02 "Cormorant Garamond",Georgia,serif;color:#F4ECDF}
+html[lang="ar"] .tdep h3{font-family:var(--f-display);font-weight:700}
+.tdep .s{font-size:13px;color:#C9C2B5}
+.tdep .pl{position:absolute;top:14px;inset-inline-start:14px;width:40px;height:40px;border-radius:50%;background:rgba(13,23,22,.6);border:1px solid rgba(201,161,91,.5);display:grid;place-items:center;transition:background .3s}
+.tdep:hover .pl{background:#C9A15B}
+.tdep .pl svg{width:14px;height:14px;fill:#F4ECDF}
+.tdep.soon{cursor:default}
+.tdep.soon .lock{position:absolute;top:14px;inset-inline-start:14px;font:600 10.5px var(--f-mono);letter-spacing:.12em;color:#0D1716;background:#D8B46E;border-radius:99px;padding:5px 9px}
+html[lang="ar"] .tdep.soon .lock{letter-spacing:0;font-family:var(--f-body)}
+/* moments rail */
+.tdh{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 40px;margin:clamp(64px,8vw,110px) 0 28px}
+.tdh h3{font:600 clamp(32px,4.2vw,56px)/1 "Cormorant Garamond",Georgia,serif;color:#F4ECDF;max-width:18ch}
+html[lang="ar"] .tdh h3{font-family:var(--f-display);font-weight:700;line-height:1.2}
+.tdh p{color:#A9B5B1;max-width:46ch;font-size:16px}
+.tdrail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,1fr);gap:0;overflow-x:auto;padding-bottom:16px;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:rgba(201,161,91,.3) transparent}
+.tdm{scroll-snap-align:start;position:relative;padding:34px 22px 6px 0;border-top:2px solid rgba(201,161,91,.25)}
+.tdm::before{content:"";position:absolute;top:-10px;inset-inline-start:0;width:18px;height:18px;border-radius:50%;background:#0D1716;border:5px solid var(--c,#C9A15B);box-sizing:border-box}
+.tdm .e{font:600 11px var(--f-mono);letter-spacing:.12em;color:var(--c,#C9A15B)}
+html[lang="ar"] .tdm .e{letter-spacing:0;font-family:var(--f-body)}
+.tdm h4{font:600 26px/1.05 "Cormorant Garamond",Georgia,serif;color:#F4ECDF;margin:8px 0 8px}
+html[lang="ar"] .tdm h4{font-family:var(--f-display);font-weight:700;font-size:21px}
+.tdm p{font-size:14px;color:#C9C2B5;line-height:1.5}
+.tdm .out{display:inline-block;margin-top:10px;font:600 10px var(--f-mono);letter-spacing:.1em;color:#0D1716;background:#C9A15B;border-radius:99px;padding:3px 8px}
+/* cans */
+.tdcans{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.tdcan{border-radius:20px;padding:18px 16px 20px;display:grid;gap:8px;align-content:start;background:var(--b);color:#F4ECDF;text-align:center;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.tdcan:hover{transform:translateY(-6px) rotate(-1deg)}
+.tdcan img{width:100%;aspect-ratio:440/760;object-fit:cover;border-radius:12px}
+.tdcan b{font:600 26px/1 "Cormorant Garamond",Georgia,serif;margin-top:6px}
+.tdcan span{font:500 11px var(--f-mono);letter-spacing:.1em;text-transform:uppercase;opacity:.85}
+html[lang="ar"] .tdcan span{letter-spacing:0;font-family:var(--f-body);font-size:12.5px}
+.tdcan em{font-style:normal;justify-self:center;background:#F4ECDF;color:#0D1716;border-radius:99px;padding:4px 10px;font:600 11px var(--f-mono);letter-spacing:.04em;margin-top:4px}
+html[lang="ar"] .tdcan em{font-family:var(--f-body);letter-spacing:0}
+.tdcan.dark{color:#0D1716}
+@media(max-width:860px){.tdgrid{grid-template-columns:1fr}.tdgrid .tdphone{order:-1;max-width:330px}.tdeps{grid-template-columns:repeat(2,minmax(0,1fr))}.tdcans{grid-template-columns:repeat(2,minmax(0,1fr))}.tdcans .tdcan:last-child{grid-column:span 2;max-width:50%;justify-self:center}}
+
 /* deck viewer */
 .dk{position:fixed;inset:0;z-index:110;background:#05060C;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:10px;padding:calc(env(safe-area-inset-top,0px) + 14px) var(--gutR) calc(env(safe-area-inset-bottom,0px) + 14px) var(--gut)}
 .dk[hidden]{display:none!important}
@@ -560,6 +641,7 @@ html[lang="ar"] .msvc li{font-family:var(--f-body)}
       <a href="../" data-t="nFilms">Film work</a>
       <a href="#about" data-t="nAbout">About</a>
       <a href="#work" data-t="nWork">Work</a>
+      <a href="#tenthousand" data-t="nTd">Branded drama</a>
       <a href="#sixseconds" data-t="nSeries">Six Seconds</a>
       <a href="#services" data-t="nServices">Services</a>
       <a href="#process" data-t="nProcess">Process</a>
@@ -623,6 +705,54 @@ html[lang="ar"] .msvc li{font-family:var(--f-body)}
       <p class="sub" data-t="wSub">Hover a film to read the line that started it. Click to watch with sound.</p>
     </div>
     <div class="films" id="films"></div>
+  </div>
+</section>
+
+<section id="tenthousand" class="td">
+  <img class="tdbg" src="i/td-keyart.jpg" alt="" loading="lazy" decoding="async">
+  <div class="wrap tdgrid">
+    <div>
+      <span class="eyebrow"><span class="new" data-t="ssNew">NEW</span><span data-t="tdEye">Branded micro-drama</span><span class="bb" data-t="tdPP">Product placement</span></span>
+      <h2 data-t="tdH">Ten Thousand Drinks to Revenge</h2>
+      <p class="tagline" data-t="tdTag">Framed in one hour. Thirty days to pour her way back.</p>
+      <p class="lead2" data-t="tdP">A Dubai revenge drama in ten vertical episodes, written to show how a brand can live inside the plot. Lucía, the city’s best mixologist, is framed and fired. Her way back runs through a canal café and a case of Mai Dubai that nobody had opened. Every can she cracks drops a ring-pull in the jar, and ten thousand by midnight on Day 30 saves the café and her visa.</p>
+      <div class="tdjar" aria-live="off">
+        <span class="pull" aria-hidden="true"></span>
+        <span class="num" id="tdNum">0001</span>
+        <span class="of"><span data-t="tdJar">ring-pulls in the jar · target 10,000</span><span class="fill"><b id="tdFill"></b></span></span>
+      </div>
+      <div class="ostats">
+        <div><b>10</b><span data-t="ss1">episodes</span></div>
+        <div><b dir="ltr">~2 min</b><span data-t="st2">per episode</span></div>
+        <div><b>2</b><span data-t="tdOut">episodes out now</span></div>
+        <div><b>5</b><span data-t="tdFl">flavours in the story</span></div>
+      </div>
+      <dl class="credits">
+        <div><dt data-t="c1t">Role</dt><dd data-t="c1">Creator · Writer · Director · AI Artist</dd></div>
+        <div><dt data-t="c2t">Status</dt><dd data-t="tdC2">2 episodes produced · all 10 written</dd></div>
+      </dl>
+      <div class="ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:28px">
+        <button class="btn btn-brass" type="button" id="tdWatch" data-t="slCta">Watch episode 1</button>
+        <button class="btn btn-ghost" type="button" id="tdDeck" data-t="tdDeckB">Open the brand deck</button>
+      </div>
+      <p class="tdnote" data-t="tdNote">Spec branded series. Mai Dubai is the example brand; this is not a commissioned campaign.</p>
+    </div>
+    <button class="tdphone" id="tdBtn" type="button" aria-label="Watch Ten Thousand Drinks to Revenge, episode 1">
+      <video id="tdVid" src="m/td-hook.mp4" poster="p/td-hook.jpg" muted loop playsinline preload="none"></video>
+      <span class="tc" aria-hidden="true"><i></i>DAY 30 · 11:58 PM</span>
+      <span class="pl" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M3 1l10 6-10 6z"/></svg></span>
+    </button>
+  </div>
+  <div class="wrap">
+    <div class="tdeps" id="tdEps"></div>
+    <div class="tdh"><h3 data-t="tdMh">One Mai Dubai moment in every episode</h3><p data-t="tdMp">The product never interrupts the story. It gets discovered, tasted, counted and poured, and each time the plot needs it.</p></div>
+    <div class="tdrail" id="tdRail"></div>
+    <div class="tdh"><h3 data-t="tdCh">Five cans, five signature drinks</h3><p data-t="tdCp">Each flavour becomes a drink on Joe’s menu, and every claim is read straight off the can.</p></div>
+    <div class="tdcans" id="tdCans"></div>
+    <div class="peek">
+      <span class="eyebrow" data-t="peek">Inside the deck · tap any page</span>
+      <div class="peekrow" id="tdPeek"></div>
+    </div>
   </div>
 </section>
 
@@ -869,7 +999,7 @@ var U=function(p){return p};
 (function(R,MOB){
 const HOST=R.body||R;if(MOB)HOST.classList.add("mob");
 const T={
-en:{nAbout:"About",aEye:"About",aHi1:"Hi, I’m",aHi2:"Mostafa",aRole:"Creative Producer & AI Creative Director",a1:"For over 14 years, I’ve been turning ideas into campaigns, films, and branded stories and making sense of briefs that start with “we want something different.”",a2:"I work with brands and agencies to shape concepts, lead creative production, and bring ambitious ideas to life. AI is a big part of how I create, but the story always comes first.",a3:"I also help companies turn their capabilities into compelling pitches, presentations, and creative proposals, giving business development teams a clear story to sell, backed by a vision for how it can actually be made.",a4a:"Based in Dubai.",a4b:"I take the work seriously.",a4c:"Myself, a little less.",aCta:"Work with me",
+en:{nTd:"Branded drama",tdEye:"Branded micro-drama",tdPP:"Product placement",tdH:"Ten Thousand Drinks to Revenge",tdTag:"Framed in one hour. Thirty days to pour her way back.",tdP:"A Dubai revenge drama in ten vertical episodes, written to show how a brand can live inside the plot. Lucía, the city’s best mixologist, is framed and fired. Her way back runs through a canal café and a case of Mai Dubai that nobody had opened. Every can she cracks drops a ring-pull in the jar, and ten thousand by midnight on Day 30 saves the café and her visa.",tdJar:"ring-pulls in the jar · target 10,000",tdOut:"episodes out now",tdFl:"flavours in the story",tdC2:"2 episodes produced · all 10 written",tdDeckB:"Open the brand deck",tdNote:"Spec branded series. Mai Dubai is the example brand; this is not a commissioned campaign.",tdMh:"One Mai Dubai moment in every episode",tdMp:"The product never interrupts the story. It gets discovered, tasted, counted and poured, and each time the plot needs it.",tdCh:"Five cans, five signature drinks",tdCp:"Each flavour becomes a drink on Joe’s menu, and every claim is read straight off the can.",tdSoon:"Written",nAbout:"About",aEye:"About",aHi1:"Hi, I’m",aHi2:"Mostafa",aRole:"Creative Producer & AI Creative Director",a1:"For over 14 years, I’ve been turning ideas into campaigns, films, and branded stories and making sense of briefs that start with “we want something different.”",a2:"I work with brands and agencies to shape concepts, lead creative production, and bring ambitious ideas to life. AI is a big part of how I create, but the story always comes first.",a3:"I also help companies turn their capabilities into compelling pitches, presentations, and creative proposals, giving business development teams a clear story to sell, backed by a vision for how it can actually be made.",a4a:"Based in Dubai.",a4b:"I take the work seriously.",a4c:"Myself, a little less.",aCta:"Work with me",
 brand:"Mostafa Elsayaad",role:"Creative Producer & AI Creative Director",nWork:"Work",nServices:"Services",nProcess:"Process",nPackages:"Packages",nFilms:"Film work",nCta:"Start a project",
 h1a:"Ideas that",h1b:"render.",lede:"I take a brand from one sentence to finished films, key visuals and pitch decks, with fourteen years of real production behind every frame.",
 cta1:"See the work",cta2:"Brief me in one line",f1:"years in production",f2:"AI films & visuals",f3:"markets: UAE · KSA · Egypt",f4:"native creative",
@@ -891,7 +1021,7 @@ oBrief:"Your brief",oCopy:"Copy brief",oMail:"Open in email",oWa:"Send on WhatsA
 foot1:"Mostafa Elsayaad · Creative Producer & AI Creative Director · Dubai, UAE",foot2:"All work shown was created with AI under my direction for the brands named.",
 all:"All",copied:"Brief copied",copyFail:"Select the text and copy it",langBtn:"العربية",watch:"Watch",
 briefHead:"NEW BRIEF",bLine:"Idea",bNeed:"Needs",bWhen:"Timeline",bCo:"Brand",bFrom:"From",tbd:"to discuss"},
-ar:{nAbout:"من أنا",aEye:"من أنا",aHi1:"أهلاً، أنا",aHi2:"مصطفى",aRole:"منتج إبداعي ومخرج إبداعي بالذكاء الاصطناعي",a1:"منذ أكثر من أربعة عشر عاماً وأنا أحوّل الأفكار إلى حملات وأفلام وقصص للعلامات التجارية، وأفكّ شيفرة الموجزات التي تبدأ بعبارة «نريد شيئاً مختلفاً».",a2:"أعمل مع العلامات التجارية والوكالات على صياغة الأفكار وقيادة الإنتاج الإبداعي وتحويل الطموحات الكبيرة إلى أعمال حقيقية. الذكاء الاصطناعي جزء أساسي من طريقتي في الإبداع، لكن القصة تأتي دائماً أولاً.",a3:"وأساعد الشركات أيضاً على تحويل قدراتها إلى عروض منافسة وعروض تقديمية ومقترحات إبداعية مقنعة، تمنح فرق تطوير الأعمال قصة واضحة تبيعها، ورؤية عملية لكيفية تنفيذها فعلاً.",a4a:"مقيم في دبي.",a4b:"آخذ العمل بجدية.",a4c:"ونفسي… أقل قليلاً.",aCta:"لنعمل معاً",
+ar:{nTd:"دراما العلامات",tdEye:"دراما قصيرة بعلامة تجارية",tdPP:"إدماج المنتج",tdH:"عشرة آلاف مشروب نحو الانتقام",tdTag:"لُفّقت لها التهمة في ساعة، وأمامها ثلاثون يوماً لتستعيد حياتها كوباً بعد كوب.",tdP:"دراما انتقام في دبي من عشر حلقات عمودية، كُتبت لتُظهر كيف تعيش العلامة التجارية داخل الحبكة. لوسيا، أمهر صانعة مشروبات في المدينة، تُلفَّق لها تهمة وتُطرد. طريق عودتها يمرّ بمقهى على القناة وصندوق من «ماي دبي» لم يفتحه أحد. كل علبة تفتحها تُسقط حلقتها في الجرة، وعشرة آلاف حلقة قبل منتصف ليل اليوم الثلاثين تنقذ المقهى وتأشيرتها.",tdJar:"حلقة علبة في الجرة · الهدف ١٠٬٠٠٠",tdOut:"حلقتان متاحتان الآن",tdFl:"نكهات داخل القصة",tdC2:"حلقتان منتجتان · الحلقات العشر مكتوبة",tdDeckB:"افتح عرض العلامة التجارية",tdNote:"مسلسل مقترح بعلامة تجارية، و«ماي دبي» فيه مثال توضيحي، وليس حملة بتكليف من العلامة.",tdMh:"لحظة لـ«ماي دبي» في كل حلقة",tdMp:"المنتج لا يقطع القصة أبداً. يُكتشَف ويُتذوَّق ويُعَدّ ويُسكب، والحبكة تحتاجه في كل مرة.",tdCh:"خمس علب، خمسة مشروبات مميّزة",tdCp:"كل نكهة تتحوّل إلى مشروب في قائمة مقهى جو، وكل معلومة مقروءة كما هي على العلبة.",tdSoon:"مكتوبة",nAbout:"من أنا",aEye:"من أنا",aHi1:"أهلاً، أنا",aHi2:"مصطفى",aRole:"منتج إبداعي ومخرج إبداعي بالذكاء الاصطناعي",a1:"منذ أكثر من أربعة عشر عاماً وأنا أحوّل الأفكار إلى حملات وأفلام وقصص للعلامات التجارية، وأفكّ شيفرة الموجزات التي تبدأ بعبارة «نريد شيئاً مختلفاً».",a2:"أعمل مع العلامات التجارية والوكالات على صياغة الأفكار وقيادة الإنتاج الإبداعي وتحويل الطموحات الكبيرة إلى أعمال حقيقية. الذكاء الاصطناعي جزء أساسي من طريقتي في الإبداع، لكن القصة تأتي دائماً أولاً.",a3:"وأساعد الشركات أيضاً على تحويل قدراتها إلى عروض منافسة وعروض تقديمية ومقترحات إبداعية مقنعة، تمنح فرق تطوير الأعمال قصة واضحة تبيعها، ورؤية عملية لكيفية تنفيذها فعلاً.",a4a:"مقيم في دبي.",a4b:"آخذ العمل بجدية.",a4c:"ونفسي… أقل قليلاً.",aCta:"لنعمل معاً",
 brand:"مصطفى الصياد",role:"منتج إبداعي ومخرج إبداعي بالذكاء الاصطناعي",nWork:"الأعمال",nServices:"الخدمات",nProcess:"المنهج",nPackages:"الباقات",nFilms:"أعمال الإنتاج",nCta:"ابدأ مشروعك",
 h1a:"أفكارٌ",h1b:"تتحوّل إلى صورة.",lede:"آخذ علامتك التجارية من جملة واحدة إلى أفلام مكتملة وصور رئيسية وعروض تقديمية، ومعي أربعة عشر عاماً من الإنتاج الحقيقي خلف كل لقطة.",
 cta1:"شاهد الأعمال",cta2:"أرسل فكرتك في سطر",f1:"عاماً في الإنتاج",f2:"فيلماً وتصميماً بالذكاء الاصطناعي",f3:"أسواق: الإمارات · السعودية · مصر",f4:"إبداع بلغتين",
@@ -924,6 +1054,29 @@ const SIX=[
 let lang="en";
 try{const s=localStorage.getItem("me-lang");if(s==="ar"||s==="en")lang=s}catch(e){}
 
+const TD=[
+ {id:"td-ep1",n:{en:"Episode 01 · 2:12",ar:"الحلقة ٠١ · ٢:١٢"},client:{en:"Ten Thousand Drinks to Revenge · Episode 01",ar:"عشرة آلاف مشروب نحو الانتقام · الحلقة ٠١"},title:{en:"Framed",ar:"التلفيق"},seed:{en:"A red light on the terrace blinks off. “Who’s out there?”",ar:"ضوء أحمر ينطفئ على السطح. «مَن هناك؟»"}},
+ {id:"td-ep2",n:{en:"Episode 02 · 1:53",ar:"الحلقة ٠٢ · ١:٥٣"},client:{en:"Ten Thousand Drinks to Revenge · Episode 02",ar:"عشرة آلاف مشروب نحو الانتقام · الحلقة ٠٢"},title:{en:"The Discovery",ar:"الاكتشاف"},seed:{en:"Joe’s son calls Adrian: “He’s smiling.”",ar:"ابن جو يتصل بأدريان: «إنه يبتسم.»"}}];
+const TDSOON=[
+ {img:"p/td-ep3.jpg",n:{en:"Episode 03",ar:"الحلقة ٠٣"},title:{en:"The Mood Menu",ar:"قائمة المزاج"},s:{en:"“Pick the one you’d be today.”",ar:"«اختر التي تشبهك اليوم.»"}},
+ {img:"p/td-ep4.jpg",n:{en:"Episode 04",ar:"الحلقة ٠٤"},title:{en:"Copycat",ar:"المقلِّدون"},s:{en:"One sip turns a paid takedown into a confession.",ar:"رشفة واحدة تحوّل هجوماً مدفوعاً إلى اعتراف."}}];
+const TDM=[
+ ["01",{en:"The Crack",ar:"الطَّقّة"},{en:"Flash-forward to Day 30 at Joe’s. A Tonic Water can opens and the room goes quiet.",ar:"قفزة إلى اليوم الثلاثين في مقهى جو. علبة «تونيك» تُفتح فيصمت المكان."},"#C9A15B",1],
+ ["02",{en:"The Discovery",ar:"الاكتشاف"},{en:"Maria’s case. Lucía tastes Orange Passionfruit and reads the label twice.",ar:"صندوق ماريا. لوسيا تتذوّق البرتقال وفاكهة الآلام وتقرأ الملصق مرتين."},"#C9782A",1],
+ ["03",{en:"The Choice",ar:"الاختيار"},{en:"Five cans on the counter: “Pick the one you’d be today.”",ar:"خمس علب على الطاولة: «اختر التي تشبهك اليوم.»"},"#3E8C82",0],
+ ["04",{en:"Ruby Cloud",ar:"روبي كلاود"},{en:"Watermelon Raspberry turns a paid takedown into a live confession.",ar:"البطيخ وتوت العليق يحوّل هجوماً مدفوعاً إلى اعتراف على الهواء."},"#C2384F",0],
+ ["05",{en:"The Tab",ar:"العدّ"},{en:"Every ring-pull goes in the jar, and the count clears her name.",ar:"كل حلقة علبة تدخل الجرة، والعدّ يبرّئ اسمها."},"#9AAAA7",0],
+ ["06",{en:"Canal Breeze",ar:"نسيم القناة"},{en:"500 drinks with no machine. The canal brings ice and cold cans.",ar:"خمسمئة مشروب بلا آلة، والجيران يأتون بالثلج والعلب الباردة."},"#6FA3AC",0],
+ ["07",{en:"The Clock",ar:"الساعة"},{en:"The jar passes 8,300 as the evidence lands.",ar:"الجرة تتجاوز ٨٬٣٠٠ مع وصول الدليل."},"#3E8C82",0],
+ ["08",{en:"The Listen",ar:"الإصغاء"},{en:"Struck off the guest list in the café she saved, she keeps opening cans.",ar:"شُطب اسمها من قائمة الضيوف في المقهى الذي أنقذته، فتواصل فتح العلب."},"#8A6BA0",0],
+ ["09",{en:"The Shatter",ar:"التحطّم"},{en:"9,999 ring-pulls across the floor. The hook, seen from the other side.",ar:"٩٬٩٩٩ حلقة على الأرض. المشهد الافتتاحي من الجهة الأخرى."},"#C2384F",0],
+ ["10",{en:"The Second Pour",ar:"السكبة الثانية"},{en:"Opened at 11:58, poured at midnight. Drink number 10,000.",ar:"فُتحت عند ١١:٥٨ وسُكبت عند منتصف الليل. المشروب رقم ١٠٬٠٠٠."},"#C9A15B",0]];
+const TDCANS=[
+ ["orange","Sunrise Brew",{en:"Orange Passionfruit",ar:"برتقال وفاكهة الآلام"},{en:"0 sugar · 0 calories",ar:"0 سكر · 0 سعرات"},"#A8682A",0],
+ ["watermelon","Ruby Cloud",{en:"Watermelon Raspberry",ar:"بطيخ وتوت العليق"},{en:"0 sugar · 0 calories",ar:"0 سكر · 0 سعرات"},"#9E2F3E",0],
+ ["figs","The Truce",{en:"Figs",ar:"تين"},{en:"Sweetened with date juice",ar:"مُحلّى بعصير التمر"},"#4A3A57",0],
+ ["sparkling","Canal Breeze",{en:"Sparkling Water",ar:"مياه فوّارة"},{en:"Zero sodium",ar:"خالٍ من الصوديوم"},"#1E4A45",0],
+ ["tonic","The Second Pour",{en:"Tonic Water",ar:"مياه تونيك"},{en:"Low sodium",ar:"منخفض الصوديوم"},"#C9A15B",1]];
 const SEVEN=[
  {id:"sl-ep1",n:{en:"Episode 01 · 1:39",ar:"الحلقة ٠١ · ١:٣٩"},client:{en:"Seven Lives · Episode 01",ar:"سبع أرواح · الحلقة ٠١"},title:{en:"The Signature",ar:"التوقيع"},seed:{en:"“The sidewalk you left me on… is still warm.”",ar:"«الرصيف الذي تركتِني عليه… ما زال دافئاً.»"}},
  {id:"sl-ep2",n:{en:"Episode 02 · 1:01",ar:"الحلقة ٠٢ · ١:٠١"},client:{en:"Seven Lives · Episode 02",ar:"سبع أرواح · الحلقة ٠٢"},title:{en:"The FDR",ar:"طريق FDR"},seed:{en:"“Sorry, partner. Nobody’s going to know who you are.”",ar:"«آسف يا شريكي. لن يعرف أحد من تكون.»"}},
@@ -1072,6 +1225,9 @@ function render(){
   $("#lang").textContent=T[lang].langBtn;
   const b=BRANDS.map(x=>`<span>${esc(x)}<em>✦</em></span>`).join("");$("#marq").innerHTML=b+b;
   const sb=T[lang].ssBand.map(x=>`<span>${esc(x)}</span>`).join("");$("#ssRow").innerHTML=sb+sb+sb+sb;
+  $("#tdEps").innerHTML=TD.map((e,i)=>`<button class="tdep" type="button" data-i="${i}" aria-label="${esc(L(e.client))}: ${esc(L(e.title))}"><img src="p/${e.id}.jpg" alt="" loading="lazy"><span class="pl">${playSVG}</span><span class="m"><span class="n">${esc(L(e.n))}</span><h3>${esc(L(e.title))}</h3><span class="s">${esc(L(e.seed))}</span></span></button>`).join("")+TDSOON.map(e=>`<div class="tdep soon"><img src="${e.img}" alt="" loading="lazy"><span class="lock">${esc(T[lang].tdSoon)}</span><span class="m"><span class="n">${esc(L(e.n))}</span><h3>${esc(L(e.title))}</h3><span class="s">${esc(L(e.s))}</span></span></div>`).join("");
+  $("#tdRail").innerHTML=TDM.map(([n,t,x,c,out])=>`<div class="tdm" style="--c:${c}"><span class="e">EP ${n}</span><h4>${esc(L(t))}</h4><p>${esc(L(x))}</p>${out?`<span class="out">${lang==="ar"?"متاحة":"OUT NOW"}</span>`:""}</div>`).join("");
+  $("#tdCans").innerHTML=TDCANS.map(([k,d,f,c,b,dk])=>`<div class="tdcan${dk?" dark":""}" style="--b:${b}"><img src="i/td-can-${k}.jpg" alt="Mai Dubai ${esc(f.en)} can" loading="lazy"><b>${esc(d)}</b><span>${esc(L(f))}</span><em>${esc(L(c))}</em></div>`).join("");
   $("#slEps").innerHTML=SEVEN.map((e,i)=>`<button class="slep" type="button" data-i="${i}" aria-label="${esc(L(e.client))}: ${esc(L(e.title))}"><img src="p/${e.id}.jpg" alt="" loading="lazy"><span class="pl">${playSVG}</span><span class="m"><span class="n">${esc(L(e.n))}</span><h3>${esc(L(e.title))}</h3></span></button>`).join("");
   $("#ssEps").innerHTML=SIX.map((e,i)=>`<button class="ssep" type="button" data-i="${i}" aria-label="${esc(L(e.client))}: ${esc(L(e.title))}"><img src="p/${e.id}.jpg" alt="" loading="lazy"><span class="pl">${playSVG}</span><span class="m"><span class="n">${esc(L(e.n))}</span><h3>${esc(L(e.title))}</h3></span></button>`).join("");
   $("#films").innerHTML=FILMS.map((f,i)=>`<button class="film ${f.cls}" type="button" data-i="${i}" data-kind="film"><img src="p/${f.id}.jpg" alt="" loading="lazy"><video data-src="m/${f.id}.mp4" muted loop playsinline preload="none"></video><span class="shade"></span><span class="play">${playSVG}</span><span class="dur">${f.dur}</span><span class="meta"><span class="client">${esc(L(f.client))}</span><h3>${esc(L(f.title))}</h3><span class="seed">${esc(L(f.seed))}</span></span></button>`).join("");
@@ -1110,7 +1266,7 @@ let mio=null;
 /* lightbox */
 let lbList=[],lbI=0;
 function openLB(kind,i){
-  lbList=kind==="film"?FILMS:kind==="reel"?REELS.filter(r=>cat==="all"||r.cat===cat):kind==="six"?SIX:kind==="seven"?SEVEN:[{id:"onewish",client:{en:"Original micro-drama · Trailer",ar:"دراما مصغّرة أصلية · الإعلان"},title:{en:"One Wish Before Dawn",ar:"أمنية قبل الفجر"},seed:{en:"One night. One wish. One love that costs a life.",ar:"ليلة واحدة. أمنية واحدة. وحبٌّ ثمنه حياة."}}];
+  lbList=kind==="film"?FILMS:kind==="reel"?REELS.filter(r=>cat==="all"||r.cat===cat):kind==="six"?SIX:kind==="seven"?SEVEN:kind==="td"?TD:[{id:"onewish",client:{en:"Original micro-drama · Trailer",ar:"دراما مصغّرة أصلية · الإعلان"},title:{en:"One Wish Before Dawn",ar:"أمنية قبل الفجر"},seed:{en:"One night. One wish. One love that costs a life.",ar:"ليلة واحدة. أمنية واحدة. وحبٌّ ثمنه حياة."}}];
   if(kind==="reel"){const id=REELS[i].id;i=lbList.findIndex(r=>r.id===id)}
   lbI=i;$("#lb").hidden=false;document.body.style.overflow="hidden";showLB();$("#lbX").focus();
 }
@@ -1165,6 +1321,18 @@ $("#slBtn").onclick=$("#slWatch").onclick=()=>{slV.pause();openLB("seven",0)};
 $("#slEps").addEventListener("click",e=>{const b=e.target.closest(".slep");if(b){slV.pause();openLB("seven",+b.dataset.i)}});
 
 
+/* Ten Thousand Drinks to Revenge */
+const tdV=$("#tdVid");
+const tdIO=new IntersectionObserver(es=>es.forEach(en=>{if(reduce)return;if(en.isIntersecting){tdV.play().catch(()=>{})}else tdV.pause()}),{threshold:.3});tdIO.observe(tdV);
+$("#tdBtn").onclick=$("#tdWatch").onclick=()=>{tdV.pause();openLB("td",0)};
+$("#tdEps").addEventListener("click",e=>{const b=e.target.closest(".tdep:not(.soon)");if(b){tdV.pause();openLB("td",+b.dataset.i)}});
+(function(){const num=$("#tdNum"),fill=$("#tdFill"),sec=$("#tenthousand");let done=false;
+  const fmt=n=>n<10000?String(n).padStart(4,"0"):"10,000";
+  const run=()=>{if(done)return;done=true;if(reduce){num.textContent=fmt(10000);fill.style.width="100%";return}
+    const t0=performance.now(),D=2600;const step=t=>{const k=Math.min(1,(t-t0)/D),e=1-Math.pow(1-k,3),n=Math.max(1,Math.round(e*10000));
+      num.textContent=fmt(n);fill.style.width=(e*100)+"%";if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+  new IntersectionObserver((es,o)=>es.forEach(en=>{if(en.isIntersecting){run();o.disconnect()}}),{threshold:.35}).observe(sec.querySelector(".tdjar"));})();
+
 /* series deck */
 const dk=$("#dk"),dkImg=$("#dkImg");let dkI=0,dkLast=null;
 const pad=n=>String(n).padStart(2,"0");
@@ -1181,7 +1349,7 @@ $("#peekRow").innerHTML=[0,1,4,6,7,12,14,21,30,31].map(i=>`<button type="button"
 function dkShow(i){const n=SRC.length;dkI=(i+n)%n;dkImg.src=SRC[dkI];$("#dkIdx").textContent=`${pad(dkI+1)} / ${pad(n)}`;
   R.querySelectorAll("#dkStrip button").forEach(b=>{const on=+b.dataset.k===dkI;b.setAttribute("aria-current",on);if(on)b.scrollIntoView({block:"nearest",inline:"center"})});
   [dkI+1,dkI+2].forEach(k=>{if(k<n){const im=new Image();im.src=SRC[k]}})}
-function dkOpen(i,list){dkLast=document.activeElement;owV.pause();ssV.pause();slV.pause();dkFill(list||DECK);dk.hidden=false;document.body.style.overflow="hidden";dkShow(i||0);$("#dkX").focus()}
+function dkOpen(i,list){dkLast=document.activeElement;owV.pause();ssV.pause();slV.pause();tdV.pause();dkFill(list||DECK);dk.hidden=false;document.body.style.overflow="hidden";dkShow(i||0);$("#dkX").focus()}
 $("#stillsRow").addEventListener("click",e=>{const b=e.target.closest(".stillbtn");if(b)dkOpen(+b.dataset.k,STILL_SRC)});
 function dkClose(){dk.hidden=true;document.body.style.overflow="";dkLast&&dkLast.focus&&dkLast.focus()}
 $("#deckOpen").onclick=()=>dkOpen(0,DECK);
@@ -1193,6 +1361,10 @@ const SLDECK=Array.from({length:35},(_,i)=>`d/sl-${pad(i+1)}.jpg`);
 $("#slPeek").innerHTML=[0,2,8,10,13,14,15,17,18,30].map(i=>`<button type="button" data-k="${i}" aria-label="Open Seven Lives deck at page ${i+1}"><img src="${SLDECK[i]}" alt="" loading="lazy"></button>`).join("");
 $("#slPeek").addEventListener("click",e=>{const b=e.target.closest("button");if(b)dkOpen(+b.dataset.k,SLDECK)});
 $("#slDeck").onclick=()=>dkOpen(0,SLDECK);
+const TDDECK=Array.from({length:38},(_,i)=>`d/td-${pad(i+1)}.jpg`);
+$("#tdPeek").innerHTML=[0,1,7,8,9,18,20,30,31,36].map(i=>`<button type="button" data-k="${i}" aria-label="Open Ten Thousand Drinks to Revenge deck at page ${i+1}"><img src="${TDDECK[i]}" alt="" loading="lazy"></button>`).join("");
+$("#tdPeek").addEventListener("click",e=>{const b=e.target.closest("button");if(b)dkOpen(+b.dataset.k,TDDECK)});
+$("#tdDeck").onclick=()=>dkOpen(0,TDDECK);
 $("#dkStrip").addEventListener("click",e=>{const b=e.target.closest("button");if(b)dkShow(+b.dataset.k)});
 $("#dkX").onclick=dkClose;$("#dkN").onclick=()=>dkShow(dkI+1);$("#dkP").onclick=()=>dkShow(dkI-1);
 document.addEventListener("keydown",e=>{if(dk.hidden)return;const fwd=lang==="ar"?"ArrowLeft":"ArrowRight",back=lang==="ar"?"ArrowRight":"ArrowLeft";
