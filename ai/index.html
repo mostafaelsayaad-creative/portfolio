@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,500;12..96,700;12..96,800&amp;family=Instrument+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Alexandria:wght@300;500;700;800&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,500;12..96,700;12..96,800&amp;family=Instrument+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Alexandria:wght@300;500;700;800&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600&amp;family=Cinzel:wght@600;800&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;display=swap">
 <style>
 [hidden]{display:none!important}
 body{margin:0}
@@ -263,6 +263,24 @@ html[lang="ar"] .slep h3{font:700 clamp(17px,1.6vw,22px) var(--f-display);letter
 .slep:hover .pl{background:#D6A84A}
 .slep .pl svg{width:14px;height:14px;fill:#EEE7DA}
 #slPeek button:hover{border-color:#D6A84A}
+/* The Storm Prince (night slate, storm gold, ice) */
+.sp{background:#080C12}
+.sp .slbg{opacity:.34}
+.sp::after{background:linear-gradient(180deg,var(--ink) 0%,rgba(8,12,18,.45) 28%,rgba(8,12,18,.8) 72%,var(--ink) 100%)}
+.sp .eyebrow{color:#E8D39A}
+.sp .new{background:#E8D39A;color:#080C12}
+.sp h2{font:800 clamp(44px,6.6vw,104px)/.96 "Cinzel",Georgia,serif;letter-spacing:.04em;color:#F7EFDC;text-shadow:0 0 48px rgba(244,217,138,.3)}
+.sp .spsub{font:italic 500 clamp(26px,3vw,46px)/1.15 "Cormorant Garamond",Georgia,serif;color:#E8D39A;margin-top:10px;max-width:none}
+html[lang="ar"] .sp .spsub{font:500 clamp(22px,2.4vw,34px)/1.3 var(--f-display)}
+.sp .tagline{font:600 clamp(13px,1.1vw,16px) "Cinzel",Georgia,serif;letter-spacing:.42em;text-transform:uppercase;color:#A6DCEA;margin-top:22px}
+html[lang="ar"] .sp .tagline{font:500 clamp(18px,1.8vw,24px) var(--f-display);letter-spacing:0}
+.sp .slvid{box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px rgba(166,220,234,.35)}
+.sp .slvid .tc i{border-color:#A6DCEA;box-shadow:0 0 10px rgba(166,220,234,.9)}
+.sp .slep{border-color:rgba(232,211,154,.2)}
+.sp .slep .n{color:#E8D39A}
+.sp .slep h3{font:600 clamp(15px,1.35vw,20px)/1.15 "Cinzel",Georgia,serif;letter-spacing:.03em}
+#spPeek button:hover{border-color:#E8D39A}
+@media(min-width:861px){.sp .sleps{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media(max-width:860px){.slgrid{grid-template-columns:1fr}.slgrid .slvid{order:-1}.sleps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:860px){.ssgrid{grid-template-columns:1fr}.sseps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:861px) and (max-width:1100px){.sseps{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -756,6 +774,44 @@ html[lang="ar"] .msvc li{font-family:var(--f-body)}
   </div>
 </section>
 
+<section id="stormprince" class="sl sp">
+  <img class="slbg" src="i/sp-keyart.jpg" alt="" loading="lazy" decoding="async">
+  <div class="wrap slgrid">
+    <div>
+      <span class="eyebrow"><span class="new" data-t="ssNew">NEW</span><span data-t="spEye">Original micro-drama series</span></span>
+      <h2 data-t="spH">The Storm Prince</h2>
+      <p class="spsub" data-t="spSub">refused his bride for a mortal</p>
+      <p class="tagline" data-t="spTag">First the axe. Then the sky.</p>
+      <p data-t="spP">A Norse-inspired fantasy romance told in vertical episodes of about 70 seconds. Halvar, heir of a kingdom in the sky, carries an axe that only wakes for a heart that is whole. He falls for a mortal sea-rescue medic and refuses his bride in front of the whole court, and she walks down to his oldest enemy with the one secret that can end him. Written, designed and directed by me with AI.</p>
+      <div class="ostats">
+        <div><b>40</b><span data-t="ss1">episodes</span></div>
+        <div><b>70s</b><span data-t="st2">per episode</span></div>
+        <div><b>5</b><span data-t="sp3">episodes out now</span></div>
+        <div><b>9:16</b><span data-t="st3">vertical, mobile-first</span></div>
+      </div>
+      <dl class="credits">
+        <div><dt data-t="c1t">Role</dt><dd data-t="c1">Creator · Writer · Director · AI Artist</dd></div>
+        <div><dt data-t="c2t">Status</dt><dd data-t="spC2">5 episodes produced · all 40 written</dd></div>
+      </dl>
+      <div class="ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:28px">
+        <button class="btn btn-gold" type="button" id="spWatch" data-t="spCta">Watch episode 1</button>
+        <button class="btn btn-ghost" type="button" id="spDeck" data-t="oDeck">Open the series deck</button>
+      </div>
+    </div>
+    <button class="slvid" id="spBtn" type="button" aria-label="Watch The Storm Prince Refused His Bride for a Mortal, episode 1">
+      <video id="spVid" src="m/sp-hook.mp4" poster="p/sp-hook.jpg" muted loop playsinline preload="none"></video>
+      <span class="tc" aria-hidden="true"><i></i>SKYREND</span>
+    </button>
+  </div>
+  <div class="wrap">
+    <div class="sleps" id="spEps"></div>
+    <div class="peek">
+      <span class="eyebrow" data-t="peek">Inside the deck · tap any page</span>
+      <div class="peekrow" id="spPeek"></div>
+    </div>
+  </div>
+</section>
+
 <section id="sixseconds" class="ss">
   <img class="ssbg" src="i/ss-keyart.jpg" alt="" loading="lazy" decoding="async">
   <div class="ssband" aria-hidden="true"><div class="row" id="ssRow"></div></div>
@@ -1005,7 +1061,7 @@ h1a:"Ideas that",h1b:"render.",lede:"I take a brand from one sentence to finishe
 cta1:"See the work",cta2:"Brief me in one line",f1:"years in production",f2:"AI films & visuals",f3:"markets: UAE · KSA · Egypt",f4:"native creative",
 wEye:"Selected films",wH:"Every frame began as a sentence.",wSub:"Hover a film to read the line that started it. Click to watch with sound.",
 sEye:"Short form · 9:16",sH:"Made for the scroll.",
-nSeries:"Six Seconds",ssNew:"NEW",ssBadge:"Six Seconds · original micro-drama, 6 episodes out",ssEye:"Original micro-drama series",ssH:"Six Seconds",ssTag:"Saving his brother means forgetting him.",ssP:"A London thriller told in one-minute vertical episodes. Two street kids fall into a begging racket run by a man posing as a charity benefactor. After an accident, one of them can see six seconds into the future, and every time he looks, he loses a memory of the brother he is trying to save. Written, designed and directed by me with AI.",ss1:"episodes",ss3:"episodes out now",ssC2:"6 episodes produced · all 40 written",ssCta:"Watch episode 1",slEye:"Original micro-drama series",slH:"Seven Lives",slLives:"Six lives spent. One kept.",slTag:"He lost his name. Not his heart.",slP:"A New York revenge drama told in vertical episodes of 60 to 90 seconds. The day before his wedding, a developer signs everything he owns over to his fiancée, then loses his memory in a crash on the FDR Drive and wakes up with no name. A stray tabby who can see what people can’t leads him back to the top, and pays for every rescue with one of his seven lives. Written, designed and directed by me with AI.",sl3:"episodes out now",slC2:"4 episodes produced · all 40 written",slCta:"Watch episode 1",ssBand:["New original series","Six Seconds","Six episodes out now","London","40 × 60 seconds"],
+nSeries:"Six Seconds",ssNew:"NEW",ssBadge:"Six Seconds · original micro-drama, 6 episodes out",ssEye:"Original micro-drama series",ssH:"Six Seconds",ssTag:"Saving his brother means forgetting him.",ssP:"A London thriller told in one-minute vertical episodes. Two street kids fall into a begging racket run by a man posing as a charity benefactor. After an accident, one of them can see six seconds into the future, and every time he looks, he loses a memory of the brother he is trying to save. Written, designed and directed by me with AI.",ss1:"episodes",ss3:"episodes out now",ssC2:"6 episodes produced · all 40 written",ssCta:"Watch episode 1",spEye:"Original micro-drama series",spH:"The Storm Prince",spSub:"refused his bride for a mortal",spTag:"First the axe. Then the sky.",spP:"A Norse-inspired fantasy romance told in vertical episodes of about 70 seconds. Halvar, heir of a kingdom in the sky, carries an axe that only wakes for a heart that is whole. He falls for a mortal sea-rescue medic and refuses his bride in front of the whole court, and she walks down to his oldest enemy with the one secret that can end him. Written, designed and directed by me with AI.",sp3:"episodes out now",spC2:"5 episodes produced · all 40 written",spCta:"Watch episode 1",slEye:"Original micro-drama series",slH:"Seven Lives",slLives:"Six lives spent. One kept.",slTag:"He lost his name. Not his heart.",slP:"A New York revenge drama told in vertical episodes of 60 to 90 seconds. The day before his wedding, a developer signs everything he owns over to his fiancée, then loses his memory in a crash on the FDR Drive and wakes up with no name. A stray tabby who can see what people can’t leads him back to the top, and pays for every rescue with one of his seven lives. Written, designed and directed by me with AI.",sl3:"episodes out now",slC2:"4 episodes produced · all 40 written",slCta:"Watch episode 1",ssBand:["New original series","Six Seconds","Six episodes out now","London","40 × 60 seconds"],
 oEye:"Original micro-drama series",oH:"One Wish Before Dawn",oTag:"Every wish has a price.",oP:"A romantic fantasy thriller told in one-minute vertical episodes. A grieving photographer slips into the Great Pyramid in search of a scarab said to grant one wish, and finds a living world, a cursed guardian and a love that costs a life. Written, designed and directed by me with AI, in English and Arabic.",
 st1:"episodes",st2:"per episode",st3:"vertical, mobile-first",st4:"night, sunset to dawn",
 c1t:"Role",c1:"Creator · Writer · Director · AI Artist",c2t:"Status",c2:"2 episodes produced · all 30 written",oCta:"Watch the trailer",oDeck:"Open the series deck",peek:"Inside the deck · tap any page",dkGs:"Open in Google Slides",
@@ -1027,7 +1083,7 @@ h1a:"أفكارٌ",h1b:"تتحوّل إلى صورة.",lede:"آخذ علامتك
 cta1:"شاهد الأعمال",cta2:"أرسل فكرتك في سطر",f1:"عاماً في الإنتاج",f2:"فيلماً وتصميماً بالذكاء الاصطناعي",f3:"أسواق: الإمارات · السعودية · مصر",f4:"إبداع بلغتين",
 wEye:"أفلام مختارة",wH:"كل لقطة بدأت بجملة.",wSub:"مرّر على الفيلم لتقرأ السطر الذي بدأه، واضغط لتشاهده بالصوت.",
 sEye:"محتوى قصير · ٩:١٦",sH:"صُنع ليوقف التمرير.",
-nSeries:"ست ثوانٍ",ssNew:"جديد",ssBadge:"ست ثوانٍ · دراما مصغّرة أصلية، ٦ حلقات متاحة",ssEye:"مسلسل دراما مصغّرة أصلي",ssH:"ست ثوانٍ",ssTag:"إنقاذ أخيه يعني أن ينساه.",ssP:"دراما تشويق لندنية في حلقات عمودية مدة كل منها دقيقة. طفلان من الشارع يقعان في شبكة تسوّل يديرها رجل يختبئ خلف قناع العمل الخيري. بعد حادث، يصبح أحدهما قادراً على رؤية ست ثوانٍ من المستقبل، لكنه في كل مرة ينظر فيها يفقد ذكرى من الأخ الذي يحاول إنقاذه. كتابة وتصميم وإخراج بالذكاء الاصطناعي.",ss1:"حلقة",ss3:"حلقات متاحة الآن",ssC2:"٦ حلقات منتَجة · ٤٠ حلقة مكتوبة",ssCta:"شاهد الحلقة الأولى",slEye:"مسلسل دراما مصغّرة أصلي",slH:"سبع أرواح",slLives:"ستّ أرواح أُنفقت، وبقيت واحدة.",slTag:"فقد اسمه، ولم يفقد قلبه.",slP:"دراما انتقام نيويوركية في حلقات عمودية تتراوح مدة كل منها بين ٦٠ و٩٠ ثانية. قبل زفافه بيوم، يتنازل رجل أعمال عن كل ما يملك لخطيبته، ثم يفقد ذاكرته في حادث على طريق FDR ويستيقظ بلا اسم. قطٌّ شارد يرى ما لا يراه البشر يعيده إلى القمة، ويدفع ثمن كل إنقاذ روحاً من أرواحه السبع. كتابة وتصميم وإخراج بالذكاء الاصطناعي.",sl3:"حلقات متاحة الآن",slC2:"٤ حلقات منتَجة · ٤٠ حلقة مكتوبة",slCta:"شاهد الحلقة الأولى",ssBand:["مسلسل أصلي جديد","ست ثوانٍ","ست حلقات متاحة","لندن","٤٠ × ٦٠ ثانية"],oEye:"مسلسل دراما مصغّرة أصلي",oH:"أمنية قبل الفجر",oTag:"لكل أمنية ثمن.",oP:"تشويق رومانسي خيالي يُروى في حلقات عمودية مدة كل منها دقيقة. مصوّرة مفجوعة تتسلّل إلى الهرم الأكبر بحثاً عن جعرانٍ يُقال إنه يحقق أمنية واحدة، فتجد عالماً حيّاً وحارساً ملعوناً وحباً ثمنه حياة. من كتابتي وتصميمي وإخراجي بالذكاء الاصطناعي، بالعربية والإنجليزية.",
+nSeries:"ست ثوانٍ",ssNew:"جديد",ssBadge:"ست ثوانٍ · دراما مصغّرة أصلية، ٦ حلقات متاحة",ssEye:"مسلسل دراما مصغّرة أصلي",ssH:"ست ثوانٍ",ssTag:"إنقاذ أخيه يعني أن ينساه.",ssP:"دراما تشويق لندنية في حلقات عمودية مدة كل منها دقيقة. طفلان من الشارع يقعان في شبكة تسوّل يديرها رجل يختبئ خلف قناع العمل الخيري. بعد حادث، يصبح أحدهما قادراً على رؤية ست ثوانٍ من المستقبل، لكنه في كل مرة ينظر فيها يفقد ذكرى من الأخ الذي يحاول إنقاذه. كتابة وتصميم وإخراج بالذكاء الاصطناعي.",ss1:"حلقة",ss3:"حلقات متاحة الآن",ssC2:"٦ حلقات منتَجة · ٤٠ حلقة مكتوبة",ssCta:"شاهد الحلقة الأولى",spEye:"مسلسل دراما مصغّرة أصلي",spH:"أمير العاصفة",spSub:"رفض عروسه من أجل فانية",spTag:"الفأس أولاً. ثم السماء.",spP:"رومانسية فانتازية مستوحاة من الأساطير الإسكندنافية، تُروى في حلقات عمودية مدة كل منها نحو ٧٠ ثانية. هالفار، وريث مملكة في السماء، يحمل فأساً لا تستيقظ إلا لقلبٍ كامل. يقع في حب مُسعفة إنقاذ بحري من عالم البشر ويرفض عروسه أمام البلاط كله، فتنزل إلى ألدّ أعدائه ومعها السر الوحيد القادر على إنهائه. كتابة وتصميم وإخراج بالذكاء الاصطناعي.",sp3:"حلقات متاحة الآن",spC2:"٥ حلقات منتَجة · ٤٠ حلقة مكتوبة",spCta:"شاهد الحلقة الأولى",slEye:"مسلسل دراما مصغّرة أصلي",slH:"سبع أرواح",slLives:"ستّ أرواح أُنفقت، وبقيت واحدة.",slTag:"فقد اسمه، ولم يفقد قلبه.",slP:"دراما انتقام نيويوركية في حلقات عمودية تتراوح مدة كل منها بين ٦٠ و٩٠ ثانية. قبل زفافه بيوم، يتنازل رجل أعمال عن كل ما يملك لخطيبته، ثم يفقد ذاكرته في حادث على طريق FDR ويستيقظ بلا اسم. قطٌّ شارد يرى ما لا يراه البشر يعيده إلى القمة، ويدفع ثمن كل إنقاذ روحاً من أرواحه السبع. كتابة وتصميم وإخراج بالذكاء الاصطناعي.",sl3:"حلقات متاحة الآن",slC2:"٤ حلقات منتَجة · ٤٠ حلقة مكتوبة",slCta:"شاهد الحلقة الأولى",ssBand:["مسلسل أصلي جديد","ست ثوانٍ","ست حلقات متاحة","لندن","٤٠ × ٦٠ ثانية"],oEye:"مسلسل دراما مصغّرة أصلي",oH:"أمنية قبل الفجر",oTag:"لكل أمنية ثمن.",oP:"تشويق رومانسي خيالي يُروى في حلقات عمودية مدة كل منها دقيقة. مصوّرة مفجوعة تتسلّل إلى الهرم الأكبر بحثاً عن جعرانٍ يُقال إنه يحقق أمنية واحدة، فتجد عالماً حيّاً وحارساً ملعوناً وحباً ثمنه حياة. من كتابتي وتصميمي وإخراجي بالذكاء الاصطناعي، بالعربية والإنجليزية.",
 st1:"حلقة",st2:"لكل حلقة",st3:"عمودي، للجوال أولاً",st4:"ليلة واحدة، من الغروب إلى الفجر",
 c1t:"الدور",c1:"صاحب الفكرة · كاتب · مخرج · فنان ذكاء اصطناعي",c2t:"الحالة",c2:"حلقتان منتجتان · الحلقات الثلاثون مكتوبة",oCta:"شاهد الإعلان التشويقي",oDeck:"افتح عرض المسلسل",peek:"داخل العرض · اضغط على أي صفحة",dkGs:"افتح في Google Slides",
 kEye:"صور رئيسية",kH:"صورٌ توقف الإبهام.",
@@ -1077,6 +1133,12 @@ const TDCANS=[
  ["figs","The Truce",{en:"Figs",ar:"تين"},{en:"Sweetened with date juice",ar:"مُحلّى بعصير التمر"},"#4A3A57",0],
  ["sparkling","Canal Breeze",{en:"Sparkling Water",ar:"مياه فوّارة"},{en:"Zero sodium",ar:"خالٍ من الصوديوم"},"#1E4A45",0],
  ["tonic","The Second Pour",{en:"Tonic Water",ar:"مياه تونيك"},{en:"Low sodium",ar:"منخفض الصوديوم"},"#C9A15B",1]];
+const STORM=[
+ {id:"sp-ep1",n:{en:"Episode 01 · 1:30",ar:"الحلقة ٠١ · ١:٣٠"},client:{en:"The Storm Prince · Episode 01",ar:"أمير العاصفة · الحلقة ٠١"},title:{en:"The Night Aldrheim Burned",ar:"ليلة احتراق ألدرهايم"},seed:{en:"“Everyone cheered. Nobody asked me.”",ar:"«هتف الجميع. ولم يسألني أحد.»"}},
+ {id:"sp-ep2",n:{en:"Episode 02 · 0:52",ar:"الحلقة ٠٢ · ٠:٥٢"},client:{en:"The Storm Prince · Episode 02",ar:"أمير العاصفة · الحلقة ٠٢"},title:{en:"The Winter Rose",ar:"وردة الشتاء"},seed:{en:"“The axe hears you, boy. It goes quiet when you lie.”",ar:"«الفأس تسمعك يا فتى. تصمت حين تكذب.»"}},
+ {id:"sp-ep3",n:{en:"Episode 03 · 0:44",ar:"الحلقة ٠٣ · ٠:٤٤"},client:{en:"The Storm Prince · Episode 03",ar:"أمير العاصفة · الحلقة ٠٣"},title:{en:"Greyhaven",ar:"غرايهيفن"},seed:{en:"“Don’t move. I don’t care what you are.”",ar:"«لا تتحرك. لا يهمني ما تكون.»"}},
+ {id:"sp-ep4",n:{en:"Episode 04 · 0:41",ar:"الحلقة ٠٤ · ٠:٤١"},client:{en:"The Storm Prince · Episode 04",ar:"أمير العاصفة · الحلقة ٠٤"},title:{en:"Stitches",ar:"غُرَز"},seed:{en:"“I hate storms.”",ar:"«أكره العواصف.»"}},
+ {id:"sp-ep5",n:{en:"Episode 05 · 0:55",ar:"الحلقة ٠٥ · ٠:٥٥"},client:{en:"The Storm Prince · Episode 05",ar:"أمير العاصفة · الحلقة ٠٥"},title:{en:"Three Days Mortal",ar:"ثلاثة أيام فانياً"},seed:{en:"Their hands meet on the pier. Then thunder.",ar:"تلتقي يداهما على الرصيف. ثم يدوّي الرعد."}}];
 const SEVEN=[
  {id:"sl-ep1",n:{en:"Episode 01 · 1:39",ar:"الحلقة ٠١ · ١:٣٩"},client:{en:"Seven Lives · Episode 01",ar:"سبع أرواح · الحلقة ٠١"},title:{en:"The Signature",ar:"التوقيع"},seed:{en:"“The sidewalk you left me on… is still warm.”",ar:"«الرصيف الذي تركتِني عليه… ما زال دافئاً.»"}},
  {id:"sl-ep2",n:{en:"Episode 02 · 1:01",ar:"الحلقة ٠٢ · ١:٠١"},client:{en:"Seven Lives · Episode 02",ar:"سبع أرواح · الحلقة ٠٢"},title:{en:"The FDR",ar:"طريق FDR"},seed:{en:"“Sorry, partner. Nobody’s going to know who you are.”",ar:"«آسف يا شريكي. لن يعرف أحد من تكون.»"}},
@@ -1228,6 +1290,7 @@ function render(){
   $("#tdEps").innerHTML=TD.map((e,i)=>`<button class="tdep" type="button" data-i="${i}" aria-label="${esc(L(e.client))}: ${esc(L(e.title))}"><img src="p/${e.id}.jpg" alt="" loading="lazy"><span class="pl">${playSVG}</span><span class="m"><span class="n">${esc(L(e.n))}</span><h3>${esc(L(e.title))}</h3><span class="s">${esc(L(e.seed))}</span></span></button>`).join("")+TDSOON.map(e=>`<div class="tdep soon"><img src="${e.img}" alt="" loading="lazy"><span class="lock">${esc(T[lang].tdSoon)}</span><span class="m"><span class="n">${esc(L(e.n))}</span><h3>${esc(L(e.title))}</h3><span class="s">${esc(L(e.s))}</span></span></div>`).join("");
   $("#tdRail").innerHTML=TDM.map(([n,t,x,c,out])=>`<div class="tdm" style="--c:${c}"><span class="e">EP ${n}</span><h4>${esc(L(t))}</h4><p>${esc(L(x))}</p>${out?`<span class="out">${lang==="ar"?"متاحة":"OUT NOW"}</span>`:""}</div>`).join("");
   $("#tdCans").innerHTML=TDCANS.map(([k,d,f,c,b,dk])=>`<div class="tdcan${dk?" dark":""}" style="--b:${b}"><img src="i/td-can-${k}.jpg" alt="Mai Dubai ${esc(f.en)} can" loading="lazy"><b>${esc(d)}</b><span>${esc(L(f))}</span><em>${esc(L(c))}</em></div>`).join("");
+  $("#spEps").innerHTML=STORM.map((e,i)=>`<button class="slep" type="button" data-i="${i}" aria-label="${esc(L(e.client))}: ${esc(L(e.title))}"><img src="p/${e.id}.jpg" alt="" loading="lazy"><span class="pl">${playSVG}</span><span class="m"><span class="n">${esc(L(e.n))}</span><h3>${esc(L(e.title))}</h3></span></button>`).join("");
   $("#slEps").innerHTML=SEVEN.map((e,i)=>`<button class="slep" type="button" data-i="${i}" aria-label="${esc(L(e.client))}: ${esc(L(e.title))}"><img src="p/${e.id}.jpg" alt="" loading="lazy"><span class="pl">${playSVG}</span><span class="m"><span class="n">${esc(L(e.n))}</span><h3>${esc(L(e.title))}</h3></span></button>`).join("");
   $("#ssEps").innerHTML=SIX.map((e,i)=>`<button class="ssep" type="button" data-i="${i}" aria-label="${esc(L(e.client))}: ${esc(L(e.title))}"><img src="p/${e.id}.jpg" alt="" loading="lazy"><span class="pl">${playSVG}</span><span class="m"><span class="n">${esc(L(e.n))}</span><h3>${esc(L(e.title))}</h3></span></button>`).join("");
   $("#films").innerHTML=FILMS.map((f,i)=>`<button class="film ${f.cls}" type="button" data-i="${i}" data-kind="film"><img src="p/${f.id}.jpg" alt="" loading="lazy"><video data-src="m/${f.id}.mp4" muted loop playsinline preload="none"></video><span class="shade"></span><span class="play">${playSVG}</span><span class="dur">${f.dur}</span><span class="meta"><span class="client">${esc(L(f.client))}</span><h3>${esc(L(f.title))}</h3><span class="seed">${esc(L(f.seed))}</span></span></button>`).join("");
@@ -1266,7 +1329,7 @@ let mio=null;
 /* lightbox */
 let lbList=[],lbI=0;
 function openLB(kind,i){
-  lbList=kind==="film"?FILMS:kind==="reel"?REELS.filter(r=>cat==="all"||r.cat===cat):kind==="six"?SIX:kind==="seven"?SEVEN:kind==="td"?TD:[{id:"onewish",client:{en:"Original micro-drama · Trailer",ar:"دراما مصغّرة أصلية · الإعلان"},title:{en:"One Wish Before Dawn",ar:"أمنية قبل الفجر"},seed:{en:"One night. One wish. One love that costs a life.",ar:"ليلة واحدة. أمنية واحدة. وحبٌّ ثمنه حياة."}}];
+  lbList=kind==="film"?FILMS:kind==="reel"?REELS.filter(r=>cat==="all"||r.cat===cat):kind==="six"?SIX:kind==="seven"?SEVEN:kind==="storm"?STORM:kind==="td"?TD:[{id:"onewish",client:{en:"Original micro-drama · Trailer",ar:"دراما مصغّرة أصلية · الإعلان"},title:{en:"One Wish Before Dawn",ar:"أمنية قبل الفجر"},seed:{en:"One night. One wish. One love that costs a life.",ar:"ليلة واحدة. أمنية واحدة. وحبٌّ ثمنه حياة."}}];
   if(kind==="reel"){const id=REELS[i].id;i=lbList.findIndex(r=>r.id===id)}
   lbI=i;$("#lb").hidden=false;document.body.style.overflow="hidden";showLB();$("#lbX").focus();
 }
@@ -1314,6 +1377,12 @@ const ssIO=new IntersectionObserver(es=>es.forEach(en=>{if(reduce)return;if(en.i
 $("#ssBtn").onclick=$("#ssWatch").onclick=()=>{ssV.pause();openLB("six",0)};
 $("#ssEps").addEventListener("click",e=>{const b=e.target.closest(".ssep");if(b){ssV.pause();openLB("six",+b.dataset.i)}});
 
+/* The Storm Prince */
+const spV=$("#spVid");
+const spIO=new IntersectionObserver(es=>es.forEach(en=>{if(reduce)return;if(en.isIntersecting){spV.play().catch(()=>{})}else spV.pause()}),{threshold:.3});spIO.observe(spV);
+$("#spBtn").onclick=$("#spWatch").onclick=()=>{spV.pause();openLB("storm",0)};
+$("#spEps").addEventListener("click",e=>{const b=e.target.closest(".slep");if(b){spV.pause();openLB("storm",+b.dataset.i)}});
+
 /* Seven Lives */
 const slV=$("#slVid");
 const slIO=new IntersectionObserver(es=>es.forEach(en=>{if(reduce)return;if(en.isIntersecting){slV.play().catch(()=>{})}else slV.pause()}),{threshold:.3});slIO.observe(slV);
@@ -1349,7 +1418,7 @@ $("#peekRow").innerHTML=[0,1,4,6,7,12,14,21,30,31].map(i=>`<button type="button"
 function dkShow(i){const n=SRC.length;dkI=(i+n)%n;dkImg.src=SRC[dkI];$("#dkIdx").textContent=`${pad(dkI+1)} / ${pad(n)}`;
   R.querySelectorAll("#dkStrip button").forEach(b=>{const on=+b.dataset.k===dkI;b.setAttribute("aria-current",on);if(on)b.scrollIntoView({block:"nearest",inline:"center"})});
   [dkI+1,dkI+2].forEach(k=>{if(k<n){const im=new Image();im.src=SRC[k]}})}
-function dkOpen(i,list){dkLast=document.activeElement;owV.pause();ssV.pause();slV.pause();tdV.pause();dkFill(list||DECK);dk.hidden=false;document.body.style.overflow="hidden";dkShow(i||0);$("#dkX").focus()}
+function dkOpen(i,list){dkLast=document.activeElement;owV.pause();ssV.pause();slV.pause();spV.pause();tdV.pause();dkFill(list||DECK);dk.hidden=false;document.body.style.overflow="hidden";dkShow(i||0);$("#dkX").focus()}
 $("#stillsRow").addEventListener("click",e=>{const b=e.target.closest(".stillbtn");if(b)dkOpen(+b.dataset.k,STILL_SRC)});
 function dkClose(){dk.hidden=true;document.body.style.overflow="";dkLast&&dkLast.focus&&dkLast.focus()}
 $("#deckOpen").onclick=()=>dkOpen(0,DECK);
@@ -1357,6 +1426,10 @@ $("#peekRow").addEventListener("click",e=>{const b=e.target.closest("button");if
 $("#ssPeek").innerHTML=[0,3,6,8,10,11,12,15,18,26].map(i=>`<button type="button" data-k="${i}" aria-label="Open Six Seconds deck at page ${i+1}"><img src="${SSDECK[i]}" alt="" loading="lazy"></button>`).join("");
 $("#ssPeek").addEventListener("click",e=>{const b=e.target.closest("button");if(b)dkOpen(+b.dataset.k,SSDECK)});
 $("#ssDeck").onclick=()=>dkOpen(0,SSDECK);
+const SPDECK=Array.from({length:28},(_,i)=>`d/sp-${pad(i+1)}.jpg`);
+$("#spPeek").innerHTML=[0,2,3,6,8,13,14,19,23,26].map(i=>`<button type="button" data-k="${i}" aria-label="Open The Storm Prince deck at page ${i+1}"><img src="${SPDECK[i]}" alt="" loading="lazy"></button>`).join("");
+$("#spPeek").addEventListener("click",e=>{const b=e.target.closest("button");if(b)dkOpen(+b.dataset.k,SPDECK)});
+$("#spDeck").onclick=()=>dkOpen(0,SPDECK);
 const SLDECK=Array.from({length:35},(_,i)=>`d/sl-${pad(i+1)}.jpg`);
 $("#slPeek").innerHTML=[0,2,8,10,13,14,15,17,18,30].map(i=>`<button type="button" data-k="${i}" aria-label="Open Seven Lives deck at page ${i+1}"><img src="${SLDECK[i]}" alt="" loading="lazy"></button>`).join("");
 $("#slPeek").addEventListener("click",e=>{const b=e.target.closest("button");if(b)dkOpen(+b.dataset.k,SLDECK)});

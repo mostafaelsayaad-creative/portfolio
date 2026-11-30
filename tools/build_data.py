@@ -178,12 +178,14 @@ ai("icaur", "iCAUR", "Mission Complete", "ai", [("mission", "Mission Complete"),
 ai("equestrian-heritage", "Equestrian heritage", "Heritage in Motion", "ai", [("horses", "Heritage in Motion"), ("hf0421", "")], DIR)
 ai("ten-thousand-drinks-to-revenge", "Ten Thousand Drinks to Revenge", "Branded micro-drama", "drama",
    [("td-hook", "Teaser"), ("td-ep1", "Episode 1"), ("td-ep2", "Episode 2")], MADE + ["Spec branded series. Mai Dubai is the example brand, not a commissioned campaign."], line="Framed in one hour. Thirty days to pour her way back.")
+ai("the-storm-prince", "The Storm Prince Refused His Bride for a Mortal", "Original micro-drama", "drama",
+   [("sp-hook", "Teaser")] + [(f"sp-ep{i}", f"Episode {i}") for i in range(1, 6)], MADE, line="First the axe. Then the sky.")
 ai("six-seconds", "Six Seconds", "Original micro-drama", "drama",
    [("sixseconds", "Trailer")] + [(f"ss-ep{i}", f"Episode {i}") for i in range(1, 7)], MADE, line="Saving his brother means forgetting him.")
 ai("seven-lives", "Seven Lives", "Original micro-drama", "drama",
    [("sevenlives", "Trailer")] + [(f"sl-ep{i}", f"Episode {i}") for i in range(1, 5)], MADE, line="Six lives spent. One kept.")
 ai("one-wish-before-dawn", "One Wish Before Dawn", "Original micro-drama", "drama", [("onewish", "Trailer")], MADE, line="Every wish has a price.")
-out[-3]["cover"] = "ai/i/ss-keyart.jpg"; out[-2]["cover"] = "ai/i/sl-keyart.jpg"
+out[-3]["cover"] = "ai/i/ss-keyart.jpg"; out[-2]["cover"] = "ai/i/sl-keyart.jpg"; out[-4]["cover"] = "ai/i/sp-keyart.jpg"
 
 byid = {p["id"]: p for p in out}
 for i, (pid, key) in enumerate(FEATURED):
