@@ -1,10 +1,10 @@
 /* Same design language as the AI Studio site (ai/): midnight ink, ember-to-rose light, Bricolage display. */
 :root{
-  /* warm gold-to-orange on neutral black; the AI Studio block keeps the AI site's indigo and rose (see .ai-skin) */
+  /* deep reds on neutral black; the AI Studio block keeps the AI site's indigo and rose (see .ai-skin) */
   --ink:#0B0B0D; --ink-2:#151517; --ink-3:#232327; --paper:#F0ECE4; --mute:#A39E95;
-  --ember:#FFB15C; --rose:#FF7A45; --cursor:#F4D58A; --line:rgba(244,213,138,.15);
-  --grad:linear-gradient(100deg,var(--cursor),var(--ember) 45%,var(--rose));
-  --hot:linear-gradient(100deg,var(--ember),var(--rose));
+  --ember:#FF4D4D; --rose:#B50E24; --cursor:#FFB3AB; --line:rgba(255,120,110,.15);
+  --grad:linear-gradient(100deg,var(--cursor),var(--ember) 45%,#E8202F);
+  --hot:linear-gradient(100deg,#E8202F,var(--rose));
   --f-display:"Bricolage Grotesque","Alexandria",system-ui,sans-serif;
   --f-body:"Instrument Sans","IBM Plex Sans Arabic",system-ui,sans-serif;
   --f-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
@@ -48,7 +48,7 @@ html{scroll-padding-top:116px}
 .tabs::-webkit-scrollbar{display:none}
 .tabs a{position:relative;flex:none;display:flex;align-items:center;height:32px;padding:0 9px;border-radius:99px;text-decoration:none;color:var(--mute);font:500 13px var(--f-body);white-space:nowrap;transition:color .2s,background .2s}
 .tabs a:hover{color:var(--paper);background:rgba(240,236,228,.06)}
-.tabs a[aria-current="true"]{color:#160C04;background:var(--hot)}
+.tabs a[aria-current="true"]{color:#FFFFFF;background:var(--hot)}
 .tabs a:focus-visible{outline:2px solid var(--cursor);outline-offset:2px}
 .tabs .sep{flex:none;width:1px;height:16px;background:var(--ink-3);margin-inline:6px}
 .nav .tabbar .wrap{position:relative}
@@ -67,7 +67,7 @@ html[dir=rtl] .nav-prog{transform-origin:right center}
 .lang:hover{border-color:var(--cursor)}
 .btn{display:inline-flex;align-items:center;gap:10px;border-radius:99px;padding:13px 22px;font:600 15px var(--f-body);text-decoration:none;cursor:pointer;border:1px solid transparent;transition:transform .2s,background .2s,border-color .2s}
 .btn:hover{transform:translateY(-2px)}
-.btn-hot{background:var(--hot);color:#160C04}
+.btn-hot{background:var(--hot);color:#FFFFFF}
 .btn-ghost{border-color:rgba(238,234,227,.3);color:var(--paper);background:rgba(11,11,13,.35)}
 .btn-ghost:hover{border-color:var(--paper)}
 .nav .btn{padding:9px 16px;font-size:14px;white-space:nowrap}
@@ -183,7 +183,7 @@ html[lang=ar] .reel .client{letter-spacing:0;font-family:var(--f-body);font-size
 }
 
 /* cursor label (desktop) */
-.cur{position:fixed;top:0;left:0;z-index:40;pointer-events:none;display:flex;align-items:baseline;gap:8px;padding:8px 14px;border-radius:99px;background:var(--hot);color:#160C04;font:600 13px var(--f-body);white-space:nowrap;opacity:0;scale:.8;transition:opacity .18s,scale .18s}
+.cur{position:fixed;top:0;left:0;z-index:40;pointer-events:none;display:flex;align-items:baseline;gap:8px;padding:8px 14px;border-radius:99px;background:var(--hot);color:#FFFFFF;font:600 13px var(--f-body);white-space:nowrap;opacity:0;scale:.8;transition:opacity .18s,scale .18s}
 .cur.on{opacity:1;scale:1}
 .cur b{font-weight:600}
 .cur small{font:500 11px var(--f-mono);opacity:.7}
