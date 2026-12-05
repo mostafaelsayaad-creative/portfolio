@@ -8,6 +8,16 @@
 
   var T = {
     en: {
+      sbE: "Branded micro-drama · In-car placement · Li Auto",
+      sbH1: "The Superstar",
+      sbH2: "in My Back Seat",
+      sbTag: "He asked for twenty minutes. Then he vanished.",
+      sbP: "A fifteen-episode vertical thriller set in Riyadh, built around the Li L9. A pop star asks his driver to switch off the tracking, then disappears, and every clue she needs to clear her name is hidden in the car.",
+      sbLive: "tracking off",
+      sbTo: "to showtime · Riyadh Season",
+      sbW: "Watch the episodes",
+      sbCase: "Full case and brand deck",
+      sbNote: "Spec branded series, pitched by THREE59 to Li Auto. Not a commissioned campaign.",
       tdNew: "New",
       tdE: "Branded micro-drama · Product placement",
       tdH: "Ten Thousand Drinks to Revenge",
@@ -84,6 +94,16 @@
       close: 'Close', behance: 'See this project on Behance', film: 'Film', photo: 'Photo', lang: 'العربية'
     },
     ar: {
+      sbE: "دراما قصيرة بعلامة تجارية · إدماج داخل السيارة · لي أوتو",
+      sbH1: "النجم",
+      sbH2: "في المقعد الخلفي",
+      sbTag: "طلب عشرين دقيقة فقط، ثم اختفى.",
+      sbP: "مسلسل تشويق عمودي من خمس عشرة حلقة تدور أحداثه في الرياض، بُني حول سيارة Li L9. نجم بوب يطلب من سائقته إيقاف التتبّع ثم يختفي، وكل دليل تحتاجه لتبرئة اسمها مخبّأ في السيارة.",
+      sbLive: "التتبّع متوقف",
+      sbTo: "حتى بدء العرض · موسم الرياض",
+      sbW: "شاهد الحلقات",
+      sbCase: "دراسة الحالة وعرض العلامة كاملين",
+      sbNote: "مسلسل مقترح بعلامة تجارية، قدّمته THREE59 إلى لي أوتو، وليس حملة بتكليف من العلامة.",
       tdNew: "جديد",
       tdE: "دراما قصيرة بعلامة تجارية · إدماج المنتج",
       tdH: "عشرة آلاف مشروب نحو الانتقام",
@@ -181,8 +201,8 @@
       en: ['Music videos', 'Songs written for brands and shot as full music videos: the Treva rap for Saudi homemakers, and Just One Tweak, which I wrote and directed.'],
       ar: ['الأغاني المصوّرة', 'أغانٍ تُكتب للعلامات وتُصوَّر فيديو كليب كاملًا، مثل أغنية الراب لتريفا في السعودية، وأغنية Just One Tweak التي كتبتها وأخرجتها.'] },
     { id: 'drama', kind: 'drama',
-      en: ['Micro-drama', 'Vertical series that I write and direct with AI: five originals, and one branded series built around product placement. Episodes run one to two minutes.'],
-      ar: ['الدراما القصيرة', 'مسلسلات عمودية أكتبها وأخرجها بالذكاء الاصطناعي: خمسة أصلية، ومسلسل سادس بعلامة تجارية مبني على إدماج المنتج. مدة الحلقة من دقيقة إلى دقيقتين.'] },
+      en: ['Micro-drama', 'Vertical series that I write and direct with AI: five originals, and two branded series built around product placement: The Superstar in My Back Seat for Li Auto, and Ten Thousand Drinks to Revenge. Episodes run one to two minutes.'],
+      ar: ['الدراما القصيرة', 'مسلسلات عمودية أكتبها وأخرجها بالذكاء الاصطناعي: خمسة أصلية، ومسلسلان بعلامات تجارية مبنيّان على إدماج المنتج: «النجم في المقعد الخلفي» لـ«لي أوتو»، و«عشرة آلاف مشروب نحو الانتقام». مدة الحلقة من دقيقة إلى دقيقتين.'] },
     { id: 'social', kind: 'tall',
       en: ['Short formats', 'Reels, TikToks and daily event coverage. At Dubai Mallathon my team filmed six malls and delivered new content every day.'],
       ar: ['المحتوى القصير', 'ريلز وتيك توك وتغطيات يومية للفعاليات. في دبي مولاثون صوّر فريقي في ستة مولات وسلّم محتوى جديدًا كل يوم.'] },
@@ -401,7 +421,7 @@
 
   /* ---------- section tabs ---------- */
   var TABS = [
-    ['work', 'Selected work', 'أعمال مختارة'], ['press', 'Press', 'الصحافة'], ['ai', 'AI Studio', 'استوديو الذكاء الاصطناعي'], ['branded', 'Branded drama', 'دراما العلامات'], '|',
+    ['work', 'Selected work', 'أعمال مختارة'], ['press', 'Press', 'الصحافة'], ['ai', 'AI Studio', 'استوديو الذكاء الاصطناعي'], ['superstar', 'Branded drama', 'دراما العلامات'], '|',
     ['sec-tvc', 'TVCs', 'الإعلانات'], ['sec-music', 'Music videos', 'الأغاني المصوّرة'], ['sec-drama', 'Micro-drama', 'الدراما القصيرة'],
     ['sec-social', 'Short formats', 'المحتوى القصير'], ['sec-cgi', 'CGI', 'CGI'], ['sec-doc', 'Documentaries', 'الوثائقيات'],
     ['sec-photo', 'Photography', 'التصوير الفوتوغرافي'], '|',
@@ -446,6 +466,23 @@
     requestAnimationFrame(function () { spyQueued = false; spy(); });
   }, { passive: true });
   window.addEventListener('resize', spy);
+
+
+  /* ---------- Superstar teaser: hook video and countdown ---------- */
+  (function () {
+    var sec = $('#superstar'); if (!sec || !('IntersectionObserver' in window)) return;
+    var vid = $('#sbxVid'), num = $('#sbxNum'), done = false;
+    new IntersectionObserver(function (es) { es.forEach(function (en) {
+      if (reduce) return;
+      if (en.isIntersecting) { if (!vid.src) vid.src = vid.getAttribute('data-src'); var pr = vid.play(); if (pr && pr.catch) pr.catch(function () {}); }
+      else vid.pause();
+    }); }, { threshold: 0.3 }).observe(vid);
+    new IntersectionObserver(function (es, o) { es.forEach(function (en) {
+      if (!en.isIntersecting || done) return; done = true; o.disconnect(); if (reduce) return;
+      var s = 5400, id = setInterval(function () { s--; var m = Math.floor(s / 60), x = s % 60;
+        num.textContent = 'T-' + ('0' + m).slice(-2) + ':' + ('0' + x).slice(-2); if (s <= 5340) clearInterval(id); }, 1000);
+    }); }, { threshold: 0.4 }).observe(num);
+  })();
 
   /* ---------- branded drama: ring-pull counter and teaser ---------- */
   (function () {

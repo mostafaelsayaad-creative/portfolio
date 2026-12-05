@@ -303,3 +303,22 @@ html[lang=ar] .tdx-note{font-family:var(--f-body);letter-spacing:0;font-size:13p
 .tdx-cans img{width:100%;aspect-ratio:440/600;object-fit:cover;object-position:center 30%;border-radius:10px}
 .tdx-cans figcaption{font:600 22px/1 "Cormorant Garamond",Georgia,serif;color:#F4ECDF;text-align:center}
 @media(max-width:900px){.tdx-grid{grid-template-columns:1fr}.tdx-stage{order:-1;height:min(520px,120vw)}.tdx-cans{grid-template-columns:repeat(5,minmax(120px,1fr));overflow-x:auto;padding-bottom:10px}}
+
+/* The Superstar in My Back Seat teaser (Li Auto) */
+.sbx{background:#0A0C11}
+.sbx .tdx-bg{opacity:.32;object-position:60% 40%}
+.sbx::after{background:linear-gradient(180deg,var(--ink) 0%,rgba(10,12,17,.5) 22%,rgba(10,12,17,.85) 75%,var(--ink) 100%)}
+.sbx .eyebrow{color:#D4AF63}.sbx .tdx-new{background:#D4AF63;color:#0A0C11}
+.sbx-h{font:800 clamp(46px,6vw,96px)/.92 "Bricolage Grotesque",sans-serif;letter-spacing:-.035em;text-transform:uppercase;color:#F3EEE6;max-width:12ch}
+.sbx-h em{display:block;font:italic 500 .5em/1.1 "Cormorant Garamond",Georgia,serif;letter-spacing:0;text-transform:none;color:#D4AF63;margin-top:.15em}
+html[lang=ar] .sbx-h{font-family:var(--f-display);line-height:1.15;letter-spacing:0}
+html[lang=ar] .sbx-h em{font-family:var(--f-display);font-style:normal}
+.sbx .tdx-tag{color:#E8D3A3}.sbx .tdx-p{color:#D3D0CA}
+.sbx-clock{border-color:rgba(212,175,99,.25);background:rgba(10,12,17,.6);align-items:center}
+.sbx-clock .tdx-num{font:700 clamp(42px,4.6vw,66px)/.85 var(--f-mono);letter-spacing:-.04em;min-width:6ch}
+.sbx-live{display:inline-flex;align-items:center;gap:8px;color:#F3EEE6}
+.sbx-live i,.sbx .tdx-ph .rec i{width:8px;height:8px;border-radius:50%;background:#E0483E;box-shadow:0 0 8px #E0483E;animation:tdxBlink 1.2s steps(1) infinite}
+.btn-gold{background:#D4AF63;color:#0A0C11}.btn-gold:hover{background:#E2C27E}
+.sbx .tdx-note{color:#7D8390}
+.sbx .tdx-ph{border-color:#151820;background:#151820;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px rgba(212,175,99,.22)}
+.sbx .tdx-ph .rec{background:rgba(10,12,17,.62);direction:ltr}

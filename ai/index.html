@@ -310,6 +310,73 @@ html[lang="ar"] .eb .slep h3{font:700 clamp(17px,1.6vw,22px) var(--f-display);le
 @media(max-width:860px){.ssgrid{grid-template-columns:1fr}.sseps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:861px) and (max-width:1100px){.sseps{grid-template-columns:repeat(3,minmax(0,1fr))}}
 
+/* The Superstar in My Back Seat — branded micro-drama for Li Auto (midnight, gold, signal red) */
+.sb{position:relative;overflow:hidden;background:#0A0C11;color:#F3EEE6;padding-top:clamp(40px,5vw,72px)}
+.sb .sbbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%;opacity:.3;z-index:0;pointer-events:none}
+.sb::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,var(--ink) 0%,rgba(10,12,17,.55) 24%,rgba(10,12,17,.88) 68%,var(--ink) 100%)}
+.sb>*{position:relative;z-index:1}
+.sb .eyebrow{color:#D4AF63;display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap}
+.sb .new{background:#D4AF63;color:#0A0C11;border-radius:4px;padding:3px 8px;font-weight:700}
+.sb .bb{background:transparent;border:1px solid rgba(212,175,99,.6);color:#E8D3A3;border-radius:4px;padding:2px 8px}
+.sbgrid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(28px,5vw,80px);align-items:center}
+.sb h2{font:400 clamp(52px,7vw,112px)/.9 "Bricolage Grotesque",sans-serif;font-weight:800;letter-spacing:-.035em;text-transform:uppercase;margin-top:16px;color:#F3EEE6;max-width:12ch}
+.sb h2 em{display:block;font:italic 500 .5em/1.1 "Cormorant Garamond",Georgia,serif;letter-spacing:0;text-transform:none;color:#D4AF63;margin-top:.15em}
+html[lang="ar"] .sb h2{font-family:var(--f-display);font-weight:800;line-height:1.15;letter-spacing:0}
+html[lang="ar"] .sb h2 em{font-family:var(--f-display);font-style:normal;font-weight:500}
+.sb .tagline{font:italic 500 clamp(22px,2.3vw,32px) "Cormorant Garamond",Georgia,serif;color:#E8D3A3;margin-top:14px}
+html[lang="ar"] .sb .tagline{font-style:normal;font-family:var(--f-body);font-weight:500}
+.sb p.lead2{color:#D3D0CA;font-size:18px;max-width:56ch;margin-top:20px}
+.sb .ostats b{color:#F3EEE6}.sb .ostats span{color:#9DA3AE}
+.sb .credits{border-top-color:rgba(212,175,99,.22)}.sb .credits dt{color:#9DA3AE}
+.btn-gold{background:#D4AF63;color:#0A0C11}.btn-gold:hover{background:#E2C27E}
+.sbnote{font:500 12px var(--f-mono);letter-spacing:.06em;color:#7D8390;margin-top:18px;max-width:60ch}
+html[lang="ar"] .sbnote{font-family:var(--f-body);letter-spacing:0;font-size:13px}
+.sbclock{display:flex;align-items:center;gap:18px;margin-top:30px;padding:16px 20px;border:1px solid rgba(212,175,99,.25);border-radius:18px;background:rgba(10,12,17,.6);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);max-width:560px}
+.sbclock .num{font:700 clamp(46px,5.4vw,76px)/.85 var(--f-mono);letter-spacing:-.04em;color:#F3EEE6;font-variant-numeric:tabular-nums;direction:ltr;min-width:6ch}
+.sbclock .of{font:500 12px var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:#9DA3AE;display:grid;gap:8px;flex:1}
+html[lang="ar"] .sbclock .of{letter-spacing:0;font-family:var(--f-body);font-size:13px}
+.sbclock .live{display:inline-flex;align-items:center;gap:8px;color:#F3EEE6}
+.sbclock .live i{width:9px;height:9px;border-radius:50%;background:#E0483E;box-shadow:0 0 8px #E0483E;animation:blink 1.2s steps(1) infinite}
+.sbphone{position:relative;display:block;border-radius:34px;overflow:hidden;aspect-ratio:9/16;width:100%;max-width:390px;margin-inline:auto;background:#151820;border:10px solid #151820;box-shadow:0 40px 90px rgba(0,0,0,.6),0 0 0 1px rgba(212,175,99,.25);padding:0;cursor:pointer}
+.sbphone video{width:100%;height:100%;object-fit:cover}
+.sbphone .tc{position:absolute;top:14px;inset-inline-start:14px;font:600 11px var(--f-mono);letter-spacing:.12em;color:#F3EEE6;display:flex;align-items:center;gap:8px;background:rgba(10,12,17,.62);border-radius:99px;padding:6px 10px;direction:ltr}
+.sbphone .tc i{width:9px;height:9px;border-radius:50%;background:#E0483E;box-shadow:0 0 8px #E0483E;animation:blink 1.2s steps(1) infinite}
+.sbphone .pl{position:absolute;bottom:22px;inset-inline-end:18px;width:46px;height:46px;border-radius:50%;background:#D4AF63;display:grid;place-items:center}
+.sbphone .pl svg{width:15px;height:15px;fill:#0A0C11}
+.sbeps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(10px,1.4vw,18px);margin-top:clamp(48px,6vw,88px)}
+.sbep{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid rgba(212,175,99,.22);padding:0;background:#151820;cursor:pointer;color:inherit;text-align:start;font:inherit}
+.sbep img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.sbep:hover img{transform:scale(1.05)}
+.sbep .m{position:absolute;inset:auto 0 0 0;padding:70px 16px 16px;display:grid;gap:6px;background:linear-gradient(0deg,rgba(10,12,17,.97) 38%,rgba(10,12,17,0))}
+.sbep .n{font:600 10.5px var(--f-mono);letter-spacing:.12em;color:#D4AF63}
+html[lang="ar"] .sbep .n{letter-spacing:0;font-family:var(--f-body)}
+.sbep h3{font:800 clamp(17px,1.5vw,22px)/1.05 "Bricolage Grotesque",sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:#F3EEE6}
+html[lang="ar"] .sbep h3{font-family:var(--f-display);text-transform:none}
+.sbep .s{font-size:12.5px;line-height:1.4;color:#C2C0BB}
+.sbep .pl{position:absolute;top:12px;inset-inline-start:12px;width:38px;height:38px;border-radius:50%;background:rgba(10,12,17,.6);border:1px solid rgba(212,175,99,.5);display:grid;place-items:center;transition:background .3s}
+.sbep:hover .pl{background:#D4AF63}
+.sbep .pl svg{width:13px;height:13px;fill:#F3EEE6}
+.sbep.soon{cursor:default}
+.sbep.soon img{opacity:.7}
+.sbep.soon:hover img{transform:none}
+.sbep.soon .lock{position:absolute;top:12px;inset-inline-start:12px;font:600 10px var(--f-mono);letter-spacing:.12em;color:#0A0C11;background:#E8D3A3;border-radius:99px;padding:5px 9px}
+html[lang="ar"] .sbep.soon .lock{letter-spacing:0;font-family:var(--f-body)}
+.sbh{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 40px;margin:clamp(64px,8vw,110px) 0 28px}
+.sbh h3{font:800 clamp(30px,3.8vw,52px)/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.03em;color:#F3EEE6;max-width:18ch}
+html[lang="ar"] .sbh h3{font-family:var(--f-display);line-height:1.25;letter-spacing:0}
+.sbh p{color:#9DA3AE;max-width:46ch;font-size:16px}
+.sbrail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,1fr);overflow-x:auto;padding-bottom:16px;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:rgba(212,175,99,.3) transparent}
+.sbm{scroll-snap-align:start;position:relative;padding:34px 22px 6px 0;border-top:2px solid rgba(212,175,99,.25)}
+.sbm::before{content:"";position:absolute;top:-10px;inset-inline-start:0;width:18px;height:18px;border-radius:50%;background:#0A0C11;border:5px solid #D4AF63;box-sizing:border-box}
+.sbm.isout::before{background:#D4AF63}
+.sbm .e{font:600 11px var(--f-mono);letter-spacing:.12em;color:#D4AF63}
+html[lang="ar"] .sbm .e{letter-spacing:0;font-family:var(--f-body)}
+.sbm h4{font:700 18px/1.2 var(--f-body);color:#F3EEE6;margin-top:10px}
+.sbm p{font-size:14px;color:#A9AEB8;margin-top:8px;max-width:30ch}
+#sbPeek button:hover{border-color:#D4AF63}
+@media(max-width:860px){.sbgrid{grid-template-columns:1fr}.sbgrid .sbphone{order:-1}.sbeps{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:minmax(160px,44vw);overflow-x:auto;padding-bottom:12px;scroll-snap-type:x mandatory}.sbep{scroll-snap-align:start}}
+@media(min-width:861px) and (max-width:1100px){.sbeps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
 /* Ten Thousand Drinks to Revenge — branded micro-drama (teal, brass, cream) */
 .td{position:relative;overflow:hidden;background:#0D1716;color:#F4ECDF;padding-top:clamp(40px,5vw,72px)}
 .td .tdbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.2;z-index:0;pointer-events:none}
@@ -684,7 +751,7 @@ html[lang="ar"] .msvc li{font-family:var(--f-body)}
       <a href="../" data-t="nFilms">Film work</a>
       <a href="#about" data-t="nAbout">About</a>
       <a href="#work" data-t="nWork">Work</a>
-      <a href="#tenthousand" data-t="nTd">Branded drama</a>
+      <a href="#superstar" data-t="nTd">Branded drama</a>
       <a href="#sixseconds" data-t="nSeries">Six Seconds</a>
       <a href="#services" data-t="nServices">Services</a>
       <a href="#process" data-t="nProcess">Process</a>
@@ -748,6 +815,51 @@ html[lang="ar"] .msvc li{font-family:var(--f-body)}
       <p class="sub" data-t="wSub">Hover a film to read the line that started it. Click to watch with sound.</p>
     </div>
     <div class="films" id="films"></div>
+  </div>
+</section>
+
+<section id="superstar" class="sb">
+  <img class="sbbg" src="i/sb-keyart.jpg" alt="" loading="lazy" decoding="async">
+  <div class="wrap sbgrid">
+    <div>
+      <span class="eyebrow"><span class="new" data-t="ssNew">NEW</span><span data-t="sbEye">Branded micro-drama</span><span class="bb" data-t="sbPP">In-car placement</span></span>
+      <h2><span data-t="sbH1">The Superstar</span><em data-t="sbH2">in My Back Seat</em></h2>
+      <p class="tagline" data-t="sbTag">He asked for twenty minutes. Then he vanished.</p>
+      <p class="lead2" data-t="sbP">A Riyadh thriller in fifteen vertical episodes, built around the Li L9.</p>
+      <div class="sbclock">
+        <span class="num" id="sbNum">T-90:00</span>
+        <span class="of"><span class="live"><i></i><span data-t="sbLive">tracking off</span></span><span data-t="sbTo">to showtime · Riyadh Season</span></span>
+      </div>
+      <div class="ostats">
+        <div><b>15</b><span data-t="ss1">episodes</span></div>
+        <div><b>70</b><span data-t="sbSec">seconds per episode</span></div>
+        <div><b>5</b><span data-t="sbOut">episodes out now</span></div>
+        <div><b>1</b><span data-t="sbCar">car in every episode</span></div>
+      </div>
+      <dl class="credits">
+        <div><dt data-t="c1t">Role</dt><dd data-t="c1">Creator · Writer · Director · AI Artist</dd></div>
+        <div><dt data-t="c2t">Status</dt><dd data-t="sbC2">5 episodes produced · all 15 written</dd></div>
+      </dl>
+      <div class="ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:28px">
+        <button class="btn btn-gold" type="button" id="sbWatch" data-t="slCta">Watch episode 1</button>
+        <button class="btn btn-ghost" type="button" id="sbDeck" data-t="tdDeckB">Open the brand deck</button>
+      </div>
+      <p class="sbnote" data-t="sbNote">Spec branded series, pitched by THREE59 to Li Auto. Not a commissioned campaign.</p>
+    </div>
+    <button class="sbphone" id="sbBtn" type="button" aria-label="Watch The Superstar in My Back Seat, episode 1">
+      <video id="sbVid" src="m/sb-hook.mp4" poster="p/sb-hook.jpg" muted loop playsinline preload="none"></video>
+      <span class="tc" aria-hidden="true"><i></i>T-90:00 · TRACKING OFF</span>
+      <span class="pl" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M3 1l10 6-10 6z"/></svg></span>
+    </button>
+  </div>
+  <div class="wrap">
+    <div class="sbeps" id="sbEps"></div>
+    <div class="sbh"><h3 data-t="sbMh">One Li L9 feature in every episode</h3><p data-t="sbMp">The car never stops the story.</p></div>
+    <div class="sbrail" id="sbRail"></div>
+    <div class="peek">
+      <span class="eyebrow" data-t="peek">Inside the deck · tap any page</span>
+      <div class="peekrow" id="sbPeek"></div>
+    </div>
   </div>
 </section>
 
@@ -1118,7 +1230,7 @@ var U=function(p){return p};
 (function(R,MOB){
 const HOST=R.body||R;if(MOB)HOST.classList.add("mob");
 const T={
-en:{nTd:"Branded drama",tdEye:"Branded micro-drama",tdPP:"Product placement",tdH:"Ten Thousand Drinks to Revenge",tdTag:"Framed in one hour. Thirty days to pour her way back.",tdP:"A Dubai revenge drama in ten vertical episodes, written to show how a brand can live inside the plot. Lucía, the city’s best mixologist, is framed and fired. Her way back runs through a canal café and a case of Mai Dubai that nobody had opened. Every can she cracks drops a ring-pull in the jar, and ten thousand by midnight on Day 30 saves the café and her visa.",tdJar:"ring-pulls in the jar · target 10,000",tdOut:"episodes out now",tdFl:"flavours in the story",tdC2:"2 episodes produced · all 10 written",tdDeckB:"Open the brand deck",tdNote:"Spec branded series. Mai Dubai is the example brand; this is not a commissioned campaign.",tdMh:"One Mai Dubai moment in every episode",tdMp:"The product never interrupts the story. It gets discovered, tasted, counted and poured, and each time the plot needs it.",tdCh:"Five cans, five signature drinks",tdCp:"Each flavour becomes a drink on Joe’s menu, and every claim is read straight off the can.",tdSoon:"Written",nAbout:"About",aEye:"About",aHi1:"Hi, I’m",aHi2:"Mostafa",aRole:"Creative Producer & AI Creative Director",a1:"For over 14 years, I’ve been turning ideas into campaigns, films, and branded stories and making sense of briefs that start with “we want something different.”",a2:"I work with brands and agencies to shape concepts, lead creative production, and bring ambitious ideas to life. AI is a big part of how I create, but the story always comes first.",a3:"I also help companies turn their capabilities into compelling pitches, presentations, and creative proposals, giving business development teams a clear story to sell, backed by a vision for how it can actually be made.",a4a:"Based in Dubai.",a4b:"I take the work seriously.",a4c:"Myself, a little less.",aCta:"Work with me",
+en:{nTd:"Branded drama",tdEye:"Branded micro-drama",tdPP:"Product placement",tdH:"Ten Thousand Drinks to Revenge",tdTag:"Framed in one hour. Thirty days to pour her way back.",tdP:"A Dubai revenge drama in ten vertical episodes, written to show how a brand can live inside the plot. Lucía, the city’s best mixologist, is framed and fired. Her way back runs through a canal café and a case of Mai Dubai that nobody had opened. Every can she cracks drops a ring-pull in the jar, and ten thousand by midnight on Day 30 saves the café and her visa.",tdJar:"ring-pulls in the jar · target 10,000",tdOut:"episodes out now",tdFl:"flavours in the story",tdC2:"2 episodes produced · all 10 written",tdDeckB:"Open the brand deck",tdNote:"Spec branded series. Mai Dubai is the example brand; this is not a commissioned campaign.",tdMh:"One Mai Dubai moment in every episode",tdMp:"The product never interrupts the story. It gets discovered, tasted, counted and poured, and each time the plot needs it.",tdCh:"Five cans, five signature drinks",tdCp:"Each flavour becomes a drink on Joe’s menu, and every claim is read straight off the can.",tdSoon:"Written",nSb:"Li Auto drama",sbEye:"Branded micro-drama",sbPP:"In-car placement",sbH1:"The Superstar",sbH2:"in My Back Seat",sbTag:"He asked for twenty minutes. Then he vanished.",sbP:"A Riyadh thriller in fifteen vertical episodes, built around the Li L9. Ninety minutes before the biggest show of Riyadh Season, pop star Arlo Vance asks his driver, Claire, to switch off the tracking. Then he disappears. Every piece of evidence points at her, and the car is where she finds the truth: a voice in the headrest, a guitar pick in the third row, a home video on the ceiling screen.",sbSec:"seconds per episode",sbLive:"tracking off",sbTo:"to showtime · Riyadh Season",sbOut:"episodes out now",sbCar:"car, in every episode",sbC2:"5 episodes produced · all 15 written",sbNote:"Spec branded series, pitched by THREE59 to Li Auto. Not a commissioned campaign.",sbMh:"One Li L9 feature in every episode",sbMp:"The car never stops the story. It hides the clue, carries the call and keeps the secret, and each time the plot needs it.",nAbout:"About",aEye:"About",aHi1:"Hi, I’m",aHi2:"Mostafa",aRole:"Creative Producer & AI Creative Director",a1:"For over 14 years, I’ve been turning ideas into campaigns, films, and branded stories and making sense of briefs that start with “we want something different.”",a2:"I work with brands and agencies to shape concepts, lead creative production, and bring ambitious ideas to life. AI is a big part of how I create, but the story always comes first.",a3:"I also help companies turn their capabilities into compelling pitches, presentations, and creative proposals, giving business development teams a clear story to sell, backed by a vision for how it can actually be made.",a4a:"Based in Dubai.",a4b:"I take the work seriously.",a4c:"Myself, a little less.",aCta:"Work with me",
 brand:"Mostafa Elsayaad",role:"Creative Producer & AI Creative Director",nWork:"Work",nServices:"Services",nProcess:"Process",nPackages:"Packages",nFilms:"Film work",nCta:"Start a project",
 h1a:"Ideas that",h1b:"render.",lede:"I take a brand from one sentence to finished films, key visuals and pitch decks, with fourteen years of real production behind every frame.",
 cta1:"See the work",cta2:"Brief me in one line",f1:"years in production",f2:"AI films & visuals",f3:"markets: UAE · KSA · Egypt",f4:"native creative",
@@ -1140,7 +1252,7 @@ oBrief:"Your brief",oCopy:"Copy brief",oMail:"Open in email",oWa:"Send on WhatsA
 foot1:"Mostafa Elsayaad · Creative Producer & AI Creative Director · Dubai, UAE",foot2:"All work shown was created with AI under my direction for the brands named.",
 all:"All",copied:"Brief copied",copyFail:"Select the text and copy it",langBtn:"العربية",watch:"Watch",
 briefHead:"NEW BRIEF",bLine:"Idea",bNeed:"Needs",bWhen:"Timeline",bCo:"Brand",bFrom:"From",tbd:"to discuss"},
-ar:{nTd:"دراما العلامات",tdEye:"دراما قصيرة بعلامة تجارية",tdPP:"إدماج المنتج",tdH:"عشرة آلاف مشروب نحو الانتقام",tdTag:"لُفّقت لها التهمة في ساعة، وأمامها ثلاثون يوماً لتستعيد حياتها كوباً بعد كوب.",tdP:"دراما انتقام في دبي من عشر حلقات عمودية، كُتبت لتُظهر كيف تعيش العلامة التجارية داخل الحبكة. لوسيا، أمهر صانعة مشروبات في المدينة، تُلفَّق لها تهمة وتُطرد. طريق عودتها يمرّ بمقهى على القناة وصندوق من «ماي دبي» لم يفتحه أحد. كل علبة تفتحها تُسقط حلقتها في الجرة، وعشرة آلاف حلقة قبل منتصف ليل اليوم الثلاثين تنقذ المقهى وتأشيرتها.",tdJar:"حلقة علبة في الجرة · الهدف ١٠٬٠٠٠",tdOut:"حلقتان متاحتان الآن",tdFl:"نكهات داخل القصة",tdC2:"حلقتان منتجتان · الحلقات العشر مكتوبة",tdDeckB:"افتح عرض العلامة التجارية",tdNote:"مسلسل مقترح بعلامة تجارية، و«ماي دبي» فيه مثال توضيحي، وليس حملة بتكليف من العلامة.",tdMh:"لحظة لـ«ماي دبي» في كل حلقة",tdMp:"المنتج لا يقطع القصة أبداً. يُكتشَف ويُتذوَّق ويُعَدّ ويُسكب، والحبكة تحتاجه في كل مرة.",tdCh:"خمس علب، خمسة مشروبات مميّزة",tdCp:"كل نكهة تتحوّل إلى مشروب في قائمة مقهى جو، وكل معلومة مقروءة كما هي على العلبة.",tdSoon:"مكتوبة",nAbout:"من أنا",aEye:"من أنا",aHi1:"أهلاً، أنا",aHi2:"مصطفى",aRole:"منتج إبداعي ومخرج إبداعي بالذكاء الاصطناعي",a1:"منذ أكثر من أربعة عشر عاماً وأنا أحوّل الأفكار إلى حملات وأفلام وقصص للعلامات التجارية، وأفكّ شيفرة الموجزات التي تبدأ بعبارة «نريد شيئاً مختلفاً».",a2:"أعمل مع العلامات التجارية والوكالات على صياغة الأفكار وقيادة الإنتاج الإبداعي وتحويل الطموحات الكبيرة إلى أعمال حقيقية. الذكاء الاصطناعي جزء أساسي من طريقتي في الإبداع، لكن القصة تأتي دائماً أولاً.",a3:"وأساعد الشركات أيضاً على تحويل قدراتها إلى عروض منافسة وعروض تقديمية ومقترحات إبداعية مقنعة، تمنح فرق تطوير الأعمال قصة واضحة تبيعها، ورؤية عملية لكيفية تنفيذها فعلاً.",a4a:"مقيم في دبي.",a4b:"آخذ العمل بجدية.",a4c:"ونفسي… أقل قليلاً.",aCta:"لنعمل معاً",
+ar:{nTd:"دراما العلامات",tdEye:"دراما قصيرة بعلامة تجارية",tdPP:"إدماج المنتج",tdH:"عشرة آلاف مشروب نحو الانتقام",tdTag:"لُفّقت لها التهمة في ساعة، وأمامها ثلاثون يوماً لتستعيد حياتها كوباً بعد كوب.",tdP:"دراما انتقام في دبي من عشر حلقات عمودية، كُتبت لتُظهر كيف تعيش العلامة التجارية داخل الحبكة. لوسيا، أمهر صانعة مشروبات في المدينة، تُلفَّق لها تهمة وتُطرد. طريق عودتها يمرّ بمقهى على القناة وصندوق من «ماي دبي» لم يفتحه أحد. كل علبة تفتحها تُسقط حلقتها في الجرة، وعشرة آلاف حلقة قبل منتصف ليل اليوم الثلاثين تنقذ المقهى وتأشيرتها.",tdJar:"حلقة علبة في الجرة · الهدف ١٠٬٠٠٠",tdOut:"حلقتان متاحتان الآن",tdFl:"نكهات داخل القصة",tdC2:"حلقتان منتجتان · الحلقات العشر مكتوبة",tdDeckB:"افتح عرض العلامة التجارية",tdNote:"مسلسل مقترح بعلامة تجارية، و«ماي دبي» فيه مثال توضيحي، وليس حملة بتكليف من العلامة.",tdMh:"لحظة لـ«ماي دبي» في كل حلقة",tdMp:"المنتج لا يقطع القصة أبداً. يُكتشَف ويُتذوَّق ويُعَدّ ويُسكب، والحبكة تحتاجه في كل مرة.",tdCh:"خمس علب، خمسة مشروبات مميّزة",tdCp:"كل نكهة تتحوّل إلى مشروب في قائمة مقهى جو، وكل معلومة مقروءة كما هي على العلبة.",tdSoon:"مكتوبة",nSb:"دراما لي أوتو",sbEye:"دراما قصيرة بعلامة تجارية",sbPP:"إدماج داخل السيارة",sbH1:"النجم",sbH2:"في المقعد الخلفي",sbTag:"طلب عشرين دقيقة فقط، ثم اختفى.",sbP:"مسلسل تشويق في الرياض من خمس عشرة حلقة عمودية، بُني حول سيارة Li L9. قبل تسعين دقيقة من أكبر حفلات موسم الرياض، يطلب نجم البوب آرلو فانس من سائقته كلير إيقاف التتبّع، ثم يختفي. كل الأدلة تشير إليها، وفي السيارة نفسها تجد الحقيقة: صوت في مسند الرأس، وريشة جيتار في الصف الثالث، وفيديو عائلي على شاشة السقف.",sbSec:"ثانية لكل حلقة تقريباً",sbLive:"التتبّع متوقف",sbTo:"حتى بدء العرض · موسم الرياض",sbOut:"حلقات متاحة الآن",sbCar:"سيارة واحدة في كل حلقة",sbC2:"٥ حلقات منتَجة · الحلقات الـ١٥ كلها مكتوبة",sbNote:"مسلسل مقترح بعلامة تجارية، قدّمته THREE59 إلى لي أوتو، وليس حملة بتكليف من العلامة.",sbMh:"ميزة من Li L9 في كل حلقة",sbMp:"السيارة لا توقف القصة أبداً. تُخفي الدليل، وتحمل المكالمة، وتحفظ السر، والحبكة تحتاجها في كل مرة.",nAbout:"من أنا",aEye:"من أنا",aHi1:"أهلاً، أنا",aHi2:"مصطفى",aRole:"منتج إبداعي ومخرج إبداعي بالذكاء الاصطناعي",a1:"منذ أكثر من أربعة عشر عاماً وأنا أحوّل الأفكار إلى حملات وأفلام وقصص للعلامات التجارية، وأفكّ شيفرة الموجزات التي تبدأ بعبارة «نريد شيئاً مختلفاً».",a2:"أعمل مع العلامات التجارية والوكالات على صياغة الأفكار وقيادة الإنتاج الإبداعي وتحويل الطموحات الكبيرة إلى أعمال حقيقية. الذكاء الاصطناعي جزء أساسي من طريقتي في الإبداع، لكن القصة تأتي دائماً أولاً.",a3:"وأساعد الشركات أيضاً على تحويل قدراتها إلى عروض منافسة وعروض تقديمية ومقترحات إبداعية مقنعة، تمنح فرق تطوير الأعمال قصة واضحة تبيعها، ورؤية عملية لكيفية تنفيذها فعلاً.",a4a:"مقيم في دبي.",a4b:"آخذ العمل بجدية.",a4c:"ونفسي… أقل قليلاً.",aCta:"لنعمل معاً",
 brand:"مصطفى الصياد",role:"منتج إبداعي ومخرج إبداعي بالذكاء الاصطناعي",nWork:"الأعمال",nServices:"الخدمات",nProcess:"المنهج",nPackages:"الباقات",nFilms:"أعمال الإنتاج",nCta:"ابدأ مشروعك",
 h1a:"أفكارٌ",h1b:"تتحوّل إلى صورة.",lede:"آخذ علامتك التجارية من جملة واحدة إلى أفلام مكتملة وصور رئيسية وعروض تقديمية، ومعي أربعة عشر عاماً من الإنتاج الحقيقي خلف كل لقطة.",
 cta1:"شاهد الأعمال",cta2:"أرسل فكرتك في سطر",f1:"عاماً في الإنتاج",f2:"فيلماً وتصميماً بالذكاء الاصطناعي",f3:"أسواق: الإمارات · السعودية · مصر",f4:"إبداع بلغتين",
@@ -1175,6 +1287,39 @@ const SIX=[
 let lang="en";
 try{const s=localStorage.getItem("me-lang");if(s==="ar"||s==="en")lang=s}catch(e){}
 
+const SB=[
+ {id:"sb-ep01",n:{en:"Episode 01 · 1:19",ar:"الحلقة ٠١ · ١:١٩"},client:{en:"The Superstar in My Back Seat · Episode 01",ar:"النجم في المقعد الخلفي · الحلقة ٠١"},title:{en:"Twenty Minutes",ar:"عشرون دقيقة"},seed:{en:"His phone lights up in the door pocket: “Is it done?”",ar:"هاتفه يضيء في جيب الباب: «هل انتهى الأمر؟»"}},
+ {id:"sb-ep02",n:{en:"Episode 02 · 1:13",ar:"الحلقة ٠٢ · ١:١٣"},client:{en:"The Superstar in My Back Seat · Episode 02",ar:"النجم في المقعد الخلفي · الحلقة ٠٢"},title:{en:"Is It Done?",ar:"هل انتهى الأمر؟"},seed:{en:"A text lands on Jade’s phone: “Got him. On the way.”",ar:"رسالة تصل إلى هاتف جايد: «أمسكناه. في الطريق.»"}},
+ {id:"sb-ep03",n:{en:"Episode 03 · 1:17",ar:"الحلقة ٠٣ · ١:١٧"},client:{en:"The Superstar in My Back Seat · Episode 03",ar:"النجم في المقعد الخلفي · الحلقة ٠٣"},title:{en:"The Log",ar:"السجلّ"},seed:{en:"Her headrest glows: “I sent Tom home. Not you.”",ar:"مسند رأسها يضيء: «أنا مَن أرسل توم إلى البيت، لا أنتِ.»"}},
+ {id:"sb-ep04",n:{en:"Episode 04 · 1:11",ar:"الحلقة ٠٤ · ١:١١"},client:{en:"The Superstar in My Back Seat · Episode 04",ar:"النجم في المقعد الخلفي · الحلقة ٠٤"},title:{en:"Driver Only",ar:"للسائق فقط"},seed:{en:"Ruby Nash goes live: the driver switched off the tracking.",ar:"روبي ناش تبثّ مباشرة: السائقة أوقفت التتبّع."}},
+ {id:"sb-ep05",n:{en:"Episode 05 · 1:00",ar:"الحلقة ٠٥ · ١:٠٠"},client:{en:"The Superstar in My Back Seat · Episode 05",ar:"النجم في المقعد الخلفي · الحلقة ٠٥"},title:{en:"The Pick",ar:"الريشة"},seed:{en:"One press tilts the third row. Two letters: H.V.",ar:"ضغطة واحدة تُميل الصف الثالث. حرفان: H.V."}}];
+const SBSOON=[
+ {img:"p/sb-ep06.jpg",n:{en:"Episode 06",ar:"الحلقة ٠٦"},title:{en:"Statement",ar:"الإفادة"},s:{en:"The ceiling screen wakes on its own: RIYADH_1999.",ar:"شاشة السقف تعمل وحدها: RIYADH_1999."}},
+ {img:"p/sb-ep07.jpg",n:{en:"Episode 07",ar:"الحلقة ٠٧"},title:{en:"Riyadh, 1999",ar:"الرياض، ١٩٩٩"},s:{en:"One search from the back seat, fifteen kilometres away.",ar:"بحث واحد من المقعد الخلفي، على بُعد خمسة عشر كيلومتراً."}},
+ {img:"p/sb-ep08.jpg",n:{en:"Episode 08",ar:"الحلقة ٠٨"},title:{en:"The Race",ar:"السباق"},s:{en:"Jade confesses what she told Arlo that morning.",ar:"جايد تعترف بما قالته لآرلو صباح ذلك اليوم."}},
+ {img:"p/sb-ep09.jpg",n:{en:"Episode 09",ar:"الحلقة ٠٩"},title:{en:"The Letter",ar:"الرسالة"},s:{en:"A letter for every birthday. He never got one.",ar:"رسالة في كل عيد ميلاد، ولم تصله واحدة."}},
+ {img:"p/sb-ep10.jpg",n:{en:"Episode 10",ar:"الحلقة ١٠"},title:{en:"Fifteen Years",ar:"خمسة عشر عاماً"},s:{en:"Driver-only: Nadine admits she kept every envelope.",ar:"المكالمة للسائقة فقط: نادين تعترف بأنها احتفظت بكل الرسائل."}},
+ {img:"p/sb-ep11.jpg",n:{en:"Episode 11",ar:"الحلقة ١١"},title:{en:"Palm Grove",ar:"بالم جروف"},s:{en:"The barrier lifts for the L9 alone.",ar:"الحاجز يرتفع لسيارة L9 وحدها."}},
+ {img:"p/sb-ep12.jpg",n:{en:"Episode 12",ar:"الحلقة ١٢"},title:{en:"Hi, Dad",ar:"مرحباً يا أبي"},s:{en:"Fifteen years, two words.",ar:"خمسة عشر عاماً، وكلمتان."}},
+ {img:"p/sb-ep13.jpg",n:{en:"Episode 13",ar:"الحلقة ١٣"},title:{en:"The Long Way Back",ar:"طريق العودة الطويل"},s:{en:"Side by side in the back, he warms his father’s zone to 25°.",ar:"جنباً إلى جنب في الخلف، يرفع حرارة منطقة والده إلى ٢٥°."}},
+ {img:"p/sb-ep14.jpg",n:{en:"Episode 14",ar:"الحلقة ١٤"},title:{en:"Encore",ar:"الإعادة"},s:{en:"“This one’s for the man in seat 1A.” The seat is empty.",ar:"«هذه للرجل في المقعد 1A.» والمقعد فارغ."}},
+ {img:"p/sb-ep15.jpg",n:{en:"Episode 15",ar:"الحلقة ١٥"},title:{en:"Front Row",ar:"الصف الأول"},s:{en:"“Claire, it’s Henry. I didn’t get on the plane.”",ar:"«كلير، أنا هنري. لم أركب الطائرة.»"}}];
+const SBM=[
+ ["01",{en:"Zero Gravity seats",ar:"مقاعد انعدام الجاذبية"},{en:"His seat, still reclined, after he’s gone.",ar:"مقعده ما زال مائلاً بعد رحيله."},1],
+ ["02",{en:"Tracking log",ar:"سجلّ التتبّع"},{en:"Claire switches the tracking back on and drives to the arena.",ar:"كلير تعيد تشغيل التتبّع وتتجه إلى الساحة."},1],
+ ["03",{en:"Driver-only audio",ar:"صوت للسائق فقط"},{en:"Arlo’s voice, for her ears only.",ar:"صوت آرلو، لأذنيها وحدها."},1],
+ ["04",{en:"29-inch screen",ar:"شاشة ٢٩ بوصة"},{en:"Ruby Nash goes live on the car’s own screen.",ar:"روبي ناش تبثّ مباشرة على شاشة السيارة نفسها."},1],
+ ["05",{en:"One-touch 3rd-row tilt",ar:"إمالة الصف الثالث بلمسة"},{en:"One press, and the guitar pick turns up.",ar:"ضغطة واحدة، فتظهر ريشة الجيتار."},1],
+ ["06",{en:"21-inch ceiling screen",ar:"شاشة السقف ٢١ بوصة"},{en:"A home video wakes above the seats.",ar:"فيديو عائلي يعمل فوق المقاعد."},0],
+ ["07",{en:"Navigation history",ar:"سجلّ الملاحة"},{en:"One search from the back seat leads to Palm Grove.",ar:"بحث واحد من المقعد الخلفي يقود إلى بالم جروف."},0],
+ ["08",{en:"Hands-free calling",ar:"الاتصال دون استخدام اليدين"},{en:"On the highway to Palm Grove, every call stays on the wheel.",ar:"على الطريق السريع إلى بالم جروف، كل مكالمة من المقود."},0],
+ ["09",{en:"29-inch screen",ar:"شاشة ٢٩ بوصة"},{en:"NADINE CALLING lights up the cabin.",ar:"«نادين تتصل» تضيء المقصورة."},0],
+ ["10",{en:"Driver-only audio",ar:"صوت للسائق فقط"},{en:"She takes the call so Jade can’t hear it.",ar:"تأخذ المكالمة كي لا تسمعها جايد."},0],
+ ["11",{en:"Exterior presence",ar:"الحضور الخارجي"},{en:"At the gate, only the L9 gets in.",ar:"عند البوابة، لا يدخل سوى L9."},0],
+ ["12",{en:"The car as witness",ar:"السيارة شاهدة"},{en:"Waiting at the kerb while father and son meet.",ar:"تنتظر عند الرصيف بينما يلتقي الأب وابنه."},0],
+ ["13",{en:"Climate · range extender",ar:"التكييف · موسّع المدى"},{en:"He warms his father’s zone to 25°. The generator keeps them going.",ar:"يدفئ منطقة والده إلى ٢٥°، والمولّد يُبقيهما على الطريق."},0],
+ ["14",{en:"Artist tunnel arrival",ar:"الوصول إلى نفق الفنانين"},{en:"The L9 brakes in the tunnel. Fifteen years of letters, handed back.",ar:"L9 تتوقف في النفق، ورسائل خمسة عشر عاماً تعود إلى صاحبها."},0],
+ ["15",{en:"33-speaker sound",ar:"صوت من ٣٣ سماعة"},{en:"Henry hears his son’s concert, alone in the car.",ar:"هنري يسمع حفل ابنه وحده في السيارة."},0]];
 const TD=[
  {id:"td-ep1",n:{en:"Episode 01 · 2:12",ar:"الحلقة ٠١ · ٢:١٢"},client:{en:"Ten Thousand Drinks to Revenge · Episode 01",ar:"عشرة آلاف مشروب نحو الانتقام · الحلقة ٠١"},title:{en:"Framed",ar:"التلفيق"},seed:{en:"A red light on the terrace blinks off. “Who’s out there?”",ar:"ضوء أحمر ينطفئ على السطح. «مَن هناك؟»"}},
  {id:"td-ep2",n:{en:"Episode 02 · 1:53",ar:"الحلقة ٠٢ · ١:٥٣"},client:{en:"Ten Thousand Drinks to Revenge · Episode 02",ar:"عشرة آلاف مشروب نحو الانتقام · الحلقة ٠٢"},title:{en:"The Discovery",ar:"الاكتشاف"},seed:{en:"Joe’s son calls Adrian: “He’s smiling.”",ar:"ابن جو يتصل بأدريان: «إنه يبتسم.»"}}];
@@ -1358,6 +1503,8 @@ function render(){
   const sb=T[lang].ssBand.map(x=>`<span>${esc(x)}</span>`).join("");$("#ssRow").innerHTML=sb+sb+sb+sb;
   $("#tdEps").innerHTML=TD.map((e,i)=>`<button class="tdep" type="button" data-i="${i}" aria-label="${esc(L(e.client))}: ${esc(L(e.title))}"><img src="p/${e.id}.jpg" alt="" loading="lazy"><span class="pl">${playSVG}</span><span class="m"><span class="n">${esc(L(e.n))}</span><h3>${esc(L(e.title))}</h3><span class="s">${esc(L(e.seed))}</span></span></button>`).join("")+TDSOON.map(e=>`<div class="tdep soon"><img src="${e.img}" alt="" loading="lazy"><span class="lock">${esc(T[lang].tdSoon)}</span><span class="m"><span class="n">${esc(L(e.n))}</span><h3>${esc(L(e.title))}</h3><span class="s">${esc(L(e.s))}</span></span></div>`).join("");
   $("#tdRail").innerHTML=TDM.map(([n,t,x,c,out])=>`<div class="tdm" style="--c:${c}"><span class="e">EP ${n}</span><h4>${esc(L(t))}</h4><p>${esc(L(x))}</p>${out?`<span class="out">${lang==="ar"?"متاحة":"OUT NOW"}</span>`:""}</div>`).join("");
+  $("#sbEps").innerHTML=SB.map((e,i)=>`<button class="sbep" type="button" data-i="${i}" aria-label="${esc(L(e.client))}: ${esc(L(e.title))}"><img src="p/${e.id}.jpg" alt="" loading="lazy"><span class="pl">${playSVG}</span><span class="m"><span class="n">${esc(L(e.n))}</span><h3>${esc(L(e.title))}</h3><span class="s">${esc(L(e.seed))}</span></span></button>`).join("")+SBSOON.map(e=>`<div class="sbep soon"><img src="${e.img}" alt="" loading="lazy"><span class="lock">${esc(T[lang].tdSoon)}</span><span class="m"><span class="n">${esc(L(e.n))}</span><h3>${esc(L(e.title))}</h3><span class="s">${esc(L(e.s))}</span></span></div>`).join("");
+  $("#sbRail").innerHTML=SBM.map(([n,t,x,out])=>`<div class="sbm${out?" isout":""}"><span class="e">EP ${n}</span><h4>${esc(L(t))}</h4><p>${esc(L(x))}</p></div>`).join("");
   $("#tdCans").innerHTML=TDCANS.map(([k,d,f,c,b,dk])=>`<div class="tdcan${dk?" dark":""}" style="--b:${b}"><img src="i/td-can-${k}.jpg" alt="Mai Dubai ${esc(f.en)} can" loading="lazy"><b>${esc(d)}</b><span>${esc(L(f))}</span><em>${esc(L(c))}</em></div>`).join("");
   $("#ebEps").innerHTML=EB.map((e,i)=>`<button class="slep" type="button" data-i="${i}" aria-label="${esc(L(e.client))}: ${esc(L(e.title))}"><img src="p/${e.id}.jpg" alt="" loading="lazy"><span class="pl">${playSVG}</span><span class="m"><span class="n">${esc(L(e.n))}</span><h3>${esc(L(e.title))}</h3></span></button>`).join("")+`<div class="slep soon"><img src="i/eb-warrant.jpg" alt="" loading="lazy"><span class="m"><span class="n">${esc(T[lang].ebSoonN)}</span><h3>${esc(T[lang].ebSoonT)}</h3></span></div>`;
   $("#spEps").innerHTML=STORM.map((e,i)=>`<button class="slep" type="button" data-i="${i}" aria-label="${esc(L(e.client))}: ${esc(L(e.title))}"><img src="p/${e.id}.jpg" alt="" loading="lazy"><span class="pl">${playSVG}</span><span class="m"><span class="n">${esc(L(e.n))}</span><h3>${esc(L(e.title))}</h3></span></button>`).join("");
@@ -1399,7 +1546,7 @@ let mio=null;
 /* lightbox */
 let lbList=[],lbI=0;
 function openLB(kind,i){
-  lbList=kind==="film"?FILMS:kind==="reel"?REELS.filter(r=>cat==="all"||r.cat===cat):kind==="six"?SIX:kind==="seven"?SEVEN:kind==="storm"?STORM:kind==="dragon"?EB:kind==="td"?TD:[{id:"onewish",client:{en:"Original micro-drama · Trailer",ar:"دراما مصغّرة أصلية · الإعلان"},title:{en:"One Wish Before Dawn",ar:"أمنية قبل الفجر"},seed:{en:"One night. One wish. One love that costs a life.",ar:"ليلة واحدة. أمنية واحدة. وحبٌّ ثمنه حياة."}}];
+  lbList=kind==="film"?FILMS:kind==="reel"?REELS.filter(r=>cat==="all"||r.cat===cat):kind==="six"?SIX:kind==="seven"?SEVEN:kind==="storm"?STORM:kind==="dragon"?EB:kind==="td"?TD:kind==="sb"?SB:[{id:"onewish",client:{en:"Original micro-drama · Trailer",ar:"دراما مصغّرة أصلية · الإعلان"},title:{en:"One Wish Before Dawn",ar:"أمنية قبل الفجر"},seed:{en:"One night. One wish. One love that costs a life.",ar:"ليلة واحدة. أمنية واحدة. وحبٌّ ثمنه حياة."}}];
   if(kind==="reel"){const id=REELS[i].id;i=lbList.findIndex(r=>r.id===id)}
   lbI=i;$("#lb").hidden=false;document.body.style.overflow="hidden";showLB();$("#lbX").focus();
 }
@@ -1465,6 +1612,13 @@ $("#slEps").addEventListener("click",e=>{const b=e.target.closest(".slep");if(b)
 
 
 /* Ten Thousand Drinks to Revenge */
+const sbV=$("#sbVid");
+const sbIO=new IntersectionObserver(es=>es.forEach(en=>{if(reduce)return;if(en.isIntersecting){sbV.play().catch(()=>{})}else sbV.pause()}),{threshold:.3});sbIO.observe(sbV);
+$("#sbBtn").onclick=$("#sbWatch").onclick=()=>{sbV.pause();openLB("sb",0)};
+$("#sbEps").addEventListener("click",e=>{const b=e.target.closest(".sbep:not(.soon)");if(b){sbV.pause();openLB("sb",+b.dataset.i)}});
+(function(){const num=$("#sbNum");let done=false,t0=0;const f=s=>{const m=Math.floor(s/60),x=s%60;return `T-${String(m).padStart(2,"0")}:${String(x).padStart(2,"0")}`};
+  new IntersectionObserver((es,o)=>es.forEach(en=>{if(!en.isIntersecting||done)return;done=true;o.disconnect();if(reduce)return;
+    let s=5400;const id=setInterval(()=>{s--;num.textContent=f(s);if(s<=5340)clearInterval(id)},1000)}),{threshold:.4}).observe(num);})();
 const tdV=$("#tdVid");
 const tdIO=new IntersectionObserver(es=>es.forEach(en=>{if(reduce)return;if(en.isIntersecting){tdV.play().catch(()=>{})}else tdV.pause()}),{threshold:.3});tdIO.observe(tdV);
 $("#tdBtn").onclick=$("#tdWatch").onclick=()=>{tdV.pause();openLB("td",0)};
@@ -1492,7 +1646,7 @@ $("#peekRow").innerHTML=[0,1,4,6,7,12,14,21,30,31].map(i=>`<button type="button"
 function dkShow(i){const n=SRC.length;dkI=(i+n)%n;dkImg.src=SRC[dkI];$("#dkIdx").textContent=`${pad(dkI+1)} / ${pad(n)}`;
   R.querySelectorAll("#dkStrip button").forEach(b=>{const on=+b.dataset.k===dkI;b.setAttribute("aria-current",on);if(on)b.scrollIntoView({block:"nearest",inline:"center"})});
   [dkI+1,dkI+2].forEach(k=>{if(k<n){const im=new Image();im.src=SRC[k]}})}
-function dkOpen(i,list){dkLast=document.activeElement;owV.pause();ssV.pause();slV.pause();spV.pause();ebV.pause();tdV.pause();dkFill(list||DECK);dk.hidden=false;document.body.style.overflow="hidden";dkShow(i||0);$("#dkX").focus()}
+function dkOpen(i,list){dkLast=document.activeElement;owV.pause();ssV.pause();slV.pause();spV.pause();ebV.pause();tdV.pause();sbV.pause();dkFill(list||DECK);dk.hidden=false;document.body.style.overflow="hidden";dkShow(i||0);$("#dkX").focus()}
 $("#stillsRow").addEventListener("click",e=>{const b=e.target.closest(".stillbtn");if(b)dkOpen(+b.dataset.k,STILL_SRC)});
 function dkClose(){dk.hidden=true;document.body.style.overflow="";dkLast&&dkLast.focus&&dkLast.focus()}
 $("#deckOpen").onclick=()=>dkOpen(0,DECK);
@@ -1512,6 +1666,10 @@ const SLDECK=Array.from({length:35},(_,i)=>`d/sl-${pad(i+1)}.jpg`);
 $("#slPeek").innerHTML=[0,2,8,10,13,14,15,17,18,30].map(i=>`<button type="button" data-k="${i}" aria-label="Open Seven Lives deck at page ${i+1}"><img src="${SLDECK[i]}" alt="" loading="lazy"></button>`).join("");
 $("#slPeek").addEventListener("click",e=>{const b=e.target.closest("button");if(b)dkOpen(+b.dataset.k,SLDECK)});
 $("#slDeck").onclick=()=>dkOpen(0,SLDECK);
+const SBDECK=Array.from({length:38},(_,i)=>`d/sb-${pad(i+1)}.jpg`);
+$("#sbPeek").innerHTML=[0,2,3,4,6,11,12,16,18,34].map(i=>`<button type="button" data-k="${i}" aria-label="Open The Superstar in My Back Seat deck at page ${i+1}"><img src="${SBDECK[i]}" alt="" loading="lazy"></button>`).join("");
+$("#sbPeek").addEventListener("click",e=>{const b=e.target.closest("button");if(b)dkOpen(+b.dataset.k,SBDECK)});
+$("#sbDeck").onclick=()=>dkOpen(0,SBDECK);
 const TDDECK=Array.from({length:38},(_,i)=>`d/td-${pad(i+1)}.jpg`);
 $("#tdPeek").innerHTML=[0,1,7,8,9,18,20,30,31,36].map(i=>`<button type="button" data-k="${i}" aria-label="Open Ten Thousand Drinks to Revenge deck at page ${i+1}"><img src="${TDDECK[i]}" alt="" loading="lazy"></button>`).join("");
 $("#tdPeek").addEventListener("click",e=>{const b=e.target.closest("button");if(b)dkOpen(+b.dataset.k,TDDECK)});
