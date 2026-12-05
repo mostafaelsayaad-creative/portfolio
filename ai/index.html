@@ -281,6 +281,31 @@ html[lang="ar"] .sp .tagline{font:500 clamp(18px,1.8vw,24px) var(--f-display);le
 .sp .slep h3{font:600 clamp(15px,1.35vw,20px)/1.15 "Cinzel",Georgia,serif;letter-spacing:.03em}
 #spPeek button:hover{border-color:#E8D39A}
 @media(min-width:861px){.sp .sleps{grid-template-columns:repeat(5,minmax(0,1fr))}}
+/* From Dockhand to Dragon King — original micro-drama (soot, ember, gold) */
+.eb{background:#0E0A08}
+.eb .slbg{opacity:.42}
+.eb::after{background:linear-gradient(180deg,var(--ink) 0%,rgba(14,10,8,.38) 26%,rgba(14,10,8,.84) 72%,var(--ink) 100%)}
+.eb .eyebrow{color:#F2C46B}
+.eb .new{background:#E4963A;color:#110D0A}
+.eb .ebpre{font:600 clamp(14px,1.4vw,20px) "Cinzel",Georgia,serif;letter-spacing:.32em;text-transform:uppercase;color:#EADFC6;margin-top:18px;max-width:none}
+.eb h2{font:800 clamp(50px,7.4vw,118px)/.94 "Cinzel",Georgia,serif;text-transform:none;letter-spacing:.02em;margin-top:6px;color:#F2C46B;text-shadow:0 0 54px rgba(228,150,58,.45)}
+html[lang="ar"] .eb .ebpre{font:500 clamp(18px,1.8vw,26px) var(--f-display);letter-spacing:0}
+html[lang="ar"] .eb h2{font:800 clamp(48px,7vw,104px)/1.05 var(--f-display);letter-spacing:0}
+.eb .tagline{color:#EADFC6}
+.eb p{color:#D8CDB6}
+.eb .slvid{border-color:#1C1510;box-shadow:0 30px 80px rgba(0,0,0,.65),0 0 0 1px rgba(228,150,58,.4),0 0 70px rgba(228,150,58,.12)}
+.eb .slvid .tc i{border-color:#E4963A;box-shadow:0 0 12px rgba(228,150,58,.95)}
+.eb .slep{border-color:rgba(242,196,107,.2);background:#1C1510}
+.eb .slep .n{color:#F2C46B}
+.eb .slep h3{font:600 clamp(16px,1.45vw,22px)/1.15 "Cinzel",Georgia,serif;letter-spacing:.03em;color:#EADFC6}
+html[lang="ar"] .eb .slep h3{font:700 clamp(17px,1.6vw,22px) var(--f-display);letter-spacing:0}
+.eb .slep .m{background:linear-gradient(0deg,rgba(14,10,8,.97) 35%,rgba(14,10,8,0))}
+.eb .slep:hover .pl{background:#E4963A}
+.eb .slep.soon{cursor:default}
+.eb .slep.soon img{opacity:.62}
+.eb .slep.soon:hover img{transform:none}
+.eb .slep.soon .n{color:#B9A98C}
+#ebPeek button:hover{border-color:#E4963A}
 @media(max-width:860px){.slgrid{grid-template-columns:1fr}.slgrid .slvid{order:-1}.sleps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:860px){.ssgrid{grid-template-columns:1fr}.sseps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:861px) and (max-width:1100px){.sseps{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -774,6 +799,44 @@ html[lang="ar"] .msvc li{font-family:var(--f-body)}
   </div>
 </section>
 
+<section id="dragonking" class="sl eb">
+  <img class="slbg" src="i/eb-keyart.jpg" alt="" loading="lazy" decoding="async">
+  <div class="wrap slgrid">
+    <div>
+      <span class="eyebrow"><span class="new" data-t="ssNew">NEW</span><span data-t="ebEye">Original micro-drama series</span></span>
+      <p class="ebpre" data-t="ebPre">From Dockhand to</p>
+      <h2 data-t="ebH">Dragon King</h2>
+      <p class="tagline" data-t="ebTag">He was born to burn. She was born to stop him.</p>
+      <p data-t="ebP">A fantasy drama in ten vertical chapters of about a minute each. Twelve years after the Iron Veil burned his village, Kael hauls crates on the docks of Sereth and hides the one thing the empire swore was dead: he is half dragon. The only healer who can quiet his fire is the daughter of the man who lit it, and her blood is leading the hunters to his door. Written, designed and directed by me with AI.</p>
+      <div class="ostats">
+        <div><b>10</b><span data-t="ss1">episodes</span></div>
+        <div><b><bdi>~60s</bdi></b><span data-t="st2">per episode</span></div>
+        <div><b>3</b><span data-t="eb3">episodes out now</span></div>
+        <div><b>9:16</b><span data-t="st3">vertical, mobile-first</span></div>
+      </div>
+      <dl class="credits">
+        <div><dt data-t="c1t">Role</dt><dd data-t="c1">Creator · Writer · Director · AI Artist</dd></div>
+        <div><dt data-t="c2t">Status</dt><dd data-t="ebC2">3 episodes produced · all 10 written</dd></div>
+      </dl>
+      <div class="ctas" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:28px">
+        <button class="btn btn-gold" type="button" id="ebWatch" data-t="ebCta">Watch episode 1</button>
+        <button class="btn btn-ghost" type="button" id="ebDeck" data-t="oDeck">Open the series deck</button>
+      </div>
+    </div>
+    <button class="slvid" id="ebBtn" type="button" aria-label="Watch From Dockhand to Dragon King, episode 1">
+      <video id="ebVid" src="m/eb-hook.mp4" poster="i/eb-poster.jpg" muted loop playsinline preload="none"></video>
+      <span class="tc" aria-hidden="true"><i></i>EMBERBORN</span>
+    </button>
+  </div>
+  <div class="wrap">
+    <div class="sleps" id="ebEps"></div>
+    <div class="peek">
+      <span class="eyebrow" data-t="peek">Inside the deck · tap any page</span>
+      <div class="peekrow" id="ebPeek"></div>
+    </div>
+  </div>
+</section>
+
 <section id="stormprince" class="sl sp">
   <img class="slbg" src="i/sp-keyart.jpg" alt="" loading="lazy" decoding="async">
   <div class="wrap slgrid">
@@ -1099,6 +1162,8 @@ foot1:"مصطفى الصياد · منتج إبداعي ومخرج إبداعي 
 all:"الكل",copied:"تم نسخ الموجز",copyFail:"حدّد النص وانسخه",langBtn:"English",watch:"شاهد",
 briefHead:"موجز جديد",bLine:"الفكرة",bNeed:"الاحتياج",bWhen:"الإطار الزمني",bCo:"العلامة",bFrom:"من",tbd:"للنقاش"}
 };
+Object.assign(T.en,{ebEye:"Original micro-drama series",ebPre:"From Dockhand to",ebH:"Dragon King",ebTag:"He was born to burn. She was born to stop him.",ebP:"A fantasy drama in ten vertical chapters of about a minute each. Twelve years after the Iron Veil burned his village, Kael hauls crates on the docks of Sereth and hides the one thing the empire swore was dead: he is half dragon. The only healer who can quiet his fire is the daughter of the man who lit it, and her blood is leading the hunters to his door. Written, designed and directed by me with AI.",eb3:"episodes out now",ebC2:"3 episodes produced · all 10 written",ebCta:"Watch episode 1",ebSoonN:"Chapters 04–10",ebSoonT:"Written. Waiting for a home."});
+Object.assign(T.ar,{ebEye:"مسلسل دراما مصغّرة أصلي",ebPre:"من عامل ميناء إلى",ebH:"ملك التنانين",ebTag:"وُلد ليحترق. ووُلدت لتوقفه.",ebP:"دراما فانتازية في عشرة فصول عمودية، مدة كل فصل نحو دقيقة. بعد اثني عشر عاماً على إحراق «الحجاب الحديدي» لقريته، يحمل كايل الصناديق على أرصفة سيريث ويُخفي الشيء الوحيد الذي أقسمت الإمبراطورية أنه انقرض: نصفه تنّين. والمعالِجة الوحيدة القادرة على تهدئة ناره هي ابنة الرجل الذي أشعلها، ودمها يقود الصيّادين إلى بابه. كتابة وتصميم وإخراج بالذكاء الاصطناعي.",eb3:"حلقات متاحة الآن",ebC2:"٣ حلقات منتَجة · ١٠ حلقات مكتوبة",ebCta:"شاهد الحلقة الأولى",ebSoonN:"الفصول ٠٤–١٠",ebSoonT:"مكتوبة. بانتظار منصّة."});
 const L=o=>o[lang]||o.en;
 const SIX=[
  {id:"ss-ep1",n:{en:"Episode 01 · 0:42",ar:"الحلقة ٠١ · ٠:٤٢"},client:{en:"Six Seconds · Episode 01",ar:"ست ثوانٍ · الحلقة ٠١"},title:{en:"The Price",ar:"الثمن"},seed:{en:"“I’m here to buy my brother back.”",ar:"«جئت لأشتري أخي.»"}},
@@ -1133,6 +1198,10 @@ const TDCANS=[
  ["figs","The Truce",{en:"Figs",ar:"تين"},{en:"Sweetened with date juice",ar:"مُحلّى بعصير التمر"},"#4A3A57",0],
  ["sparkling","Canal Breeze",{en:"Sparkling Water",ar:"مياه فوّارة"},{en:"Zero sodium",ar:"خالٍ من الصوديوم"},"#1E4A45",0],
  ["tonic","The Second Pour",{en:"Tonic Water",ar:"مياه تونيك"},{en:"Low sodium",ar:"منخفض الصوديوم"},"#C9A15B",1]];
+const EB=[
+ {id:"eb-ep1",n:{en:"Episode 01 · 1:02",ar:"الحلقة ٠١ · ١:٠٢"},client:{en:"From Dockhand to Dragon King · Episode 01",ar:"من عامل ميناء إلى ملك التنانين · الحلقة ٠١"},title:{en:"Nothing Left",ar:"لم يبقَ شيء"},seed:{en:"“Not now. Not again.”",ar:"«ليس الآن. ليس مجدداً.»"}},
+ {id:"eb-ep2",n:{en:"Episode 02 · 0:55",ar:"الحلقة ٠٢ · ٠:٥٥"},client:{en:"From Dockhand to Dragon King · Episode 02",ar:"من عامل ميناء إلى ملك التنانين · الحلقة ٠٢"},title:{en:"The Burning",ar:"الاشتعال"},seed:{en:"“Wake the Commander. A dragon breathes in Sereth.”",ar:"«أيقظوا القائد. تنّينٌ يتنفّس في سيريث.»"}},
+ {id:"eb-ep3",n:{en:"Episode 03 · 0:47",ar:"الحلقة ٠٣ · ٠:٤٧"},client:{en:"From Dockhand to Dragon King · Episode 03",ar:"من عامل ميناء إلى ملك التنانين · الحلقة ٠٣"},title:{en:"The Healer",ar:"المعالِجة"},seed:{en:"“Forgive me, Father. I didn’t tell them. Not yet.”",ar:"«سامحني يا أبي. لم أخبرهم. ليس بعد.»"}}];
 const STORM=[
  {id:"sp-ep1",n:{en:"Episode 01 · 1:30",ar:"الحلقة ٠١ · ١:٣٠"},client:{en:"The Storm Prince · Episode 01",ar:"أمير العاصفة · الحلقة ٠١"},title:{en:"The Night Aldrheim Burned",ar:"ليلة احتراق ألدرهايم"},seed:{en:"“Everyone cheered. Nobody asked me.”",ar:"«هتف الجميع. ولم يسألني أحد.»"}},
  {id:"sp-ep2",n:{en:"Episode 02 · 0:52",ar:"الحلقة ٠٢ · ٠:٥٢"},client:{en:"The Storm Prince · Episode 02",ar:"أمير العاصفة · الحلقة ٠٢"},title:{en:"The Winter Rose",ar:"وردة الشتاء"},seed:{en:"“The axe hears you, boy. It goes quiet when you lie.”",ar:"«الفأس تسمعك يا فتى. تصمت حين تكذب.»"}},
@@ -1290,6 +1359,7 @@ function render(){
   $("#tdEps").innerHTML=TD.map((e,i)=>`<button class="tdep" type="button" data-i="${i}" aria-label="${esc(L(e.client))}: ${esc(L(e.title))}"><img src="p/${e.id}.jpg" alt="" loading="lazy"><span class="pl">${playSVG}</span><span class="m"><span class="n">${esc(L(e.n))}</span><h3>${esc(L(e.title))}</h3><span class="s">${esc(L(e.seed))}</span></span></button>`).join("")+TDSOON.map(e=>`<div class="tdep soon"><img src="${e.img}" alt="" loading="lazy"><span class="lock">${esc(T[lang].tdSoon)}</span><span class="m"><span class="n">${esc(L(e.n))}</span><h3>${esc(L(e.title))}</h3><span class="s">${esc(L(e.s))}</span></span></div>`).join("");
   $("#tdRail").innerHTML=TDM.map(([n,t,x,c,out])=>`<div class="tdm" style="--c:${c}"><span class="e">EP ${n}</span><h4>${esc(L(t))}</h4><p>${esc(L(x))}</p>${out?`<span class="out">${lang==="ar"?"متاحة":"OUT NOW"}</span>`:""}</div>`).join("");
   $("#tdCans").innerHTML=TDCANS.map(([k,d,f,c,b,dk])=>`<div class="tdcan${dk?" dark":""}" style="--b:${b}"><img src="i/td-can-${k}.jpg" alt="Mai Dubai ${esc(f.en)} can" loading="lazy"><b>${esc(d)}</b><span>${esc(L(f))}</span><em>${esc(L(c))}</em></div>`).join("");
+  $("#ebEps").innerHTML=EB.map((e,i)=>`<button class="slep" type="button" data-i="${i}" aria-label="${esc(L(e.client))}: ${esc(L(e.title))}"><img src="p/${e.id}.jpg" alt="" loading="lazy"><span class="pl">${playSVG}</span><span class="m"><span class="n">${esc(L(e.n))}</span><h3>${esc(L(e.title))}</h3></span></button>`).join("")+`<div class="slep soon"><img src="i/eb-warrant.jpg" alt="" loading="lazy"><span class="m"><span class="n">${esc(T[lang].ebSoonN)}</span><h3>${esc(T[lang].ebSoonT)}</h3></span></div>`;
   $("#spEps").innerHTML=STORM.map((e,i)=>`<button class="slep" type="button" data-i="${i}" aria-label="${esc(L(e.client))}: ${esc(L(e.title))}"><img src="p/${e.id}.jpg" alt="" loading="lazy"><span class="pl">${playSVG}</span><span class="m"><span class="n">${esc(L(e.n))}</span><h3>${esc(L(e.title))}</h3></span></button>`).join("");
   $("#slEps").innerHTML=SEVEN.map((e,i)=>`<button class="slep" type="button" data-i="${i}" aria-label="${esc(L(e.client))}: ${esc(L(e.title))}"><img src="p/${e.id}.jpg" alt="" loading="lazy"><span class="pl">${playSVG}</span><span class="m"><span class="n">${esc(L(e.n))}</span><h3>${esc(L(e.title))}</h3></span></button>`).join("");
   $("#ssEps").innerHTML=SIX.map((e,i)=>`<button class="ssep" type="button" data-i="${i}" aria-label="${esc(L(e.client))}: ${esc(L(e.title))}"><img src="p/${e.id}.jpg" alt="" loading="lazy"><span class="pl">${playSVG}</span><span class="m"><span class="n">${esc(L(e.n))}</span><h3>${esc(L(e.title))}</h3></span></button>`).join("");
@@ -1329,7 +1399,7 @@ let mio=null;
 /* lightbox */
 let lbList=[],lbI=0;
 function openLB(kind,i){
-  lbList=kind==="film"?FILMS:kind==="reel"?REELS.filter(r=>cat==="all"||r.cat===cat):kind==="six"?SIX:kind==="seven"?SEVEN:kind==="storm"?STORM:kind==="td"?TD:[{id:"onewish",client:{en:"Original micro-drama · Trailer",ar:"دراما مصغّرة أصلية · الإعلان"},title:{en:"One Wish Before Dawn",ar:"أمنية قبل الفجر"},seed:{en:"One night. One wish. One love that costs a life.",ar:"ليلة واحدة. أمنية واحدة. وحبٌّ ثمنه حياة."}}];
+  lbList=kind==="film"?FILMS:kind==="reel"?REELS.filter(r=>cat==="all"||r.cat===cat):kind==="six"?SIX:kind==="seven"?SEVEN:kind==="storm"?STORM:kind==="dragon"?EB:kind==="td"?TD:[{id:"onewish",client:{en:"Original micro-drama · Trailer",ar:"دراما مصغّرة أصلية · الإعلان"},title:{en:"One Wish Before Dawn",ar:"أمنية قبل الفجر"},seed:{en:"One night. One wish. One love that costs a life.",ar:"ليلة واحدة. أمنية واحدة. وحبٌّ ثمنه حياة."}}];
   if(kind==="reel"){const id=REELS[i].id;i=lbList.findIndex(r=>r.id===id)}
   lbI=i;$("#lb").hidden=false;document.body.style.overflow="hidden";showLB();$("#lbX").focus();
 }
@@ -1378,6 +1448,10 @@ $("#ssBtn").onclick=$("#ssWatch").onclick=()=>{ssV.pause();openLB("six",0)};
 $("#ssEps").addEventListener("click",e=>{const b=e.target.closest(".ssep");if(b){ssV.pause();openLB("six",+b.dataset.i)}});
 
 /* The Storm Prince */
+const ebV=$("#ebVid");
+const ebIO=new IntersectionObserver(es=>es.forEach(en=>{if(reduce)return;if(en.isIntersecting){ebV.play().catch(()=>{})}else ebV.pause()}),{threshold:.3});ebIO.observe(ebV);
+$("#ebBtn").onclick=$("#ebWatch").onclick=()=>{ebV.pause();openLB("dragon",0)};
+$("#ebEps").addEventListener("click",e=>{const b=e.target.closest("button.slep");if(b){ebV.pause();openLB("dragon",+b.dataset.i)}});
 const spV=$("#spVid");
 const spIO=new IntersectionObserver(es=>es.forEach(en=>{if(reduce)return;if(en.isIntersecting){spV.play().catch(()=>{})}else spV.pause()}),{threshold:.3});spIO.observe(spV);
 $("#spBtn").onclick=$("#spWatch").onclick=()=>{spV.pause();openLB("storm",0)};
@@ -1418,7 +1492,7 @@ $("#peekRow").innerHTML=[0,1,4,6,7,12,14,21,30,31].map(i=>`<button type="button"
 function dkShow(i){const n=SRC.length;dkI=(i+n)%n;dkImg.src=SRC[dkI];$("#dkIdx").textContent=`${pad(dkI+1)} / ${pad(n)}`;
   R.querySelectorAll("#dkStrip button").forEach(b=>{const on=+b.dataset.k===dkI;b.setAttribute("aria-current",on);if(on)b.scrollIntoView({block:"nearest",inline:"center"})});
   [dkI+1,dkI+2].forEach(k=>{if(k<n){const im=new Image();im.src=SRC[k]}})}
-function dkOpen(i,list){dkLast=document.activeElement;owV.pause();ssV.pause();slV.pause();spV.pause();tdV.pause();dkFill(list||DECK);dk.hidden=false;document.body.style.overflow="hidden";dkShow(i||0);$("#dkX").focus()}
+function dkOpen(i,list){dkLast=document.activeElement;owV.pause();ssV.pause();slV.pause();spV.pause();ebV.pause();tdV.pause();dkFill(list||DECK);dk.hidden=false;document.body.style.overflow="hidden";dkShow(i||0);$("#dkX").focus()}
 $("#stillsRow").addEventListener("click",e=>{const b=e.target.closest(".stillbtn");if(b)dkOpen(+b.dataset.k,STILL_SRC)});
 function dkClose(){dk.hidden=true;document.body.style.overflow="";dkLast&&dkLast.focus&&dkLast.focus()}
 $("#deckOpen").onclick=()=>dkOpen(0,DECK);
@@ -1426,6 +1500,10 @@ $("#peekRow").addEventListener("click",e=>{const b=e.target.closest("button");if
 $("#ssPeek").innerHTML=[0,3,6,8,10,11,12,15,18,26].map(i=>`<button type="button" data-k="${i}" aria-label="Open Six Seconds deck at page ${i+1}"><img src="${SSDECK[i]}" alt="" loading="lazy"></button>`).join("");
 $("#ssPeek").addEventListener("click",e=>{const b=e.target.closest("button");if(b)dkOpen(+b.dataset.k,SSDECK)});
 $("#ssDeck").onclick=()=>dkOpen(0,SSDECK);
+const EBDECK=Array.from({length:21},(_,i)=>`d/eb-${pad(i+1)}.jpg`);
+$("#ebPeek").innerHTML=[0,2,3,4,5,9,10,14,17,19].map(i=>`<button type="button" data-k="${i}" aria-label="Open From Dockhand to Dragon King deck at page ${i+1}"><img src="${EBDECK[i]}" alt="" loading="lazy"></button>`).join("");
+$("#ebPeek").addEventListener("click",e=>{const b=e.target.closest("button");if(b)dkOpen(+b.dataset.k,EBDECK)});
+$("#ebDeck").onclick=()=>dkOpen(0,EBDECK);
 const SPDECK=Array.from({length:28},(_,i)=>`d/sp-${pad(i+1)}.jpg`);
 $("#spPeek").innerHTML=[0,2,3,6,8,13,14,19,23,26].map(i=>`<button type="button" data-k="${i}" aria-label="Open The Storm Prince deck at page ${i+1}"><img src="${SPDECK[i]}" alt="" loading="lazy"></button>`).join("");
 $("#spPeek").addEventListener("click",e=>{const b=e.target.closest("button");if(b)dkOpen(+b.dataset.k,SPDECK)});

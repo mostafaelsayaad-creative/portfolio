@@ -176,6 +176,8 @@ ai("sorbonne-abu-dhabi", "Sorbonne University Abu Dhabi", "Weaving Tomorrow", "a
    [("suadwomen", "Weaving Tomorrow"), ("suadasmr", ""), ("suadorient", "")], DIR)
 ai("icaur", "iCAUR", "Mission Complete", "ai", [("mission", "Mission Complete"), ("gameplay", ""), ("reev", ""), ("sf17", "")], DIR)
 ai("equestrian-heritage", "Equestrian heritage", "Heritage in Motion", "ai", [("horses", "Heritage in Motion"), ("hf0421", "")], DIR)
+ai("from-dockhand-to-dragon-king", "From Dockhand to Dragon King", "Original micro-drama", "drama",
+   [("eb-hook", "Teaser")] + [(f"eb-ep{i}", f"Episode {i}") for i in range(1, 4)], MADE, line="He was born to burn. She was born to stop him.")
 ai("ten-thousand-drinks-to-revenge", "Ten Thousand Drinks to Revenge", "Branded micro-drama", "drama",
    [("td-hook", "Teaser"), ("td-ep1", "Episode 1"), ("td-ep2", "Episode 2")], MADE + ["Spec branded series. Mai Dubai is the example brand, not a commissioned campaign."], line="Framed in one hour. Thirty days to pour her way back.")
 ai("the-storm-prince", "The Storm Prince Refused His Bride for a Mortal", "Original micro-drama", "drama",
@@ -185,6 +187,7 @@ ai("six-seconds", "Six Seconds", "Original micro-drama", "drama",
 ai("seven-lives", "Seven Lives", "Original micro-drama", "drama",
    [("sevenlives", "Trailer")] + [(f"sl-ep{i}", f"Episode {i}") for i in range(1, 5)], MADE, line="Six lives spent. One kept.")
 ai("one-wish-before-dawn", "One Wish Before Dawn", "Original micro-drama", "drama", [("onewish", "Trailer")], MADE, line="Every wish has a price.")
+out[[p["id"] for p in out].index("from-dockhand-to-dragon-king")]["cover"] = "ai/i/eb-keyart.jpg"
 out[-3]["cover"] = "ai/i/ss-keyart.jpg"; out[-2]["cover"] = "ai/i/sl-keyart.jpg"; out[-4]["cover"] = "ai/i/sp-keyart.jpg"
 
 byid = {p["id"]: p for p in out}
