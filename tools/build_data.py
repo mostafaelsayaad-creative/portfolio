@@ -167,6 +167,7 @@ def ai(pid, client, title, cats, files, credits=(), images=(), line=""):
                 "videos": vids, "images": imgs, "credits": list(credits), "link": "", "line": line})
 MADE = ["Written and directed by Mostafa Elsayaad, made with AI."]
 DIR = ["Directed by Mostafa Elsayaad, made with AI."]
+ai("nahool-the-floor-is-cream", "Nahool on Roblox", "The Floor Is Cream", "ai", [("nahool", "")], DIR, line="What if the living room floor turned to cream?")
 ai("rawaa-rice-the-longer-table", "Rawaa Rice", "The Longer Table", "ai", [("rawaa", "")], DIR,
    ["rsheet.jpg", "r1.jpg", "r2.jpg", "r3.jpg", "r4.jpg", "r5.jpg"])
 ai("lynk-co-900-qafila", "LYNK & CO 900", "Qafila", "ai", [("qafila169", "Qafila"), ("mainchar", "Main Character")], DIR)
@@ -187,6 +188,7 @@ ai("six-seconds", "Six Seconds", "Original micro-drama", "drama",
 ai("seven-lives", "Seven Lives", "Original micro-drama", "drama",
    [("sevenlives", "Trailer")] + [(f"sl-ep{i}", f"Episode {i}") for i in range(1, 5)], MADE, line="Six lives spent. One kept.")
 ai("one-wish-before-dawn", "One Wish Before Dawn", "Original micro-drama", "drama", [("onewish", "Trailer")], MADE, line="Every wish has a price.")
+out[[p["id"] for p in out].index("nahool-the-floor-is-cream")]["loop"] = "ai/x/c/nahool.mp4"
 out[[p["id"] for p in out].index("from-dockhand-to-dragon-king")]["cover"] = "ai/i/eb-keyart.jpg"
 out[-3]["cover"] = "ai/i/ss-keyart.jpg"; out[-2]["cover"] = "ai/i/sl-keyart.jpg"; out[-4]["cover"] = "ai/i/sp-keyart.jpg"
 
@@ -197,7 +199,7 @@ for i, (pid, key) in enumerate(FEATURED):
     byid[pid]["loop"] = f"media/reel/f-{key}.mp4"
 # keep each brand's other films right after its featured film in the type sections
 FOLLOW = {"hublot-x-seddiqi-75th-anniversary": 2.1, "hublot-x-seddiqi-big-bang-75th-silver": 2.2,
-          "skechers-back-to-school": 3.1}
+          "skechers-back-to-school": 3.1, "nahool-the-floor-is-cream": 8}
 out.sort(key=lambda p: p.get("feat", FOLLOW.get(p["id"], 99)))   # stable: featured first, the rest keep their order
 
 pov = vinfo("v/x/pov.mp4")
