@@ -13,5 +13,5 @@ To add a film: drop the mp4 in `media/v/<project number>/`, add a poster jpg wit
 
 ## AI portfolio pages (`/ai/`)
 - `ai/index.html`: the current live AI site.
-- `ai/new.html` + `ai/x/`: new design preview (work first, neon night theme). Not linked, noindex.
+- `ai/new.html` + `ai/x/`: new design preview (yellow, black and paper grounds; films play inside the profile portrait). Not linked, noindex.
 - `ai/city.html` + `ai/city/`: DRAFT kept for later, a walkable 3D street. Source in `tools/city`. Not linked, noindex.
