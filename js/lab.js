@@ -111,6 +111,17 @@
     var tcs = $$('.vf-tc');
     onScroll.push(function () { var t = timecode(window.scrollY); tcs.forEach(function (n) { n.textContent = t; }); });
     lightInView('.film,.reel');
+    /* the paper he is holding follows the story you point at */
+    var now = document.getElementById('nowReading'), prs = $$('.pr');
+    var read = function (a) {
+      prs.forEach(function (x) { x.classList.toggle('on', x === a); });
+      if (now) now.textContent = a.getAttribute('data-now');
+    };
+    prs.forEach(function (a) {
+      a.addEventListener('pointerenter', function () { read(a); });
+      a.addEventListener('focus', function () { read(a); });
+    });
+    if (prs[0]) read(prs[0]);
   }
 
   onScroll.forEach(function (f) { f(); });
