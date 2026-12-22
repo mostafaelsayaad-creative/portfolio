@@ -153,6 +153,9 @@ out[[p["id"] for p in out].index("saudi-german-health")]["cover"] = "media/c/sgh
 extra("vatika-whatsyourflavour", "Vatika Fruitamin", "#WhatsYourFlavour on TikTok", "",
       [("v/x/case-vatika.mp4", "Case film")], [], 12)
 
+extra("dubai-mallathon-case-film", "Dubai Mallathon", "A whole city in motion", "",
+      [("v/x/case-mallathon.mp4", "Case film")], ["Video production department led by Mostafa Elsayaad", "Agency: THREE59"], 12)
+
 # AI studio work lives in ai/ (the AI portfolio site); reference its files instead of copying them.
 def ai(pid, client, title, cats, files, credits=(), images=(), line=""):
     vids = []
@@ -189,6 +192,8 @@ ai("six-seconds", "Six Seconds", "Original micro-drama", "drama",
 ai("seven-lives", "Seven Lives", "Original micro-drama", "drama",
    [("sevenlives", "Trailer")] + [(f"sl-ep{i}", f"Episode {i}") for i in range(1, 5)], MADE, line="Six lives spent. One kept.")
 ai("one-wish-before-dawn", "One Wish Before Dawn", "Original micro-drama", "drama", [("onewish", "Trailer")], MADE, line="Every wish has a price.")
+ai("loveena-where-fairy-tales-come-true", "Loveena Clinic", "Where Fairy Tales Come True", "music", [("loveena", "Music video")], DIR, line="What if the mirror's answer lived in Dubai?")
+_l = out.pop(); _l["loop"] = "ai/x/c/loveena.mp4"; out.insert([p["id"] for p in out].index("three59-just-one-tweak") + 1, _l)   # music videos: right after Just One Tweak
 out[[p["id"] for p in out].index("raffa-coffee-a-cup-between-us")]["loop"] = "ai/x/c/raffa.mp4"
 out[[p["id"] for p in out].index("nahool-the-floor-is-cream")]["loop"] = "ai/x/c/nahool.mp4"
 _n = out[[p["id"] for p in out].index("nahool-the-floor-is-cream")]; _n["cover"] = _n["videos"][0]["poster"] = "ai/p/nahool.jpg?v=2"   # new cover image, same file name

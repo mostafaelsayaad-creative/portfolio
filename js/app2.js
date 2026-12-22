@@ -77,10 +77,12 @@
       films: function (n) { return n + (n === 1 ? ' film' : ' films'); }, photos: function (n) { return n + (n === 1 ? ' photo' : ' photos'); },
       episodes: function (n) { return n + (n === 1 ? ' episode' : ' episodes'); },
       showAll: function (n) { return 'Show all ' + n; },
-      casesE: 'Case studies', casesH: 'Two campaigns with numbers', playCase: 'Play the case film',
+      casesE: 'Case studies', casesH: 'Three campaigns, up close', playCase: 'Play the case film',
       c1H: 'Treva: a rap song for the home economist',
       c1P: "The brief was to reach homemakers in Saudi Arabia. We wrote a rap song that calls them the household's economists and shot it as a music video.",
       c2H: 'Vatika Fruitamin: #WhatsYourFlavour', c2P: 'A jingle built for TikTok and a set of films for the hair-mask range.',
+      c3H: 'Dubai Mallathon: a whole city in motion', c3P: 'Dubai turned its malls into running tracks, and THREE59 covered the event. I led the video production department: photographers, videographers, content creators and editors, working as one team.',
+      stMalls: 'Malls', stRuns: 'Runs', stRaces: 'Races', vDaily: 'Daily', vWeekly: 'Weekly',
       stSales: 'Increase in sales', stReach: 'Reach', stCtr: 'Click-through rate', stTraffic: 'Increase in traffic',
       caseNote: "Figures as reported in the campaign's case film.",
       btsE: 'On set', btsH: 'Behind the scenes', btsP: 'Some of the shoot days, before the edit.',
@@ -164,10 +166,12 @@
       films: function (n) { return n + ' فيلم'; }, photos: function (n) { return n + ' صورة'; },
       episodes: function (n) { return n + ' حلقات'; },
       showAll: function (n) { return 'اعرض الكل (' + n + ')'; },
-      casesE: 'دراسات حالة', casesH: 'حملتان بالأرقام', playCase: 'شاهد فيلم الحملة',
+      casesE: 'دراسات حالة', casesH: 'ثلاث حملات عن قرب', playCase: 'شاهد فيلم الحملة',
       c1H: 'تريفا: أغنية راب لاقتصادية المنزل',
       c1P: 'كان المطلوب الوصول إلى ربّات البيوت في السعودية. كتبنا أغنية راب تسمّيهنّ «اقتصاديات المنزل»، وصوّرناها فيديو كليب.',
       c2H: 'فاتيكا فروتامين: ‎#WhatsYourFlavour', c2P: 'جِنغل صُمّم لتيك توك مع مجموعة أفلام لسلسلة أقنعة الشعر.',
+      c3H: 'دبي مولاثون: مدينة كاملة تتحرّك', c3P: 'حوّلت دبي مراكز التسوّق إلى مضامير للجري، وتولّت THREE59 تغطية الحدث. قدتُ قسم إنتاج الفيديو: مصوّرون وصنّاع محتوى ومونتيرون يعملون فريقًا واحدًا.',
+      stMalls: 'مراكز تسوّق', stRuns: 'الجري', stRaces: 'السباقات', vDaily: 'يومي', vWeekly: 'أسبوعية',
       stSales: 'زيادة في المبيعات', stReach: 'وصول', stCtr: 'نسبة النقر', stTraffic: 'زيادة في الزيارات',
       caseNote: 'الأرقام كما وردت في فيلم الحملة.',
       btsE: 'في موقع التصوير', btsH: 'كواليس التصوير', btsP: 'أيام من مواقع التصوير، قبل المونتاج.',
@@ -182,7 +186,7 @@
       curPlay: 'تشغيل', curView: 'عرض الصور', tabsPrev: 'الأقسام السابقة', tabsNext: 'أقسام أخرى'
     }
   };
-  var VT_AR = { 'Hero film': 'الفيلم الرئيسي', 'Behind the scenes': 'الكواليس', 'Case film': 'فيلم الحملة', 'CEO interview': 'لقاء الرئيس التنفيذي', 'Film': 'الفيلم', 'Trailer': 'الإعلان التشويقي', 'TV commercial': 'الإعلان التلفزيوني' };
+  var VT_AR = { 'Hero film': 'الفيلم الرئيسي', 'Behind the scenes': 'الكواليس', 'Case film': 'فيلم الحملة', 'CEO interview': 'لقاء الرئيس التنفيذي', 'Film': 'الفيلم', 'Trailer': 'الإعلان التشويقي', 'TV commercial': 'الإعلان التلفزيوني', 'Music video': 'فيديو كليب' };
   // One line under each selected project (shown on hover).
   var SEED = {
     'ajmal-perfumes-untold-stories': ['Hero film, behind the scenes and a CEO interview for the Untold Stories campaign.', 'الفيلم الرئيسي والكواليس ولقاء الرئيس التنفيذي لحملة Untold Stories.'],
@@ -200,8 +204,8 @@
       en: ['TV commercials', 'Hero films for TV and digital. I take them from the script through casting, the shoot and post to the final master.'],
       ar: ['الإعلانات التلفزيونية', 'أفلام رئيسية للتلفزيون والمنصات الرقمية. أتولّاها من النص إلى الكاستينغ والتصوير والمونتاج حتى النسخة النهائية.'] },
     { id: 'music', kind: 'wide',
-      en: ['Music videos', 'Songs written for brands and shot as full music videos: the Treva rap for Saudi homemakers, and Just One Tweak, which I wrote and directed.'],
-      ar: ['الأغاني المصوّرة', 'أغانٍ تُكتب للعلامات وتُصوَّر فيديو كليب كاملًا، مثل أغنية الراب لتريفا في السعودية، وأغنية Just One Tweak التي كتبتها وأخرجتها.'] },
+      en: ['Music videos', 'Songs written for brands and shot as full music videos: the Treva rap for Saudi homemakers, and Just One Tweak, which I wrote and directed. The newest is a fairy tale for Loveena Clinic, made with AI.'],
+      ar: ['الأغاني المصوّرة', 'أغانٍ تُكتب للعلامات وتُصوَّر فيديو كليب كاملًا، مثل أغنية الراب لتريفا في السعودية، وأغنية Just One Tweak التي كتبتها وأخرجتها. وأحدثها حكاية خيالية لعيادة لوفينا، صُنعت بالذكاء الاصطناعي.'] },
     { id: 'drama', kind: 'drama',
       en: ['Micro-drama', 'Vertical series that I write and direct with AI: five originals, and two branded series built around product placement: The Superstar in My Back Seat for Li Auto, and Ten Thousand Drinks to Revenge. Episodes run one to two minutes.'],
       ar: ['الدراما القصيرة', 'مسلسلات عمودية أكتبها وأخرجها بالذكاء الاصطناعي: خمسة أصلية، ومسلسلان بعلامات تجارية مبنيّان على إدماج المنتج: «النجم في المقعد الخلفي» لـ«لي أوتو»، و«عشرة آلاف مشروب نحو الانتقام». مدة الحلقة من دقيقة إلى دقيقتين.'] },

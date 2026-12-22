@@ -757,3 +757,6 @@ html[lang=ar] .door-img,html[lang=ar] .door::after{transform:scaleX(-1)}
   .af-door{display:none}
 }
 
+
+/* case figures that are words, not numbers */
+html[lang=ar] .case .stats dd.word{font-size:clamp(28px,2.8vw,40px);line-height:1.5}
