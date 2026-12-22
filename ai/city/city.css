@@ -113,3 +113,6 @@ form#brief{display:grid;gap:16px}#brief label,#brief legend{font-weight:600}#bri
 .top{align-items:center}.top a,.top button{line-height:1.5}
 .cards .tags span,.cards .b:not(.hot){background:var(--ink)}.row+.small{margin-top:14px!important}dialog header strong{line-height:1.2}
 @media(max-width:820px){#key{height:66dvh}}
+@media(max-width:820px){#scan div{display:none}}
+#start picture{display:contents}
+@media(max-width:1180px){#rail button:not(.on):not(:hover):not(:focus-visible) span{opacity:0}}

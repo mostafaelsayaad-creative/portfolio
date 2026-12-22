@@ -190,6 +190,11 @@ export function createWorld(canvas, opts) {
   const rg = new THREE.BufferGeometry(); rg.setAttribute('position', new THREE.BufferAttribute(rp, 3)); rg.setAttribute('k', new THREE.BufferAttribute(rk, 1));
   const rain = new THREE.LineSegments(rg, new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: { t: { value: 0 }, c: { value: new THREE.Vector3() } }, vertexShader: `attribute float k; uniform float t; uniform vec3 c; varying float a; void main(){ vec3 p=position; p.y-=t*15.; p.x-=t*1.2; p=mod(p-c+vec3(13.,2.,17.),vec3(26.,18.,34.))-vec3(13.,2.,17.)+c; p.y+=k*.42; p.x+=k*.034; a=mix(.0,.34,k); gl_Position=projectionMatrix*viewMatrix*vec4(p,1.); }`, fragmentShader: `varying float a; void main(){ gl_FragColor=vec4(.62,.86,.9,a*.62); }` })); rain.frustumCulled = false; scene.add(rain);
 
+  /* only the stretch of street you can actually see gets drawn: the fog hides the rest */
+  const roam = new Set([ground, sky, rain, st, ...people.map(p => p.m), ...boats.map(b => b.m)]); const marks = Array.from({ length: 121 }, (_, i) => { const s = -15 + i * 3; return { s, p: at(s).p }; });
+  const stat = scene.children.filter(o => !roam.has(o) && !o.isLineSegments).map(o => { let b = 1e9, bs = 0; marks.forEach(m => { const d = (m.p.x - o.position.x) ** 2 + (m.p.z - o.position.z) ** 2; if (d < b) { b = d; bs = m.s; } }); return { o, s: bs }; }); let seenAt = 1e9; const FAR = low ? 95 : 150;
+  function cull() { if (Math.abs(S.s - seenAt) < 2) return; seenAt = S.s; stat.forEach(x => { const d = x.s - S.s; x.o.visible = d > -18 && d < FAR; }); }
+
   /* ---------- post ---------- */
   let comp = null, bloom, fin; const G = { glitch: 0 };
   function post() { comp = new EffectComposer(renderer, new THREE.WebGLRenderTarget(innerWidth, innerHeight, { type: THREE.HalfFloatType, samples: 4 })); comp.addPass(new RenderPass(scene, cam)); bloom = new UnrealBloomPass(new THREE.Vector2(innerWidth / 2, innerHeight / 2), .46, .62, .62); comp.addPass(bloom); comp.addPass(new OutputPass());
@@ -213,7 +218,7 @@ export function createWorld(canvas, opts) {
 
   const clock = new THREE.Clock(); let alive = true, fps = 60, fT = 0, fN = 0, look = new THREE.Vector3();
   function frame() {
-    if (!alive) return; requestAnimationFrame(frame); const dt = Math.min(clock.getDelta(), .05), t = clock.elapsedTime; if (S.paused && !S.force) return; S.force = false;
+    if (!alive) return; requestAnimationFrame(frame); const raw = clock.getDelta(), dt = Math.min(raw, .1), t = clock.elapsedTime; if (S.paused && !S.force) return; S.force = false;
     if (S.to != null) { const d = S.to - S.s; S.v = THREE.MathUtils.clamp(d * 2.4, -26, 26); if (Math.abs(d) < .05) { S.to = null; S.v = 0; } } else { S.v += S.walk * (S.run ? 26 : 13) * dt; S.v *= Math.exp(-dt * 3.1); S.v = THREE.MathUtils.clamp(S.v, -9, S.run ? 11 : 7); }
     S.s = THREE.MathUtils.clamp(S.s + S.v * dt, 0, END); if (S.s === 0 || S.s === END) S.v *= .5; S.step += Math.abs(S.v) * dt;
     let ay = 0; looks.forEach(([c, y, w]) => { ay += y * Math.exp(-Math.pow((S.s - c + 4.5) / w, 2)); });
@@ -227,9 +232,9 @@ export function createWorld(canvas, opts) {
     boats.forEach(({ m, i }) => { const c = Math.floor((S.s + 60) / 90) * 90 + i * 34, k = ((t * .035 + i * .37) % 1) * 2 - 1, a = at(c + 26, k * 34, 17 + i * 3 + Math.sin(t * .6 + i) * .5); m.position.copy(a.p); m.rotation.y = a.yaw; });
     steam.forEach(p => { const k = (t * .16 + p.ph) % 1; p.m.position.y = 1 + k * 5; p.m.material.opacity = Math.sin(k * Math.PI) * .09; p.m.scale.setScalar(.7 + k * 1.4); p.m.rotation.y = cam.rotation.y; });
     for (let i = lazy.length - 1; i >= 0; i--) if (lazy[i].s < S.s + 62 && lazy[i].s > S.s - 20) { lazy[i].go(); lazy.splice(i, 1); }
-    films(dt); if (hover) onHover(hover.userData.it, box(hover));
+    cull(); st.material.opacity = THREE.MathUtils.smoothstep(S.s, 341 - 100, 341 - 62); films(dt); if (hover) onHover(hover.userData.it, box(hover));
     G.glitch *= Math.exp(-dt * 7); if (comp) { fin.uniforms.t.value = t % 100; fin.uniforms.g.value = G.glitch; comp.render(dt); } else renderer.render(scene, cam);
-    onTick(S.s, S.v, dt); fT += dt; fN++; if (fT > 2.5) { fps = fN / fT; fT = fN = 0; if (t > 6 && fps < 26 && opts.adapt !== false) { if (comp) { comp.dispose && comp.dispose(); comp = null; renderer.setPixelRatio(1); size(); } } }
+    onTick(S.s, S.v, dt); fT += raw; fN++; if (fT > 2.5) { fps = fN / fT; fT = fN = 0; if (t > 5 && opts.adapt !== false && document.visibilityState === 'visible') { if (fps < 32 && comp) { comp.dispose(); comp = null; renderer.setPixelRatio(1); size(); } else if (fps < 24 && renderer.getPixelRatio() > .75) { renderer.setPixelRatio(.75); size(); } } }
   }
   return {
     S, G, start() { frame(); }, setLang(l) { lang = l; signs.forEach(x => x.draw()); }, redraw() { signs.forEach(x => x.draw()); }, pick, hover(m) { if (m !== hover) { hover = m; if (!m) onHover(null); } return m ? m.userData.it : null; },
