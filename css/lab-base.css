@@ -1,0 +1,89 @@
+/* Shared pieces for the redesign proposals (lab-a..d). Loaded after site2.css, before each direction's own sheet. */
+
+/* the photographs' palette: neutral greys, black, one red */
+:root{--red:#C8102E;--red-2:#F23F52;--bone:#F1F1EF;--soot:#0A0A0A}
+
+/* journey lines: the narrator's voice between sections */
+.jr{display:grid;gap:6px;margin:0 0 clamp(22px,3vw,34px)}
+.jr-k{display:block}
+.jr-t{display:block;max-width:60ch}
+.jr-note{display:inline-block}
+
+/* narrator photographs */
+.me{margin:0;position:relative}
+.me img{width:100%;height:100%;object-fit:cover}
+.me figcaption{font-size:14px;margin-top:10px}
+
+/* reveal: content is visible unless script is running and motion is allowed */
+@media (prefers-reduced-motion:no-preference){
+  html.jsr [data-r]{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1)}
+  html.jsr [data-r].in{opacity:1;transform:none}
+}
+
+/* the B/W world: retire the old gradients and the AI site's indigo skin */
+.grad{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--red-2)}
+.ai-skin{--ink:var(--soot);--ink-2:#151515;--ink-3:#262626;--mute:#A7A7A3;--ember:var(--red-2);--rose:var(--red);--cursor:#F1F1EF;--line:rgba(255,255,255,.12);--grad:none}
+.tdx{background:var(--soot)}
+.tdx::after{background:linear-gradient(180deg,var(--soot) 0%,rgba(10,10,10,.7) 22%,rgba(10,10,10,.88) 75%,var(--soot) 100%)}
+.tdx-bg{filter:grayscale(1)}
+.tdx .eyebrow{color:#E9E9E6}
+.tdx-new,.btn-brass{background:var(--red);color:#fff}
+.tdx-h,.tdx-num,.tdx-cans figcaption{color:#F4F4F2}
+.tdx-tag{color:#DADAD6}
+.tdx-fill b{background:var(--red)}
+.tdx-jar{border-color:rgba(255,255,255,.14);background:rgba(10,10,10,.55)}
+.tdx-ph,.tdx-ph.c{border-color:#1A1A1A;background:#1A1A1A;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.1)}
+.tdx-ph .rec{background:rgba(10,10,10,.6)}
+.tdx-ph .rec i{background:var(--red-2);box-shadow:none}
+.ai{background:var(--soot)}
+.ai::before{background:linear-gradient(180deg,var(--soot) 0%,rgba(10,10,10,.25) 25%,rgba(10,10,10,.55) 60%,var(--soot) 100%)}
+.ai-bg{filter:grayscale(1) brightness(.6)}
+.sec.ai-skin{background:var(--soot)}
+.hot,.btn-hot,.cur{background:var(--red)}
+.tabs a[aria-current="true"]{background:var(--red);color:#fff}
+.nav-prog,.prog{background:var(--red)}
+.ticks li::before{background:var(--red);border-radius:0}
+
+/* a light page: used by the directions that live on paper or a white cyc */
+.light{--ink:var(--bone);--ink-2:#E5E5E2;--ink-3:#CDCDC9;--paper:#121212;--mute:#55554F;--ember:var(--red);--rose:var(--red);--cursor:var(--red);--line:rgba(0,0,0,.14);--hot:var(--red);color-scheme:light}
+html.light-root{background:var(--bone)}
+.light .nav{background:rgba(241,241,239,.86);border-bottom-color:rgba(0,0,0,.12)}
+.light .tabs a:hover{background:rgba(0,0,0,.06);color:#111}
+.light .lang{border-color:rgba(0,0,0,.25)}
+.light .btn-ghost{border-color:rgba(0,0,0,.35);color:#111;background:transparent}
+.light .btn-ghost:hover{border-color:#111}
+.light .marquee img{filter:invert(1);opacity:.55}
+.light .head .sub,.light .sec .head .sub,.light .case-body p,.light .feat-text>p,.light .pov-text p,.light .sv p{color:#44443F}
+.light .sec:nth-of-type(even):not(.ai-skin){background:#E9E9E6}
+.light .film,.light .reel,.light .case-media{color:#F4F4F2}
+.light .film .seed,.light .reel .line{color:#E4E4E0}
+.light .film .client,.light .reel .client{color:#FF5A6A}
+.light .clip,.light .sv{background:#fff;border-color:rgba(0,0,0,.1)}
+.light .screen,.light .deck,.light .thumbs img{border-color:rgba(0,0,0,.12);box-shadow:0 24px 60px rgba(0,0,0,.14)}
+.light .tab-arrow{background:var(--bone);color:#111;border-color:rgba(0,0,0,.15)}
+.light .foot{color:#55554F}
+.light .viewer{--ink:#0A0A0A;--ink-2:#161616;--ink-3:#262626;--paper:#F1F1EF;--mute:#A7A7A3;--line:rgba(255,255,255,.12);--cursor:#F1F1EF;color:#F1F1EF;background:#0A0A0A}
+.light .ai-skin,.light .tdx,.light .ai{color:#F1F1EF;--paper:#F1F1EF}
+.light .ai .btn-ghost,.light .tdx .btn-ghost,.light .ai-skin .btn-ghost{border-color:rgba(255,255,255,.35);color:#F1F1EF}
+.light .ai-skin .tabs a,.light .sec.ai-skin .head .sub{color:#B9B9B4}
+.light :focus-visible{outline-color:var(--red)}
+
+@media (prefers-reduced-motion:reduce){
+  [data-r]{opacity:1!important;transform:none!important}
+}
+
+/* contact: words and the narrator's last photograph side by side */
+.ct-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,4vw,60px);align-items:center}
+@media(max-width:900px){.ct-grid{grid-template-columns:1fr}}
+
+/* the way back to the proposals page */
+.lab-back{position:fixed;z-index:60;inset-block-end:16px;inset-inline-start:16px;padding:9px 14px;background:#111;color:#fff;font:600 13px var(--f-body);text-decoration:none;border-radius:4px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.lab-back:hover{background:var(--red)}
+
+/* contrast: red and grey that read on both grounds */
+.light .grad{color:var(--red)}
+.light .ai .grad,.light .ai-skin .grad,.light .tdx .grad{color:var(--red-2)}
+.light .lede{color:#3A3A36}
+.light .ai .lede,.light .tdx .lede,.light .ai .head .sub,.light .ai-skin .lede{color:#C9C9C4}
+.light .screen-bar{color:#BDBDB8}
+.tdx-cans figcaption{text-shadow:0 1px 6px rgba(0,0,0,.55)}

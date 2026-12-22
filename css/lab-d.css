@@ -1,0 +1,115 @@
+/* D · Viewfinder. You are looking through the camera on a white cyc: frame lines, a running timecode,
+   focus brackets that land on whatever film you point at, and on-set calls between sections. */
+.v-d{--bone:#E4E4E1;--ink:#E4E4E1;--ink-2:#D6D6D2;--f-display:"Saira Condensed","Alexandria",system-ui,sans-serif;--f-body:"Saira","Readex Pro",system-ui,sans-serif;--f-mono:"JetBrains Mono",ui-monospace,monospace}
+html[lang=ar] .v-d{--f-display:"Alexandria",system-ui,sans-serif;--f-body:"Readex Pro",system-ui,sans-serif}
+html.light-root:has(.v-d){background:#E4E4E1}
+.v-d{background:#E4E4E1;font-family:var(--f-body)}
+.v-d h1,.v-d h2,.v-d h3{font-family:var(--f-display);font-weight:700;letter-spacing:0;text-transform:uppercase}
+html[lang=ar] .v-d h1,html[lang=ar] .v-d h2,html[lang=ar] .v-d h3{text-transform:none;letter-spacing:-.01em}
+.v-d h2{font-size:clamp(40px,5.8vw,88px);line-height:.9}
+.v-d .film h3,.v-d .reel h3{letter-spacing:.01em}
+::selection{background:var(--red);color:#fff}
+.v-d .nav{background:rgba(228,228,225,.88)}
+.v-d .sec:nth-of-type(even):not(.ai-skin){background:#DADAD6}
+
+.v-d #work .head .eyebrow,.v-d #press .head .eyebrow,.v-d #cases .head .eyebrow,.v-d #bts .head .eyebrow,.v-d #services .head>div>.eyebrow,.v-d .ai-in>.eyebrow,.v-d #contact .eyebrow{display:none}
+.v-d .eyebrow{font:500 12px var(--f-mono);letter-spacing:.04em;color:var(--mute)}
+.v-d .ai-skin .eyebrow,.v-d .tdx .eyebrow{color:#BDBDB8}
+
+/* nav: REC and the timecode */
+.vf-nav{display:flex;align-items:center;gap:7px;font:500 12px var(--f-mono);color:#111;direction:ltr;white-space:nowrap}
+.vf-nav i{width:8px;height:8px;border-radius:50%;background:var(--red-2);animation:rec 1.2s steps(1) infinite}
+.vf-nav b{font-weight:500;font-variant-numeric:tabular-nums}
+@keyframes rec{50%{opacity:0}}
+@media(max-width:560px){.vf-nav span{display:none}}
+
+/* on-set calls: a black slate tag, then the line */
+.v-d .jr{gap:10px}
+.v-d .jr-k{justify-self:start;display:inline-flex;align-items:center;gap:8px;background:#111;color:#F1F1EF;font:700 15px var(--f-display);letter-spacing:.06em;text-transform:uppercase;padding:6px 12px 5px}
+.v-d .jr-k::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red-2)}
+html[lang=ar] .v-d .jr-k{letter-spacing:0;text-transform:none;font-family:var(--f-body);font-size:14px}
+.v-d .jr-t{font:400 clamp(17px,1.5vw,21px)/1.45 var(--f-body);color:#33332F}
+.v-d .ai .jr-k,.v-d .tdx .jr-k{background:#F1F1EF;color:#111}
+.v-d .ai .jr-t,.v-d .tdx .jr-t{color:#CFCFCA}
+
+/* hero: the reel through the viewfinder */
+.hero-d{min-height:min(900px,calc(100svh - 113px));color:#fff;--paper:#fff}
+.hero-d::after{background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,0) 30%,rgba(0,0,0,.2) 60%,rgba(0,0,0,.72))}
+.hero-d video{filter:none}
+.vf{position:absolute;inset:clamp(14px,3vw,36px);z-index:1;pointer-events:none;color:#fff;font:500 12px var(--f-mono);letter-spacing:.04em;text-shadow:0 1px 3px rgba(0,0,0,.5);direction:ltr}
+.vf-c{position:absolute;width:34px;height:34px;border:2px solid rgba(255,255,255,.9)}
+.vf-c.tl{top:0;left:0;border-right:0;border-bottom:0}.vf-c.tr{top:0;right:0;border-left:0;border-bottom:0}
+.vf-c.bl{bottom:0;left:0;border-right:0;border-top:0}.vf-c.br{bottom:0;right:0;border-left:0;border-top:0}
+.vf-x{position:absolute;left:50%;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;background:linear-gradient(#fff,#fff) center/2px 100% no-repeat,linear-gradient(#fff,#fff) center/100% 2px no-repeat;opacity:.75}
+.vf-top,.vf-bot{position:absolute;left:46px;right:46px;display:flex;justify-content:space-between;gap:16px}
+.vf-top{top:8px}.vf-bot{bottom:8px;justify-content:flex-end;gap:22px}
+.vf-rec{display:flex;align-items:center;gap:7px}
+.vf-rec i{width:9px;height:9px;border-radius:50%;background:var(--red-2);animation:rec 1.2s steps(1) infinite}
+.vf-tc{font-variant-numeric:tabular-nums}
+.vf-bat{display:inline-block;width:22px;height:10px;border:1.5px solid #fff;position:relative}
+.vf-bat i{position:absolute;inset:1.5px 5px 1.5px 1.5px;background:#fff}
+@media(max-width:700px){.vf-bot{display:none}.vf-top span:last-child{display:none}}
+.hero-d .vf-in{position:relative;z-index:2;padding-block:120px clamp(64px,8vw,96px);padding-inline:calc(var(--gut) + clamp(14px,3vw,36px))}
+.v-d .name{font-size:clamp(60px,11vw,180px);line-height:.84;max-width:none}
+.v-d .name span{display:inline}
+.v-d .name span+span{color:var(--red-2)}
+.v-d .roles{display:block;margin-top:14px;font:500 14px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:#E6E6E2}
+html[lang=ar] .v-d .roles{font-family:var(--f-body);letter-spacing:0;text-transform:none}
+.hero-d .jr-k{background:#fff;color:#111}
+.hero-d .jr-t{color:#fff}
+.hero-d .btn-ghost{border-color:rgba(255,255,255,.5);color:#fff;background:rgba(0,0,0,.25)}
+
+/* director's note */
+.note-d{padding-block:clamp(56px,7vw,100px)}
+.note-in{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);align-items:center}
+.v-d .me.editorial img{aspect-ratio:16/9;object-position:30% center}
+.note-text .jr-k{justify-self:start;display:inline-flex;background:#111;color:#F1F1EF;font:700 15px var(--f-display);letter-spacing:.06em;text-transform:uppercase;padding:6px 12px 5px}
+.note-p{font:500 clamp(22px,2.2vw,32px)/1.35 var(--f-body);margin-top:18px;color:#111}
+.note-text .lede{color:#44443F}
+.note-text .facts b{color:var(--red)}
+@media(max-width:900px){.note-in{grid-template-columns:1fr}}
+
+/* the work: square frames, and focus brackets that find the film under the pointer */
+.v-d .film,.v-d .reel,.v-d .clip,.v-d .sv,.v-d .clip-img,.v-d .screen,.v-d .deck,.v-d .thumbs img{border-radius:0}
+.v-d .film:focus-visible,.v-d .reel:focus-visible{border-radius:0}
+.v-d .film::after,.v-d .reel::after{content:"";position:absolute;inset:12px;z-index:3;pointer-events:none;opacity:0;transform:scale(1.08);transition:opacity .25s,transform .45s cubic-bezier(.16,1,.3,1);
+  background:
+    linear-gradient(#fff,#fff) top left/22px 2px no-repeat,linear-gradient(#fff,#fff) top left/2px 22px no-repeat,
+    linear-gradient(#fff,#fff) top right/22px 2px no-repeat,linear-gradient(#fff,#fff) top right/2px 22px no-repeat,
+    linear-gradient(#fff,#fff) bottom left/22px 2px no-repeat,linear-gradient(#fff,#fff) bottom left/2px 22px no-repeat,
+    linear-gradient(#fff,#fff) bottom right/22px 2px no-repeat,linear-gradient(#fff,#fff) bottom right/2px 22px no-repeat}
+.v-d .film:hover::after,.v-d .film:focus-visible::after,.v-d .film.lit::after,.v-d .reel:hover::after,.v-d .reel:focus-visible::after,.v-d .reel.lit::after{opacity:1;transform:none}
+.v-d .film .client,.v-d .reel .client,.v-d .vw-client,.v-d .clip-meta{font-family:var(--f-mono);font-weight:500}
+html[lang=ar] .v-d .film .client,html[lang=ar] .v-d .reel .client{font-family:var(--f-body)}
+.v-d .film .dur{font-family:var(--f-mono);border-radius:0;background:rgba(0,0,0,.55)}
+.v-d .btn{border-radius:0;font-family:var(--f-display);font-size:17px;letter-spacing:.06em;text-transform:uppercase;padding:12px 22px}
+html[lang=ar] .v-d .btn{font-family:var(--f-body);font-size:15px;letter-spacing:0;text-transform:none}
+.v-d .lang,.v-d .tabs a{border-radius:0}
+.v-d .tabs a{font-family:var(--f-display);font-size:14px;letter-spacing:.04em;text-transform:uppercase}
+html[lang=ar] .v-d .tabs a{font-family:var(--f-body);font-size:13px;text-transform:none}
+.v-d .cur{border-radius:0;font-family:var(--f-mono)}
+.v-d .sec .head{border-top:2px solid #111}
+.v-d .sec.ai-skin .head{border-top-color:rgba(255,255,255,.3)}
+.v-d .stats dd{color:var(--red);font-family:var(--f-display)}
+.v-d .clip-h{text-transform:none}
+
+/* photographs */
+.v-d .me.wide{margin:0 0 clamp(36px,5vw,64px)}
+.v-d .me.wide img{aspect-ratio:21/9;object-position:center 35%}
+.v-d .me figcaption{font:500 13px var(--f-mono);color:#55554F}
+html[lang=ar] .v-d .me figcaption{font-family:var(--f-body)}
+
+/* wrap: the director's chair, with the words in the empty half of the frame */
+.v-d #contact{position:relative;padding:0;border-top:0;overflow:hidden}
+.v-d #contact .ct-grid{display:block;position:relative;max-width:none;padding:0}
+.v-d .me.chair{position:relative}
+.v-d .me.chair img{width:100%;aspect-ratio:auto;height:min(92svh,900px);object-fit:cover;object-position:20% center}
+/* physical sides on purpose: the empty half of the photograph is on the right in both languages */
+.v-d #contact .ct-text{position:absolute;z-index:2;top:0;bottom:0;left:46%;right:max(16px,4vw);display:flex;flex-direction:column;justify-content:center}
+.v-d .ct-h{font-size:clamp(40px,5.4vw,92px);line-height:.92}
+.v-d #contact .lede{color:#33332F}
+.v-d #contact>.wrap:last-child{padding-block:24px 64px}
+@media(max-width:900px){
+  .v-d .me.chair img{height:auto;aspect-ratio:16/10;object-position:22% center}
+  .v-d #contact .ct-text{position:relative;inset:auto;padding:32px var(--gut,16px) 0}
+}

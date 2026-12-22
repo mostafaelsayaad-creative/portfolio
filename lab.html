@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Redesign proposals · Mostafa Elsayaad</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300..700&family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<style>
+:root{--bone:#F1F1EF;--ink:#111;--mute:#55554F;--red:#C8102E;--line:rgba(0,0,0,.14)}
+*{box-sizing:border-box}
+html{background:var(--bone)}
+body{margin:0;background:var(--bone);color:var(--ink);font:400 17px/1.75 "Readex Pro",system-ui,sans-serif}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(16px,4vw)}
+header{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px)}
+h1{font:800 clamp(40px,6vw,80px)/1.05 "Readex Pro",sans-serif;letter-spacing:-.02em;margin:0;max-width:16ch}
+h1 span{color:var(--red)}
+.intro{max-width:62ch;color:#33332F;margin-top:18px;font-size:clamp(17px,1.5vw,19px)}
+.keep{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;padding-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+.keep b{color:var(--ink);font-weight:600}
+.grid{display:grid;gap:clamp(48px,6vw,88px);padding-block:clamp(24px,4vw,48px) clamp(72px,9vw,120px)}
+.card{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(22px,3.5vw,52px);align-items:start}
+.shots{position:relative}
+.shots a{display:block;text-decoration:none;border:1px solid var(--line);background:#000;overflow:hidden}
+.shots .desk img{aspect-ratio:16/10;width:100%;object-fit:cover;transition:transform 1s cubic-bezier(.16,1,.3,1)}
+.shots .desk:hover img{transform:scale(1.02)}
+.shots .mob{position:absolute;width:22%;inset-inline-start:-3%;bottom:-8%;border:6px solid #111;border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.shots .mob img{aspect-ratio:390/844;width:100%;object-fit:cover;object-position:top}
+.tag{display:flex;align-items:baseline;gap:12px}
+.tag b{font:800 15px "Archivo",sans-serif;font-stretch:125%;color:var(--red);direction:ltr}
+h2{font:700 clamp(28px,3vw,40px)/1.2 "Readex Pro",sans-serif;margin:6px 0 0}
+h2 small{display:block;font:600 15px "Archivo",sans-serif;font-stretch:110%;color:var(--mute);direction:ltr;text-align:right}
+.thesis{font-size:19px;margin-top:12px;max-width:40ch}
+dl{margin:18px 0 0;display:grid;gap:12px}
+dt{font-weight:600;font-size:14px;color:var(--red)}
+dd{margin:2px 0 0;color:#33332F;font-size:15.5px}
+.open{display:inline-flex;align-items:center;gap:10px;margin-top:22px;background:var(--ink);color:#fff;text-decoration:none;padding:12px 20px;font-weight:600;font-size:15px}
+.open:hover{background:var(--red)}
+.pick{display:inline-block;background:var(--red);color:#fff;font-size:13px;font-weight:600;padding:2px 10px;margin-inline-start:10px;vertical-align:middle}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+footer{border-top:1px solid var(--line);padding-block:28px 60px;color:var(--mute);font-size:15px}
+@media(max-width:900px){.card{grid-template-columns:1fr}.shots{margin-bottom:40px}.shots .mob{width:28%}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>أربعة اقتراحات <span>لتصميم الموقع</span></h1>
+  <p class="intro">كل اقتراح صفحة كاملة وشغّالة: افتح أي واحد، اتنقّل بين الأقسام، شغّل الأفلام، وجرّب العربي والإنجليزي من الزر اللي فوق. الألوان كلها من صورك: أبيض وأسود ودرجات الرمادي، والأحمر لون واحد بس. صورك موجودة كراوي بيحكي، والأفلام هي البطل في كل اقتراح.</p>
+  <div class="keep"><span><b>نفس الأقسام كلها</b> بنفس المحتوى والترتيب</span><span><b>نفس الأفلام والصور</b> ونفس عارض الأفلام</span><span><b>الموقع الحالي</b> ما اتغيّرش</span></div>
+</header>
+
+<main class="wrap grid">
+
+  <article class="card">
+    <div class="shots">
+      <a class="desk" href="lab-b.html"><img src="media/lab/b.webp" alt="الخيط الأحمر على الكمبيوتر" loading="lazy"></a>
+      <a class="mob" href="lab-b.html" tabindex="-1" aria-hidden="true"><img src="media/lab/b-m.webp" alt="" loading="lazy"></a>
+    </div>
+    <div>
+      <div class="tag"><b>B</b></div>
+      <h2>الخيط الأحمر <span class="pick">ترشيحي</span><small>Red thread</small></h2>
+      <p class="thesis">نزول على السلم الحلزوني من صورتك: الدرابزين الأحمر هو شريط تقدّمك في الموقع، والطوابق بتعدّ تنازليًا من ١٤ (سنة خبرة) لحد الباب الأحمر.</p>
+      <dl>
+        <dt>الفكرة اللي بتخلي شغلك هو البطل</dt><dd>الموقع كله أبيض وأسود، والأعمال بس هي اللي بتتلوّن لما تعدّي عليها. الريل في أول الصفحة بيبدأ أبيض وأسود وبعدين يتلوّن لوحده.</dd>
+        <dt>التفاعل</dt><dd>خط أحمر على جنب الصفحة بيطول وانت نازل ومعاه رقم الدور، وصورتك وانت ماشي جنب الحيطة الحمرا بتتحرك مع التمرير. على الموبايل الفيلم بيتلوّن لما يبقى في نص الشاشة.</dd>
+        <dt>صورك المستخدمة</dt><dd>السلم الحلزوني، البروفايل على الأحمر، الحيطة الحمرا، الباب الأحمر.</dd>
+        <dt>الإحساس</dt><dd>أبيض في الأدوار العليا، ويغمق وانت نازل لحد ما توصل الكواليس والتواصل في أسود كامل.</dd>
+      </dl>
+      <a class="open" href="lab-b.html">افتح الاقتراح B</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="shots">
+      <a class="desk" href="lab-a.html"><img src="media/lab/a.webp" alt="ورقة التصوير على الكمبيوتر" loading="lazy"></a>
+      <a class="mob" href="lab-a.html" tabindex="-1" aria-hidden="true"><img src="media/lab/a-m.webp" alt="" loading="lazy"></a>
+    </div>
+    <div>
+      <div class="tag"><b>A</b></div>
+      <h2>ورقة التصوير<small>Call sheet</small></h2>
+      <p class="thesis">الموقع مكتوب كأنه سيناريو: كل قسم مشهد ليه رقم وعنوان (داخلي، خارجي، ليل، نهار)، وتعليقات بقلم أحمر في الهامش.</p>
+      <dl>
+        <dt>الفكرة اللي بتخلي شغلك هو البطل</dt><dd>أول شاشة فيها مونيتور الكاميرا شغّال بالريل، وصورتك وانت بتعمل كادر بإيدك متعلّقة جنبه كبولارويد، ومكتوب عليها بالأحمر «الراوي، لا البطل».</dd>
+        <dt>التفاعل</dt><dd>عدّاد المشاهد في الأعلى بيتابعك (مشهد ٤ من ١٠)، وكلاكيت بيتقفل مع كل مشهد، وخط القلم الأحمر بيترسم تحت العنوان، والتايم كود فوق المونيتور بيجري مع التمرير.</dd>
+        <dt>صورك المستخدمة</dt><dd>الكادر بالأصابع، تصوير الفهيدي، اجتماع ما قبل الإنتاج، كرسي المخرج.</dd>
+        <dt>الإحساس</dt><dd>ورق فاتح، وخط الآلة الكاتبة، وأهدأ الاقتراحات الأربعة.</dd>
+      </dl>
+      <a class="open" href="lab-a.html">افتح الاقتراح A</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="shots">
+      <a class="desk" href="lab-c.html"><img src="media/lab/c.webp" alt="ثقب الباب على الكمبيوتر" loading="lazy"></a>
+      <a class="mob" href="lab-c.html" tabindex="-1" aria-hidden="true"><img src="media/lab/c-m.webp" alt="" loading="lazy"></a>
+    </div>
+    <div>
+      <div class="tag"><b>C</b></div>
+      <h2>ثقب الباب<small>Keyhole</small></h2>
+      <p class="thesis">غرفة مظلمة بتتلصّص عليها من ثقب الباب. أول ما تبدأ تنزل، الكاميرا بتدخل من الثقب لجوّه وتلاقي نفسك جوّه الريل.</p>
+      <dl>
+        <dt>الفكرة اللي بتخلي شغلك هو البطل</dt><dd>صورتك هي الباب، والريل هو اللي ورا الباب. بعد أول تمرير الشاشة كلها بتبقى شغلك.</dd>
+        <dt>التفاعل</dt><dd>الدخول من ثقب الباب مع التمرير. عناوين الصحافة متغطّية بشريط أحمر بيتشال لما تعدّي عليها (رُفعت عنه السرّية). وفي التواصل، كشاف نور بيمشي مع الماوس على صورتك.</dd>
+        <dt>صورك المستخدمة</dt><dd>ثقب الباب، الشريط الأحمر على العينين، البورتريه بالإضاءة الحمرا.</dd>
+        <dt>الإحساس</dt><dd>أسود بالكامل وأكثرهم دراما. أول شاشة محتاجة تمرير أطول شوية قبل ما توصل للأعمال.</dd>
+      </dl>
+      <a class="open" href="lab-c.html">افتح الاقتراح C</a>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="shots">
+      <a class="desk" href="lab-d.html"><img src="media/lab/d.webp" alt="الفيوفايندر على الكمبيوتر" loading="lazy"></a>
+      <a class="mob" href="lab-d.html" tabindex="-1" aria-hidden="true"><img src="media/lab/d-m.webp" alt="" loading="lazy"></a>
+    </div>
+    <div>
+      <div class="tag"><b>D</b></div>
+      <h2>عين الكاميرا<small>Viewfinder</small></h2>
+      <p class="thesis">بتتفرج على الموقع من عدسة الكاميرا: خطوط الكادر، وعلامة REC، وتايم كود بيجري وانت بتنزل، ونداءات موقع التصوير بين الأقسام.</p>
+      <dl>
+        <dt>الفكرة اللي بتخلي شغلك هو البطل</dt><dd>أول شاشة هي الريل كامل جوّه الفيوفايندر. صورتك بتظهر بعدها في «ملاحظة المخرج» بجملة واحدة عن الأربعتاشر سنة.</dd>
+        <dt>التفاعل</dt><dd>التايم كود في الأعلى بيجري مع التمرير، ومربع الفوكس بيقفل على أي فيلم تعدّي عليه، والأقسام بتبدأ بنداءات زي «هدوء في موقع التصوير» و«اللقطة ١ · أكشن» و«انتهى التصوير».</dd>
+        <dt>صورك المستخدمة</dt><dd>البورتريه جنب اللوح الأحمر، تصوير الفهيدي، اجتماع ما قبل الإنتاج، كرسي المخرج وجنبه كلام التواصل.</dd>
+        <dt>الإحساس</dt><dd>خلفية رمادي فاتح زي خلفية الاستوديو. أقرب واحد لعالم التصوير، وكمان أشهر فكرة بين مواقع المخرجين.</dd>
+      </dl>
+      <a class="open" href="lab-d.html">افتح الاقتراح D</a>
+    </div>
+  </article>
+
+</main>
+<footer class="wrap">اقتراحات للمراجعة فقط، ومش مربوطة بالموقع الأساسي. اختار واحد أو اجمع حاجات من أكتر من اقتراح، وأنا أنفّذه على الموقع.</footer>
+</body>
+</html>

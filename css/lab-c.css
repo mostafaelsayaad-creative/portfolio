@@ -1,0 +1,91 @@
+/* C · Keyhole. A dark room you are not supposed to be looking into. Scroll pushes you through the keyhole into the work;
+   the press arrives redacted, and the last room has a lamp that follows your hand. */
+.v-c{--ink:#070707;--ink-2:#131313;--ink-3:#242424;--paper:#EDEDEA;--mute:#9C9C97;--ember:#FF4A5A;--rose:var(--red);--cursor:#EDEDEA;--line:rgba(255,255,255,.1);--hot:var(--red);
+  --f-display:"Big Shoulders Display","Reem Kufi",system-ui,sans-serif;--f-body:"Hanken Grotesk","Readex Pro",system-ui,sans-serif}
+html[lang=ar] .v-c{--f-display:"Reem Kufi",system-ui,sans-serif;--f-body:"Readex Pro",system-ui,sans-serif}
+html:has(.v-c){background:#070707}
+.v-c{background:#070707;font-family:var(--f-body)}
+.v-c h1,.v-c h2,.v-c h3{font-family:var(--f-display);font-weight:800;letter-spacing:.005em;text-transform:uppercase}
+html[lang=ar] .v-c h1,html[lang=ar] .v-c h2,html[lang=ar] .v-c h3{text-transform:none;font-weight:700;letter-spacing:0}
+.v-c h2{font-size:clamp(40px,6vw,92px);line-height:.9}
+.v-c .film h3,.v-c .reel h3{letter-spacing:.01em}
+::selection{background:var(--red);color:#fff}
+.v-c .nav{background:rgba(7,7,7,.8);border-bottom-color:rgba(255,255,255,.08)}
+.v-c .brand i{background:var(--red-2)}
+.v-c .sec:nth-of-type(even):not(.ai-skin){background:#0C0C0C}
+
+.v-c #work .head .eyebrow,.v-c #press .head .eyebrow,.v-c #cases .head .eyebrow,.v-c #bts .head .eyebrow,.v-c #services .head>div>.eyebrow,.v-c .ai-in>.eyebrow,.v-c #contact .eyebrow{display:none}
+.v-c .eyebrow{font:600 12px var(--f-body);letter-spacing:.12em;color:var(--mute)}
+
+/* the narrator whispers: small, red, lower case */
+.v-c .jr{gap:6px}
+.v-c .jr-k{font:700 clamp(15px,1.3vw,18px) var(--f-body);color:var(--red-2);letter-spacing:.02em}
+.v-c .jr-t{font:400 clamp(17px,1.5vw,21px)/1.45 var(--f-body);color:#CFCFCA;font-style:italic}
+html[lang=ar] .v-c .jr-t{font-style:normal}
+
+/* hero: a keyhole. Without script or with reduced motion it is a still picture above the work */
+.hero-c{display:block;min-height:0;padding:0;overflow:visible;background:#070707}
+.hero-c::after{display:none}
+.kh-stage{position:relative;display:grid;background:#070707}
+.kh-photo{display:block;width:auto;height:min(86svh,900px);margin:0 auto;object-fit:contain}
+.kh-reel{position:relative;aspect-ratio:21/9;max-height:70svh;overflow:hidden}
+.kh-reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;filter:none}
+.kh-whisper{position:absolute;top:clamp(80px,12vh,140px);inset-inline-start:max(16px,4vw);max-width:30ch;z-index:3}
+.hero-c .kh-in{position:relative;z-index:3;padding-block:36px 64px}
+.kh-stage{grid-template-areas:"photo" "reel" "text"}
+.kh-photo{grid-area:photo}.kh-reel{grid-area:reel}.kh-in{grid-area:text}
+
+/* live: the room is a sticky stage and scroll walks you through the keyhole */
+.hero-c.kh-live{height:260svh}
+.kh-live .kh-stage{position:sticky;top:0;height:100svh;overflow:hidden;display:block}
+.kh-live .kh-reel{position:absolute;inset:0;aspect-ratio:auto;max-height:none;opacity:clamp(0,calc((var(--k,0) - .38) * 3.2),1)}
+.kh-live .kh-reel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,7,7,.4),rgba(7,7,7,0) 30%,rgba(7,7,7,.35) 60%,rgba(7,7,7,.95))}
+.kh-live .kh-photo{position:absolute;left:50%;top:50%;height:100svh;max-height:none;width:auto;transform-origin:50% 47%;
+  transform:translate(-50%,-50%) scale(calc(1 + var(--k,0) * var(--k,0) * 9));opacity:clamp(0,calc(1 - (var(--k,0) - .5) * 3.4),1);z-index:2;will-change:transform,opacity}
+.kh-live .kh-whisper{opacity:clamp(0,calc(1 - var(--k,0) * 6),1)}
+.hero-c.kh-live .kh-in{position:absolute;inset:auto 0 0 0;opacity:clamp(0,calc((var(--k,0) - .66) * 4),1);transform:translateY(calc((1 - clamp(0,calc((var(--k,0) - .66) * 4),1)) * 24px))}
+.v-c .name{font-size:clamp(64px,12vw,200px);line-height:.82;letter-spacing:.005em;max-width:none}
+.v-c .name span+span{color:var(--red-2)}
+.v-c .roles{display:block;margin-top:12px;font:600 14px var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:#CFCFCA}
+html[lang=ar] .v-c .roles{letter-spacing:0;text-transform:none}
+.v-c .lede{color:#CFCFCA}
+.kh-live .kh-in .facts{display:none}
+@media(max-width:700px){.kh-whisper{top:76px}}
+
+/* the work: black frames with a red edge on approach */
+.v-c .film,.v-c .reel,.v-c .clip,.v-c .sv,.v-c .clip-img,.v-c .screen,.v-c .deck,.v-c .thumbs img{border-radius:0}
+.v-c .film:focus-visible,.v-c .reel:focus-visible{border-radius:0}
+.v-c .film::before,.v-c .reel::before{content:"";position:absolute;inset:0;z-index:3;box-shadow:inset 0 0 0 0 var(--red-2);transition:box-shadow .35s cubic-bezier(.16,1,.3,1);pointer-events:none}
+.v-c .film:hover::before,.v-c .reel:hover::before,.v-c .film:focus-visible::before{box-shadow:inset 0 0 0 2px var(--red-2)}
+.v-c .film .client,.v-c .reel .client,.v-c .vw-client,.v-c .clip-meta{font-family:var(--f-body);font-weight:700;color:#FF6B78}
+.v-c .btn{border-radius:0;font-family:var(--f-body);text-transform:uppercase;letter-spacing:.08em;font-size:13.5px}
+html[lang=ar] .v-c .btn{text-transform:none;letter-spacing:0;font-size:15px}
+.v-c .btn-ghost{background:transparent}
+.v-c .lang,.v-c .tabs a{border-radius:0}
+.v-c .stats dd{color:var(--red-2);letter-spacing:0}
+.v-c .sec .head{border-top-color:rgba(255,255,255,.1)}
+
+/* press: declassified. Headlines sit under red bars until you point at them */
+.press-intro{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:center;margin-bottom:clamp(28px,4vw,48px)}
+.v-c .me.redacted{width:clamp(110px,11vw,170px)}
+.v-c .me.redacted img{aspect-ratio:2/3;filter:contrast(1.05)}
+.v-c .press-intro .jr{margin:0}
+.v-c .clip{background:#111;border-color:rgba(255,255,255,.08)}
+.v-c .clip-img img{filter:grayscale(1)}
+.v-c .clip-h{position:relative;justify-self:start;font-family:var(--f-body);font-weight:700;text-transform:none;letter-spacing:0}
+.v-c .clip-h::after{content:"";position:absolute;inset:-2px -4px;background:var(--red);transform-origin:right center;transition:transform .55s cubic-bezier(.7,0,.2,1)}
+html[dir=rtl] .v-c .clip-h::after{transform-origin:left center}
+.v-c .clip:hover .clip-h::after,.v-c .clip:focus-visible .clip-h::after,.v-c .clip.lit .clip-h::after{transform:scaleX(0)}
+.v-c .clip:hover .clip-img img,.v-c .clip:focus-visible .clip-img img{filter:none}
+@media(prefers-reduced-motion:reduce){.v-c .clip-h::after{display:none}}
+
+/* last room: a red-lit portrait, and a lamp that follows the pointer */
+.v-c #contact{border-top-color:rgba(255,255,255,.08)}
+.v-c .ct-h{font-size:clamp(48px,8vw,132px);line-height:.86}
+.v-c .me.rim{overflow:hidden}
+.v-c .me.rim img{aspect-ratio:3/4;object-position:center 30%}
+.v-c .me.rim .lamp{display:none}
+.v-c .me.rim.spot .lamp{display:block;position:absolute;inset:0;background:rgba(7,7,7,.78);-webkit-mask:radial-gradient(circle 190px at var(--lx,50%) var(--ly,38%),transparent 0,transparent 55%,#000 100%);mask:radial-gradient(circle 190px at var(--lx,50%) var(--ly,38%),transparent 0,transparent 55%,#000 100%)}
+.v-c .marquee{border-color:rgba(255,255,255,.06)}
+.kh-whisper .jr-t,.kh-whisper .jr-k{text-shadow:0 2px 14px #000,0 0 2px #000}
+@media(max-width:700px){.kh-whisper{top:64px;max-width:24ch}.kh-whisper .jr-t{font-size:16px}}

@@ -1,0 +1,105 @@
+/* B · Red thread. A descent down the spiral stair: the red rail is your progress, floors count down to a red door,
+   and the page is black and white until a film brings its own colour. */
+.v-b{--f-display:"Archivo","Readex Pro",system-ui,sans-serif;--f-body:"Archivo","Readex Pro",system-ui,sans-serif}
+html[lang=ar] .v-b{--f-display:"Readex Pro",system-ui,sans-serif;--f-body:"Readex Pro",system-ui,sans-serif}
+.v-b{font-family:var(--f-body);font-stretch:100%}
+.v-b h1,.v-b h2,.v-b h3{font-family:var(--f-display);font-stretch:118%;font-weight:760;letter-spacing:-.035em}
+html[lang=ar] .v-b h1,html[lang=ar] .v-b h2,html[lang=ar] .v-b h3{letter-spacing:0;font-weight:700}
+.v-b h2{font-size:clamp(34px,5vw,72px);line-height:.96}
+.v-b .film h3,.v-b .reel h3{font-stretch:100%;letter-spacing:-.02em}
+::selection{background:var(--red);color:#fff}
+
+/* old labels retire; the floor numbers do their job */
+.v-b #work .head .eyebrow,.v-b #press .head .eyebrow,.v-b #cases .head .eyebrow,.v-b #bts .head .eyebrow,.v-b #services .head>div>.eyebrow,.v-b .ai-in>.eyebrow,.v-b #contact .eyebrow{display:none}
+.v-b .eyebrow{font:600 12px var(--f-body);letter-spacing:.08em;color:var(--mute)}
+.v-b .ai-skin .eyebrow,.v-b .tdx .eyebrow{color:#BDBDB8}
+
+/* the rail: grows down the inline-start edge as you descend, with the floor beside its tip */
+.thread{position:fixed;z-index:45;top:0;bottom:0;inset-inline-start:clamp(8px,1.6vw,26px);width:2px;pointer-events:none}
+.thread i{position:absolute;inset:0;background:var(--red-2);transform-origin:top;transform:scaleY(var(--p,0))}
+.thread b{position:absolute;inset-inline-start:-5px;top:calc(var(--p,0) * 100%);width:12px;height:12px;margin-top:-6px;border-radius:50%;background:var(--red-2);box-shadow:0 0 0 4px rgba(224,36,58,.18)}
+.thread-floor{position:absolute;inset-inline-start:14px;top:calc(var(--p,0) * 100%);margin-top:-9px;font:700 12px/18px var(--f-body);font-stretch:125%;color:#fff;background:var(--red-2);padding:0 6px;border-radius:9px;direction:ltr;font-variant-numeric:tabular-nums}
+@media(max-width:700px){.thread-floor{display:none}.thread{inset-inline-start:4px}}
+
+/* floor labels */
+.v-b .jr{gap:8px}
+.v-b .jr-k{font:700 13px var(--f-body);font-stretch:125%;letter-spacing:.04em;text-transform:uppercase;color:var(--red)}
+html[lang=ar] .v-b .jr-k{letter-spacing:0;text-transform:none;font-size:14px}
+.v-b .jr-t{font:400 clamp(18px,1.7vw,24px)/1.35 var(--f-body);letter-spacing:-.01em;color:var(--paper);max-width:40ch}
+.v-b .ai .jr-k,.v-b .tdx .jr-k,.v-b .dark .jr-k{color:#FF5A6A}
+
+/* hero: the reel in black and white, a name in white, the narrator looking up from the stair */
+.hero-b{position:relative;min-height:min(920px,calc(100svh - 113px));display:grid;grid-template-rows:1fr auto;padding:0;color:#F1F1EF;--paper:#F1F1EF;background:#0A0A0A;overflow:hidden}
+.hero-b::after{display:none}
+.hb-reel{position:absolute;inset:0;z-index:0}
+.hb-reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08) brightness(.72);transition:filter 2.2s cubic-bezier(.16,1,.3,1)}
+.hero-b.colour .hb-reel video{filter:grayscale(0) brightness(.72)}
+.hb-reel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.35),rgba(10,10,10,0) 30%,rgba(10,10,10,.25) 55%,rgba(10,10,10,.92))}
+.hb-hint{position:absolute;z-index:1;top:22px;inset-inline-end:max(16px,3vw);font:500 13px var(--f-body);font-stretch:112%;color:#E6E6E2;opacity:.9}
+.hero-b.colour .hb-hint{color:#FF8A96}
+.hero-b .hb-in{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end;padding-block:110px 26px;width:100%}
+.v-b .name{font-size:clamp(56px,10.5vw,168px);line-height:.84;font-stretch:125%;font-weight:800;letter-spacing:-.05em;max-width:none}
+.v-b .name span{display:block}
+.v-b .name span+span{color:var(--red-2)}
+html[lang=ar] .v-b .name{letter-spacing:-.04em}
+.v-b .roles{display:block;margin-top:16px;font:600 14px var(--f-body);font-stretch:118%;letter-spacing:.06em;text-transform:uppercase;color:#E6E6E2}
+html[lang=ar] .v-b .roles{letter-spacing:0;text-transform:none}
+.hero-b .lede{color:#DADAD6}
+.hero-b .jr-k{color:#FF5A6A}
+.hero-b .jr-t{color:#F1F1EF;max-width:34ch}
+.me.spiral{width:clamp(150px,15vw,230px);border:6px solid #F1F1EF;background:#F1F1EF}
+.me.spiral img{aspect-ratio:2/3}
+.me.spiral figcaption{font:500 12.5px/1.35 var(--f-body);color:#111;margin:6px 2px 2px}
+.hero-b .facts{position:relative;z-index:1;border-top-color:rgba(255,255,255,.2);margin:0;padding-block:16px 26px}
+.hero-b .facts b{color:#fff}
+.hero-b .btn-ghost{border-color:rgba(255,255,255,.4);color:#fff}
+@media(max-width:700px){.hero-b .hb-in{grid-template-columns:1fr;padding-top:250px}.me.spiral{width:132px;position:absolute;top:64px;inset-inline-end:16px}}
+
+/* the work is grey until it is looked at */
+.v-b .film img,.v-b .reel img,.v-b .clip-img img,.v-b .vw-item img,.v-b .tdx-ph img{filter:grayscale(1) contrast(1.06);transition:filter .7s cubic-bezier(.16,1,.3,1),transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.v-b .film:hover img,.v-b .film:focus-visible img,.v-b .film.lit img,.v-b .reel:hover img,.v-b .reel:focus-visible img,.v-b .reel.lit img,
+.v-b .clip:hover img,.v-b .clip:focus-visible img,.v-b .vw-item:hover img,.v-b .vw-item[aria-current=true] img,.v-b .tdx-ph:hover img{filter:none}
+.v-b .film,.v-b .reel,.v-b .clip,.v-b .sv,.v-b .screen,.v-b .deck,.v-b .clip-img,.v-b .thumbs img{border-radius:6px}
+.v-b .film:focus-visible,.v-b .reel:focus-visible{border-radius:6px}
+.v-b .film .client,.v-b .reel .client,.v-b .vw-client,.v-b .clip-meta{font-family:var(--f-body);font-stretch:118%;font-weight:700}
+.v-b .film .dur{font-family:var(--f-body);background:rgba(10,10,10,.6)}
+.v-b .btn{border-radius:99px;font-stretch:112%}
+.v-b .tabs a{font-stretch:110%}
+.v-b .sec .head{border-top:2px solid var(--paper)}
+.v-b .sec.ai-skin .head{border-top-color:rgba(255,255,255,.3)}
+.v-b .stats dd{color:var(--red-2);font-stretch:125%}
+
+/* press: the narrator reads the reviews */
+.press-intro{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:end;margin-bottom:clamp(28px,4vw,48px)}
+.v-b .me.profile{width:clamp(120px,12vw,180px)}
+.v-b .me.profile img{aspect-ratio:2/3}
+.v-b .me.profile figcaption{font-size:13px;color:var(--mute);line-height:1.35}
+.v-b .press-intro .jr{margin:0}
+
+/* the long corridor: he keeps walking as you scroll */
+.walk{position:relative;padding-top:clamp(56px,8vw,110px)}
+.me.wallband{height:clamp(260px,42vw,520px);overflow:hidden;margin-bottom:clamp(28px,4vw,48px)}
+.me.wallband img{width:126%;max-width:none;height:100%;object-fit:cover;transform:translateX(calc(var(--w,.5) * -20%));will-change:transform}
+html.jsr .v-b .me.wallband[data-r]{transform:none}
+
+/* the lower floors are dark: cases, backstage, the rooms behind, and the ground floor */
+.v-b #cases,.v-b #bts,.v-b #services,.v-b #contact{background:#0A0A0A;color:#F1F1EF;--paper:#F1F1EF;--mute:#A7A7A3;--line:rgba(255,255,255,.14);--ink-2:#161616;--ink-3:#262626}
+.v-b #cases .jr-k,.v-b #bts .jr-k,.v-b #services .jr-k,.v-b #contact .jr-k{color:#FF5A6A}
+.v-b #cases .case-body p,.v-b #services .feat-text>p,.v-b #services .sv p,.v-b #services .pov-text p,.v-b #bts .head .sub,.v-b #services .head .sub{color:#BDBDB8}
+.v-b #services .sv{background:#161616;border-color:rgba(255,255,255,.1)}
+.v-b #services .ticks li{color:#F1F1EF}
+.v-b #services .btn-ghost,.v-b #contact .btn-ghost,.v-b #cases .btn-ghost{border-color:rgba(255,255,255,.35);color:#F1F1EF}
+.v-b #services .screen,.v-b #services .deck,.v-b #services .thumbs img{border-color:rgba(255,255,255,.12)}
+.v-b #contact .foot{color:#8E8E89}
+
+/* ground floor: the red door */
+.v-b #contact{border-top:0;padding-bottom:clamp(60px,8vw,110px)}
+.v-b .ct-h{font-size:clamp(42px,6.6vw,104px);font-stretch:118%}
+.v-b .me.door img{aspect-ratio:2/3;object-position:center 40%}
+.v-b .marquee{border-block:1px solid rgba(0,0,0,.14)}
+.hero-b .jr-k{color:#fff}
+@media(max-width:700px){.hb-hint{display:none}}
+@media(max-width:700px){.hero-b .hb-in{padding-top:280px}.me.spiral{width:112px;top:20px}}
+.thread-floor{background:var(--red)}
+.v-b #contact .grad,.v-b #cases .grad,.v-b #services .grad{color:var(--red-2)}
+.v-b #contact .lede,.v-b #cases .lede,.v-b #services .lede{color:#C9C9C4}

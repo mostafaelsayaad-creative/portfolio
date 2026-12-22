@@ -1,0 +1,118 @@
+/* A · Call sheet. The site reads like a shooting script: scene headings, stage directions, a red pen in the margin. */
+.v-a{--f-display:"Anybody","Readex Pro",system-ui,sans-serif;--f-body:"Readex Pro",system-ui,sans-serif;--f-mono:"Courier Prime","Courier New",monospace;--f-pen:"Covered By Your Grace","Aref Ruqaa",cursive}
+html[lang=ar] .v-a{--f-display:"Readex Pro",system-ui,sans-serif;--f-pen:"Aref Ruqaa",cursive;--f-mono:"Courier Prime","Readex Pro",monospace}
+.v-a{font-family:var(--f-body)}
+.v-a h1,.v-a h2,.v-a h3{font-family:var(--f-display);font-stretch:72%;font-weight:800;letter-spacing:-.01em;text-transform:uppercase}
+html[lang=ar] .v-a h1,html[lang=ar] .v-a h2,html[lang=ar] .v-a h3{text-transform:none;font-weight:700}
+.v-a h2{font-size:clamp(38px,5.6vw,80px);line-height:.92}
+.v-a .film h3,.v-a .reel h3{text-transform:none;font-stretch:85%;letter-spacing:0}
+::selection{background:var(--red);color:#fff}
+
+/* the old labels give way to scene headings */
+.v-a #work .head .eyebrow,.v-a #press .head .eyebrow,.v-a #cases .head .eyebrow,.v-a #bts .head .eyebrow,.v-a #services .head>div>.eyebrow,.v-a .ai-in>.eyebrow,.v-a #contact .eyebrow{display:none}
+.v-a .eyebrow{font:700 13px var(--f-mono);letter-spacing:.06em;color:var(--mute)}
+.v-a .ai-skin .eyebrow,.v-a .tdx .eyebrow{color:#BDBDB8}
+
+/* nav: the brand plus the scene you are in */
+.v-a .brand{font-family:var(--f-display);font-stretch:80%;text-transform:uppercase;letter-spacing:.01em}
+.v-a .brand i{background:var(--red);width:8px}
+.sc-now{font:700 13px var(--f-mono);color:var(--mute);white-space:nowrap;direction:ltr}
+.sc-now b{color:var(--red)}
+@media(max-width:600px){.sc-now span{display:none}}
+
+/* scene heading: a clapper stick that snaps shut, then a red pen underline */
+.v-a .jr{gap:10px}
+.v-a .jr-k{position:relative;font:700 clamp(13px,1.1vw,15px)/1.3 var(--f-mono);letter-spacing:.04em;text-transform:uppercase;padding-inline-start:60px;color:var(--paper)}
+html[lang=ar] .v-a .jr-k{letter-spacing:0;font-family:var(--f-body);font-weight:600}
+.v-a .jr-k::before{content:"";position:absolute;inset-inline-start:0;top:50%;width:46px;height:13px;margin-top:-7px;background:repeating-linear-gradient(-45deg,#111 0 7px,#F1F1EF 7px 14px);border:1.5px solid #111;transform-origin:left bottom;transform:rotate(-26deg);transition:transform .45s cubic-bezier(.7,0,.3,1) .15s}
+html[dir=rtl] .v-a .jr-k::before{transform-origin:right bottom;transform:rotate(26deg)}
+.v-a .jr.in .jr-k::before,html[dir=rtl] .v-a .jr.in .jr-k::before{transform:none}
+.v-a .jr-k::after{content:"";position:absolute;inset-inline-start:60px;bottom:-7px;width:min(360px,70%);height:8px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 8' preserveAspectRatio='none'%3E%3Cpath d='M2 5 C60 1 110 7 170 4 S260 2 298 5' fill='none' stroke='%23C8102E' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat 0 0/100% 100%;clip-path:inset(0 100% 0 0);transition:clip-path .9s cubic-bezier(.16,1,.3,1) .55s}
+html[dir=rtl] .v-a .jr-k::after{clip-path:inset(0 0 0 100%)}
+.v-a .jr.in .jr-k::after{clip-path:inset(0 0 0 0)}
+.v-a .jr-t{font:400 clamp(15px,1.35vw,18px)/1.55 var(--f-mono);color:#3A3A36;padding-inline-start:60px;max-width:64ch}
+html[lang=ar] .v-a .jr-t{font-family:var(--f-body)}
+.v-a .ai-skin .jr-k,.v-a .tdx .jr-k,.v-a .ai .jr-k{color:#F1F1EF}
+.v-a .ai-skin .jr-t,.v-a .tdx .jr-t,.v-a .ai .jr-t{color:#C9C9C4}
+.v-a .ai .jr-k::before,.v-a .tdx .jr-k::before{background:repeating-linear-gradient(-45deg,#F1F1EF 0 7px,#111 7px 14px);border-color:#F1F1EF}
+.v-a .jr-note,.pen{font:400 clamp(22px,2vw,28px)/1 var(--f-pen);color:var(--red);transform:rotate(-3deg);padding-inline-start:60px;margin-top:4px}
+html[lang=ar] .v-a .jr-note,html[lang=ar] .pen{font-size:clamp(20px,1.8vw,24px)}
+.v-a .jr-wrap{padding-top:clamp(56px,7vw,96px)}
+
+/* hero: the script page on the left, A-camera's monitor on the right */
+.hero-a{min-height:auto;display:block;padding-block:clamp(36px,5vw,72px) clamp(56px,6vw,90px);overflow:visible}
+.hero-a::after{display:none}
+.hero-a .wrap{padding-block:0}
+.sheet{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,64px);align-items:start}
+.v-a .name{font-size:clamp(64px,9.4vw,152px);line-height:.84;font-stretch:58%;font-weight:900;letter-spacing:-.02em;margin-top:18px;max-width:none}
+.v-a .name span{display:block}
+.v-a .name span+span{color:var(--red)}
+.v-a .roles{display:block;margin-top:18px;font:700 14px var(--f-mono);text-transform:uppercase;letter-spacing:.05em}
+html[lang=ar] .v-a .roles{font-family:var(--f-body);letter-spacing:0}
+.hero-a .lede{color:#3A3A36;margin-top:14px;max-width:44ch}
+.v-a .facts{border-top:1px dashed rgba(0,0,0,.3)}
+.v-a .facts b{color:var(--red);font-stretch:70%}
+.monitor{position:relative;margin-top:8px}
+.mon-bar{display:flex;justify-content:space-between;padding:8px 12px;background:#111;color:#BDBDB8;font:700 12px var(--f-mono);letter-spacing:.08em;direction:ltr}
+.mon-bar .tc{color:#fff}
+.mon-in{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden;border:10px solid #111;border-top:0}
+.mon-in video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;filter:none}
+.me.polaroid{position:absolute;width:34%;inset-inline-start:-8%;bottom:-16%;background:#fff;padding:9px 9px 30px;box-shadow:0 18px 40px rgba(0,0,0,.22);transform:rotate(-4deg)}
+.me.polaroid img{aspect-ratio:4/5}
+html.jsr .v-a .me.polaroid[data-r]{transform:rotate(-4deg) translateY(18px)}
+html.jsr .v-a .me.polaroid[data-r].in{transform:rotate(-4deg)}
+.pen-1{position:absolute;inset-inline-start:28%;bottom:-13%;padding:0;transform:rotate(-5deg)}
+.pen-1::before{content:"";display:inline-block;width:26px;height:14px;margin-inline-end:8px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 14'%3E%3Cpath d='M25 7 C17 4 10 9 3 7 M7 3 L2 7 L7 11' fill='none' stroke='%23C8102E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center/contain}
+html[dir=rtl] .pen-1::before{transform:scaleX(-1)}
+@media(max-width:900px){
+  .sheet{grid-template-columns:1fr}
+  .monitor{margin:24px 0 70px}
+  .me.polaroid{width:40%;inset-inline-start:-2%}
+  .pen-1{inset-inline-start:42%;bottom:-11%}
+}
+
+/* the work: cards as frames in a contact sheet */
+.v-a .film,.v-a .reel,.v-a .clip,.v-a .sv,.v-a .screen,.v-a .deck,.v-a .thumbs img,.v-a .clip-img,.v-a .pov-video video{border-radius:2px}
+.v-a .film:focus-visible,.v-a .reel:focus-visible{border-radius:2px}
+.v-a .film .client,.v-a .reel .client,.v-a .vw-client,.v-a .clip-meta{font-family:var(--f-mono);font-weight:700}
+.v-a .film .dur{font-family:var(--f-mono);border-radius:2px;background:rgba(0,0,0,.6)}
+.v-a .btn{border-radius:2px;font-family:var(--f-mono);font-weight:700;text-transform:uppercase;letter-spacing:.03em;font-size:14px}
+html[lang=ar] .v-a .btn{font-family:var(--f-body);text-transform:none;letter-spacing:0}
+.v-a .btn:hover{transform:none}
+.v-a .btn-hot:hover{background:#111}
+.v-a .btn-ghost:hover{background:#111;color:#fff;border-color:#111}
+.v-a .lang{border-radius:2px;font-family:var(--f-mono)}
+.v-a .tabs a{border-radius:2px;font-family:var(--f-mono);font-weight:700;font-size:12.5px;text-transform:uppercase}
+html[lang=ar] .v-a .tabs a{font-family:var(--f-body);text-transform:none;font-size:13px}
+.v-a .cur{border-radius:2px;font-family:var(--f-mono)}
+.v-a .sec .head{border-top:1px dashed rgba(0,0,0,.28)}
+.v-a .sec.ai-skin .head{border-top-color:rgba(255,255,255,.2)}
+.v-a .stats dd{color:var(--red);font-stretch:64%}
+.v-a .clip-h{font-stretch:90%;text-transform:none}
+.v-a .marquee{border-block:1px dashed rgba(0,0,0,.25)}
+
+/* photographs inside the scenes */
+.v-a .me.wide{margin:0 0 clamp(36px,5vw,64px)}
+.v-a .me.wide img{aspect-ratio:21/9;object-position:center 35%}
+.v-a .me.wide figcaption,.v-a .me figcaption{font:400 15px var(--f-mono);color:#55554F}
+html[lang=ar] .v-a .me figcaption{font-family:var(--f-body)}
+.v-a #services .me.wide img{object-position:center 30%}
+
+/* contact: the empty chair */
+.v-a #contact{border-top:1px dashed rgba(0,0,0,.3)}
+.v-a .ct-h{font-stretch:62%;font-size:clamp(44px,7vw,112px)}
+.v-a .me.chair img{aspect-ratio:4/5;object-position:24% center}
+.v-a .fade{margin-top:56px;text-align:end;font:700 16px var(--f-mono);letter-spacing:.1em}
+@media(max-width:900px){.v-a .me.chair img{aspect-ratio:16/10}}
+/* right-to-left: the polaroid hangs off the monitor's outer edge, away from the name */
+html[dir=rtl] .me.polaroid{inset-inline-start:auto;inset-inline-end:-8%;transform:rotate(4deg)}
+html.jsr[dir=rtl] .v-a .me.polaroid[data-r]{transform:rotate(4deg) translateY(18px)}
+html.jsr[dir=rtl] .v-a .me.polaroid[data-r].in{transform:rotate(4deg)}
+html[dir=rtl] .pen-1{inset-inline-start:auto;inset-inline-end:30%}
+@media(max-width:900px){html[dir=rtl] .me.polaroid{inset-inline-end:-2%}}
+/* the name stays in its own condensed Latin face in Arabic too */
+html[lang=ar] .v-a .name{font-family:"Anybody",sans-serif;font-stretch:58%;font-weight:900;text-transform:uppercase;letter-spacing:-.02em}
+html[lang=ar] .v-a .brand{font-family:"Anybody",sans-serif}
+/* phones: the monitor (the work) comes first, the script page after it */
+@media(max-width:900px){.sheet .monitor{order:-1;margin:0 0 64px}}
+@media(max-width:900px){.pen-1{inset-inline-start:44%;bottom:-24%}html[dir=rtl] .pen-1{inset-inline-end:44%}}
