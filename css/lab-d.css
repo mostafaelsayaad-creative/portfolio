@@ -232,3 +232,52 @@ html[lang=ar] .v-d .film .client,html[lang=ar] .v-d .reel .client{letter-spacing
   .bts-head{order:0;padding:40px 0 0}
   .keyhole img{height:auto;width:min(100%,420px);margin:-12px auto -24px}
 }
+
+/* the Superstar case keeps its picture and clock, in this page's two colours */
+.v-d .sbx{background:var(--soot)}
+.v-d .sbx::after{background:linear-gradient(180deg,var(--soot) 0%,rgba(10,10,10,.5) 22%,rgba(10,10,10,.85) 75%,var(--soot) 100%)}
+.v-d .sbx .eyebrow{color:#BDBDB8}
+.v-d .sbx .tdx-new,.v-d .btn-gold{background:var(--red);color:#fff}
+@media(hover:hover) and (pointer:fine){.v-d .btn-gold:hover{background:#9F0B24}}
+.v-d .sbx-h{font:700 clamp(46px,6vw,96px)/.92 var(--f-display);letter-spacing:0;color:#F4F4F2}
+html[lang=ar] .v-d .sbx-h{line-height:1.25}
+.v-d .sbx-h em{color:#DADAD6}
+.v-d .sbx .tdx-tag{color:#DADAD6}
+.v-d .sbx-clock{border-color:rgba(255,255,255,.14);background:rgba(10,10,10,.55)}
+.v-d .sbx-live i,.v-d .sbx .tdx-ph .rec i{background:var(--red-2);box-shadow:none}
+.v-d .sbx .tdx-note{color:#A7A7A3}
+.v-d .sbx .tdx-ph{border-color:#1A1A1A;background:#1A1A1A;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.1)}
+
+/* services: the corridor fills the frame, the words hang on its left wall, focus locks on the red door */
+.v-d .sv-d{padding-top:0}
+.door{position:relative;height:min(84svh,56vw);min-height:560px;overflow:hidden;container-type:inline-size;background:#050505;color:#F1F1EF;margin-bottom:clamp(48px,6vw,96px)}
+.door-img{position:absolute;left:0;width:100%;top:calc(50% - 82cqw)}
+.door-img img{display:block;width:100%;height:auto}
+.door::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#050505,rgba(5,5,5,0) 26%),linear-gradient(90deg,rgba(5,5,5,.72),rgba(5,5,5,.45) 30%,rgba(5,5,5,0) 46%)}
+.af-door{left:34%;top:40.4%;width:16.8%;height:27.4%;--l:22px}
+.jsr .af-door{opacity:1;transform:none}
+.door .wrap{position:relative;z-index:1;height:100%;max-width:none;padding-inline:7cqw;display:flex;align-items:center}
+.door-text{width:26cqw}
+.door .jr-k{background:#F1F1EF;color:#111}
+.door .jr-t{color:#DADAD6}
+.v-d .door h2{font-size:clamp(38px,4.5vw,84px);line-height:.94}
+html[lang=ar] .v-d .door h2{font-size:clamp(28px,2.9vw,54px);line-height:1.35}
+.door .sub{color:#D2D2CD;margin:18px 0 0}
+/* in Arabic the corridor is mirrored, so the words still get the dark wall */
+html[lang=ar] .door-img,html[lang=ar] .door::after{transform:scaleX(-1)}
+@media(prefers-reduced-motion:no-preference){
+  .jsr .af-door{opacity:0;transform:scale(1.2)}
+  .jsr .door:has(.in) .af-door{opacity:1;transform:none}
+}
+@media(max-width:900px){
+  .door{height:auto;min-height:0;padding-top:56px}
+  .door-img{position:relative;top:auto;order:2;width:100%;margin-top:-6%;aspect-ratio:1/1.12;overflow:hidden}
+  .door-img img{margin-top:-34%}
+  .door{display:flex;flex-direction:column}
+  .door .wrap{height:auto;width:100%;padding-inline:var(--gut,16px)}
+  .v-d .door h2,html[lang=ar] .v-d .door h2{font-size:clamp(34px,6vw,54px)}
+  .door-text{width:auto;max-width:560px}
+  .door::after{background:none}
+  .door-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#050505,rgba(5,5,5,0) 30%)}
+  .af-door{display:none}
+}

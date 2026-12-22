@@ -2,7 +2,9 @@
 
 Live at https://mostafaelsayaad-creative.github.io/portfolio/
 
-- `index.html`, `css/`, `js/`: the main site (film production and AI direction).
+- `index.html`, `css/site3.css`, `js/data.js`, `js/app2.js`, `js/viewfinder.js`: the main site (film production and AI direction). When a published CSS or JS file changes, raise its `?v=` number in `index.html`.
+- The design before December 2026 is kept at the git tag `before-redesign`.
+- `lab.html`, `lab-a.html` to `lab-c.html`, `css/lab-*.css`, `js/lab.js`: earlier design proposals, not linked from the site.
 - `ai/`: the AI studio site, kept as its own page at `/portfolio/ai/`.
 - `media/`: web-sized videos (`v/`), posters (`p/`), photos (`i/`, thumbnails in `t/`), covers (`c/`) and the two hero reels (`reel/`).
 - `tools/build_data.py`: scans `media/` and `ai/` and rewrites `js/data.js`. Project names, categories and credits are edited at the top of that file.
