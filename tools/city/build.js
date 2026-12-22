@@ -1,0 +1,1 @@
+require('esbuild').buildSync({entryPoints:['/home/claude/city/src/main.js'],bundle:true,minify:true,format:'iife',target:'es2020',loader:{'.json':'json'},outfile:'/home/claude/aisite/ai/city/city.js',legalComments:'none'});console.log(Math.round(require('fs').statSync('/home/claude/aisite/ai/city/city.js').size/1024)+' KB');

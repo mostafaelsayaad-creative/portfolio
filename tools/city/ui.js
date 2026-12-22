@@ -1,0 +1,13 @@
+const {chromium,devices}=require('playwright');(async()=>{const [,,out,dev,lang]=process.argv;const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-webgl','--ignore-gpu-blocklist','--enable-unsafe-swiftshader']});
+const o=dev==='m'?{...devices['iPhone 13'],deviceScaleFactor:1}:{viewport:{width:1440,height:810}};const c=await b.newContext(o);const p=await c.newPage();const e=[];p.on('pageerror',x=>e.push(x.message));p.on('console',m=>{if(m.type()==='error')e.push(m.text().slice(0,200))});p.on('response',r=>{if(r.status()>=400)e.push(r.status()+' '+r.url())});
+const shot=n=>p.screenshot({path:`${out}-${n}.jpg`,type:'jpeg',quality:80,timeout:120000});const over=async n=>{const r=await p.evaluate(()=>{const q=[...document.querySelectorAll('dialog[open] *')].filter(x=>x.scrollWidth>x.clientWidth+2&&getComputedStyle(x).overflowX==='visible'&&x.clientWidth>0&&getComputedStyle(x).display!=='inline').slice(0,4).map(x=>x.tagName+'.'+x.className+' '+x.textContent.slice(0,30));return [document.documentElement.scrollWidth-innerWidth,q]});if(r[0]>0||r[1].length)console.log('overflow',n,JSON.stringify(r))};
+await p.goto('http://localhost:8770/ai/city.html?hq'+(lang?'&lang='+lang:''));await p.waitForFunction(()=>document.body.classList.contains('ready'),null,{timeout:120000});
+await shot('start');await p.fill('#sent',lang?'صقر يحمل رسالة فوق برج زجاجي':'a falcon delivers a letter to a glass tower');await p.click('#go');await p.waitForTimeout(2500);await shot('in');
+const pan=async(n,f)=>{await p.evaluate(f);await p.waitForTimeout(1500);await shot(n);await over(n);await p.evaluate(()=>{const b=document.querySelector('#pB');if(b)b.scrollTop=700});await p.waitForTimeout(900);await shot(n+'2');await p.keyboard.press('Escape');await p.waitForTimeout(400)};
+const I=(i)=>`(()=>{const it=__city.items;__city.act(it[${JSON.stringify(i)}])})()`;
+for(const n of ['fixer','workshop','line','contracts','contact'])await pan(n,I(n));
+for(let i=0;i<7;i++)await pan('ser'+i,`__city.act(__city.SERIES[${i}])`);
+await p.evaluate(()=>__city.act(__city.FILMS[0]));await p.waitForTimeout(1500);await shot('film');await p.keyboard.press('Escape');
+await p.evaluate(I('still'));await p.waitForTimeout(1500);await shot('still');await p.keyboard.press('Escape');
+await p.click('#mapB');await p.waitForTimeout(700);await shot('map');await over('map');await p.keyboard.press('Escape');
+console.log(JSON.stringify(e.slice(0,8)));await b.close();})();
