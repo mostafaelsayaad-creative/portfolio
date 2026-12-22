@@ -12,8 +12,8 @@ const g = k => G[lang][k] ?? G.en[k], two = n => String(n).padStart(2, '0');
 const TABS = [['films', { en: 'Films', ar: 'الأفلام' }], ['series', { en: 'Series', ar: 'المسلسلات' }], ['shorts', { en: 'Shorts', ar: 'القصيرة' }], ['stills', { en: 'Key visuals', ar: 'الصور الرئيسية' }], ['about', T2('nAbout')], ['services', T2('nServices')], ['process', T2('nProcess')], ['packages', T2('nPackages')], ['contact', T2('ctEye')]];
 
 /* ---------- the work ---------- */
-const film = f => ({ id: f.id, client: f.client, title: f.title, line: f.seed, r: D.R[f.id], poster: `x/t/${f.id}.webp`, clip: `x/c/${f.id}.mp4?v=2`, src: `m/${f.id}.mp4`, cat: f.cat });
-const FILMS = D.FILMS.map(f => ({ ...film(f), poster: `x/p/${f.id}.webp?v=2` })), SHORTS = D.REELS.map(film);
+const film = f => ({ id: f.id, client: f.client, title: f.title, line: f.seed, r: D.R[f.id], poster: `x/t/${f.id}.webp`, clip: `x/c/${f.id}.mp4?v=3`, src: `m/${f.id}.mp4`, cat: f.cat });
+const FILMS = D.FILMS.map(f => ({ ...film(f), poster: `x/p/${f.id}.webp?v=3` })), SHORTS = D.REELS.map(film);
 const STILLS = D.STILLS.map(([id, c, ti, w, h]) => ({ id, client: c, title: ti, r: w / h, poster: `x/t/${id}.webp`, full: `i/${id}.jpg` }));
 const eps = l => l.map(x => ({ id: x.id, client: x.client, title: x.title, line: x.seed, n: x.n, poster: `p/${x.id}.jpg`, src: `m/${x.id}.mp4` })), deck = (p, n) => Array.from({ length: n }, (_, i) => `d/${p}-${two(i + 1)}.jpg`), mix = (a, b, s = ' ') => ({ en: D.T.en[a] + s + D.T.en[b], ar: D.T.ar[a] + s + D.T.ar[b] });
 const SERIES = [
@@ -69,7 +69,7 @@ document.addEventListener('pointermove', e => { if (!live || e.pointerType !== '
 if (touch) { let q = 0; const near = () => { q = 0; let best = null, bd = innerHeight * .3; $$('#wFilms .w,#wShorts .w').forEach(b => { const r = b.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return; const d = Math.abs(r.top + r.height / 2 - innerHeight * .5) + (Math.abs(r.left + r.width / 2 - innerWidth / 2)) * .12; if (d < bd) { bd = d; best = b; } }); scan(best); }; let h; addEventListener('scroll', () => { clearTimeout(h); h = setTimeout(near, 160); }, { passive: true }); }
 
 /* ---------- opening screen ---------- */
-const PICK = ['nahool', 'qafila169', 'rawaa', 'anthem'].map(i => FILMS.find(f => f.id === i)), sv = $('#scV'); let pi = 0, seen = true;
+const PICK = ['nahool', 'qafila169', 'rawaa', 'anthem', 'skechers'].map(i => FILMS.find(f => f.id === i)), sv = $('#scV'); let pi = 0, seen = true;
 function pick(i, by) {
   pi = (i + PICK.length) % PICK.length; const x = PICK[pi], s = $('#screen'); s.classList.remove('on', 'sw'); void s.offsetWidth; if (i !== 0 || by) s.classList.add('sw'); $('#scP').src = x.poster; $('#scP').alt = L(x.title); $('#scC').textContent = L(x.client); $('#scT').textContent = L(x.title); $('#scS').textContent = L(x.line);
   $('#picks').innerHTML = PICK.map((p, k) => `<button type="button" data-k="${k}" aria-pressed="${k === pi}">${k === pi ? '<i></i>' : ''}${esc(L(p.title))}</button>`).join(''); if (by && innerWidth <= 900) { const b = $('#picks').children[pi]; $('#picks').scrollTo({ left: b.offsetLeft - 20, behavior: 'smooth' }); }
