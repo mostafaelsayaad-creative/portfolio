@@ -213,3 +213,22 @@ html[lang=ar] .v-d .film .client,html[lang=ar] .v-d .reel .client{letter-spacing
 .v-d .viewer :where(button,video,img,.vw-item,a){border-radius:0}
 .v-d .viewer .vw-item,.v-d .viewer .vw-item img,.v-d .viewer .vw-photos img,.v-d .viewer .vw-photos button,.v-d .viewer video,.v-d .viewer .vw-close{border-radius:0}
 .v-d .viewer .vw-client{color:var(--red-2)}
+
+/* behind the scenes: a closed set, seen through the keyhole. The section is the same black as the photograph, so it has no edge */
+.v-d .bts-d{background:#050505;padding-top:clamp(24px,3vw,48px)}
+.bts-door{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;column-gap:clamp(24px,4vw,64px)}
+.bts-head{padding-bottom:clamp(40px,6vw,96px)}
+.bts-d .jr-k{background:#F1F1EF;color:#111}
+.bts-d .jr-t{color:#CFCFCA}
+.bts-head .sub{color:#B9B9B4;margin:16px 0 0}
+.keyhole img{display:block;width:auto;height:min(82svh,860px);object-fit:contain;mix-blend-mode:lighten;-webkit-mask:linear-gradient(90deg,#000 84%,transparent),linear-gradient(#000 88%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#000 84%,transparent),linear-gradient(#000 88%,transparent);mask-composite:intersect}
+@media(prefers-reduced-motion:no-preference){
+  html.jsr .keyhole[data-r]{opacity:1;transform:none;transition:none}
+  html.jsr .keyhole img{opacity:.12;transform:scale(1.04);transition:opacity .9s cubic-bezier(.77,0,.175,1) .15s,transform 1.1s var(--eo) .15s}
+  html.jsr .keyhole.in img{opacity:1;transform:none}
+}
+@media(max-width:900px){
+  .bts-door{grid-template-columns:minmax(0,1fr)}
+  .bts-head{order:0;padding:40px 0 0}
+  .keyhole img{height:auto;width:min(100%,420px);margin:-12px auto -24px}
+}
