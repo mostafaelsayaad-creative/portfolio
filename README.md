@@ -10,3 +10,8 @@ Live at https://mostafaelsayaad-creative.github.io/portfolio/
 - `tools/build_data.py`: scans `media/` and `ai/` and rewrites `js/data.js`. Project names, categories and credits are edited at the top of that file.
 
 To add a film: drop the mp4 in `media/v/<project number>/`, add a poster jpg with the same name in `media/p/<project number>/`, then run `python3 tools/build_data.py`.
+
+## AI portfolio pages (`/ai/`)
+- `ai/index.html`: the current live AI site.
+- `ai/new.html` + `ai/x/`: new design preview (work first, neon night theme). Not linked, noindex.
+- `ai/city.html` + `ai/city/`: DRAFT kept for later, a walkable 3D street. Source in `tools/city`. Not linked, noindex.
