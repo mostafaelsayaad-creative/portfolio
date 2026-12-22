@@ -40,7 +40,7 @@ function rows(list, W, want, gap) { // least squared distance from the wanted he
 }
 const tile = (id, x, st = '', w = 640, h = 360, extra = '') => `<button type="button" class="w" data-l="${id}" data-i="${LISTS[id].indexOf(x)}"${st ? ` style="${st}"` : ''}><span class="pic" style="aspect-ratio:${x.r}"><img src="${x.poster}" alt="" loading="lazy" decoding="async" width="${w}" height="${h}">${x.line ? '<span class="ret"></span>' : ''}</span><span class="cap"><em>${esc(L(x.client))}</em><strong>${esc(L(x.title))}</strong>${extra}</span></button>`;
 /* films: one lead, then a short row, so the eye always has somewhere to rest */
-const ORDER = [['lead', ['nahool']], ['r5', ['mainchar', 'mission', 'familyhall', 'doux', 'rarespawn']], ['lead flip', ['qafila169']], ['r3', ['suadwomen', 'anthem', 'adcb']], ['lead', ['rawaa']], ['r3', ['horses', 'skechers', 'ladies']]];
+const ORDER = [['lead', ['nahool']], ['r5', ['mainchar', 'mission', 'familyhall', 'doux', 'rarespawn']], ['lead flip', ['qafila169']], ['r3', ['suadwomen', 'anthem', 'adcb']], ['r2', ['raffa', 'rawaa']], ['r3', ['horses', 'skechers', 'ladies']]];
 function films() { $('#wFilms').innerHTML = ORDER.map(([c, ids]) => `<div class="fr ${c}">${ids.map(i => { const x = FILMS.find(f => f.id === i); return tile('wFilms', x, '', 640, Math.round(640 / x.r), `<span class="line">${esc(L(x.line))}</span>`); }).join('')}</div>`).join(''); }
 function rail() { const l = shown('wShorts'); $('#wShorts').innerHTML = l.map(x => tile('wShorts', x, '', 360, 640, `<span class="line">${esc(L(x.line))}</span>`)).join(''); $('#wShorts').scrollLeft = 0; count(); }
 const dir = () => lang === 'ar' ? -1 : 1;
