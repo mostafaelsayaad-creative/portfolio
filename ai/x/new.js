@@ -13,7 +13,7 @@ const TABS = [['films', { en: 'Films', ar: 'الأفلام' }], ['series', { en:
 
 /* ---------- the work ---------- */
 const film = f => ({ id: f.id, client: f.client, title: f.title, line: f.seed, r: D.R[f.id], poster: `x/t/${f.id}.webp`, clip: `x/c/${f.id}.mp4`, src: `m/${f.id}.mp4`, cat: f.cat });
-const FILMS = D.FILMS.map(f => ({ ...film(f), poster: `x/p/${f.id}.webp` })), SHORTS = D.REELS.map(film);
+const FILMS = D.FILMS.map(f => ({ ...film(f), poster: `x/p/${f.id}.webp?v=2` })), SHORTS = D.REELS.map(film);
 const STILLS = D.STILLS.map(([id, c, ti, w, h]) => ({ id, client: c, title: ti, r: w / h, poster: `x/t/${id}.webp`, full: `i/${id}.jpg` }));
 const eps = l => l.map(x => ({ id: x.id, client: x.client, title: x.title, line: x.seed, n: x.n, poster: `p/${x.id}.jpg`, src: `m/${x.id}.mp4` })), deck = (p, n) => Array.from({ length: n }, (_, i) => `d/${p}-${two(i + 1)}.jpg`), mix = (a, b, s = ' ') => ({ en: D.T.en[a] + s + D.T.en[b], ar: D.T.ar[a] + s + D.T.ar[b] });
 const SERIES = [

@@ -189,6 +189,7 @@ ai("seven-lives", "Seven Lives", "Original micro-drama", "drama",
    [("sevenlives", "Trailer")] + [(f"sl-ep{i}", f"Episode {i}") for i in range(1, 5)], MADE, line="Six lives spent. One kept.")
 ai("one-wish-before-dawn", "One Wish Before Dawn", "Original micro-drama", "drama", [("onewish", "Trailer")], MADE, line="Every wish has a price.")
 out[[p["id"] for p in out].index("nahool-the-floor-is-cream")]["loop"] = "ai/x/c/nahool.mp4"
+_n = out[[p["id"] for p in out].index("nahool-the-floor-is-cream")]; _n["cover"] = _n["videos"][0]["poster"] = "ai/p/nahool.jpg?v=2"   # new cover image, same file name
 out[[p["id"] for p in out].index("from-dockhand-to-dragon-king")]["cover"] = "ai/i/eb-keyart.jpg"
 out[-3]["cover"] = "ai/i/ss-keyart.jpg"; out[-2]["cover"] = "ai/i/sl-keyart.jpg"; out[-4]["cover"] = "ai/i/sp-keyart.jpg"
 
