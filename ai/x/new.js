@@ -165,5 +165,7 @@ $('#chips').onclick = e => { const b = e.target.closest('button'); if (!b) retur
 $('#lang').onclick = () => { lang = lang === 'ar' ? 'en' : 'ar'; try { localStorage.setItem('lang', lang); } catch (e) {} const y = scrollY / document.body.scrollHeight; words(); scrollTo({ top: y * document.body.scrollHeight, behavior: 'instant' }); };
 let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { count(); if (+$('#wStills').dataset.w !== Math.floor($('#wStills').clientWidth)) wall('wStills'); }, 160); });
 words();
-const jump = () => { const h = location.hash.slice(1), k = SERIES.findIndex(s => s.id === h); if (k >= 0) series(k, 1); else if (h && $('#' + CSS.escape(h))) $('#' + CSS.escape(h)).scrollIntoView(); }; addEventListener('hashchange', () => { if (SERIES.some(s => s.id === location.hash.slice(1))) jump(); }); jump();
+/* links shared from the previous site keep working */
+const OLD = { work: 'films', short: 'shorts', original: 'onewish' };
+const jump = () => { const raw = location.hash.slice(1), h = OLD[raw] || raw, k = SERIES.findIndex(s => s.id === h); if (k >= 0) series(k, 1); else if (h === 'why' || h === 'faq') $('.' + h).scrollIntoView(); else if (h && $('#' + CSS.escape(h))) $('#' + CSS.escape(h)).scrollIntoView(); }; addEventListener('hashchange', () => { const h = location.hash.slice(1); if (OLD[h] || h === 'why' || h === 'faq' || SERIES.some(s => s.id === h)) jump(); }); jump();
 })();

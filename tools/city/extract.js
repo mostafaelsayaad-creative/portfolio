@@ -1,3 +1,4 @@
+// Reads the previous design: run "git show 82b7a94:ai/index.html" to get that file first.
 // data for the city comes straight out of the live AI page, so the two never drift apart
 const fs=require('fs'),vm=require('vm');const A='/home/claude/aisite/ai/';
 const L=fs.readFileSync(A+'index.html','utf8').split('\n');const a=L.findIndex(x=>/^const T=\{/.test(x)),z=L.findIndex(x=>/^const WHENS=/.test(x));

@@ -12,6 +12,7 @@ Live at https://mostafaelsayaad-creative.github.io/portfolio/
 To add a film: drop the mp4 in `media/v/<project number>/`, add a poster jpg with the same name in `media/p/<project number>/`, then run `python3 tools/build_data.py`.
 
 ## AI portfolio pages (`/ai/`)
-- `ai/index.html`: the current live AI site.
-- `ai/new.html` + `ai/x/`: new design preview (yellow, black and paper grounds; films play inside the profile portrait). Not linked, noindex.
+- `ai/index.html` + `ai/x/`: the live AI site (yellow, black and paper grounds; films play inside the profile portrait). All text and project data are in `ai/x/data.js`.
+- `ai/new.html`: redirects to `/ai/` (it was the preview address).
+- The previous dark design is in git history: `git show 82b7a94:ai/index.html`.
 - `ai/city.html` + `ai/city/`: DRAFT kept for later, a walkable 3D street. Source in `tools/city`. Not linked, noindex.
