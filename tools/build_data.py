@@ -177,7 +177,7 @@ ai("sorbonne-abu-dhabi", "Sorbonne University Abu Dhabi", "Weaving Tomorrow", "a
 ai("icaur", "iCAUR", "Mission Complete", "ai", [("mission", "Mission Complete"), ("gameplay", ""), ("reev", ""), ("sf17", "")], DIR)
 ai("equestrian-heritage", "Equestrian heritage", "Heritage in Motion", "ai", [("horses", "Heritage in Motion"), ("hf0421", "")], DIR)
 ai("from-dockhand-to-dragon-king", "From Dockhand to Dragon King", "Original micro-drama", "drama",
-   [("eb-hook", "Teaser")] + [(f"eb-ep{i}", f"Episode {i}") for i in range(1, 4)], MADE, line="He was born to burn. She was born to stop him.")
+   [("eb-hook", "Teaser"), ("eb-ep1", "Episode 1"), ("eb-ep2", "Episode 2"), ("eb-ep3v3", "Episode 3"), ("eb-ep4", "Episode 4"), ("eb-ep5", "Episode 5")], MADE, line="He was born to burn. She was born to stop him.")
 ai("ten-thousand-drinks-to-revenge", "Ten Thousand Drinks to Revenge", "Branded micro-drama", "drama",
    [("td-hook", "Teaser"), ("td-ep1", "Episode 1"), ("td-ep2", "Episode 2")], MADE + ["Spec branded series. Mai Dubai is the example brand, not a commissioned campaign."], line="Framed in one hour. Thirty days to pour her way back.")
 ai("the-storm-prince", "The Storm Prince Refused His Bride for a Mortal", "Original micro-drama", "drama",
