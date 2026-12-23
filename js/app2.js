@@ -240,7 +240,7 @@
   P.forEach(function (p) { byId[p.id] = p; });
   // Mostafa's own film: has its own section, so it stays out of the project lists in data.js.
   byId['the-guy-who-figures-it-out'] = { id: 'the-guy-who-figures-it-out', client: 'Mostafa Elsayaad', title: 'The Guy Who Figures It Out', cats: [], images: [], credits: [],
-    videos: [{ src: 'media/film/the-guy-who-figures-it-out.mp4', poster: 'media/film/poster.jpg', w: 1280, h: 720, d: 148, t: '' }] };
+    videos: [{ src: 'media/film/the-guy-who-figures-it-out.mp4?v=2', poster: 'media/film/poster.jpg', w: 1280, h: 720, d: 148, t: '' }] };
   var inCat = function (c) { return P.filter(function (p) { return p.cats.indexOf(c) > -1; }); };
   var fmt = function (s) { return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); };
   var vTitle = function (p, v, i) {
