@@ -760,3 +760,44 @@ html[lang=ar] .door-img,html[lang=ar] .door::after{transform:scaleX(-1)}
 
 /* case figures that are words, not numbers */
 html[lang=ar] .case .stats dd.word{font-size:clamp(28px,2.8vw,40px);line-height:1.5}
+
+/* ---------- Mostafa's own film ---------- */
+.tri{display:inline-block;flex:none;border:6px solid transparent;border-left:10px solid currentColor;border-right:0}
+.hero-ctas .sm{display:none}
+.my-film{background:#0A0A0A;color:#fff;padding:clamp(44px,4.4vw,64px) 0 clamp(48px,5vw,72px)}
+.mf-top{display:flex;align-items:center;flex-wrap:wrap;gap:12px 18px}
+.my-film .jr-k{background:#F1F1EF;color:#111}
+.my-film .jr-t{color:#CFCFCA}
+html .v-d .my-film .mf-h{font:800 clamp(52px,8.02vw,118px)/.9 "Saira Condensed",system-ui,sans-serif;letter-spacing:0;text-transform:uppercase;white-space:nowrap;max-width:none;margin:22px 0;color:#fff}
+html[lang=ar] .v-d .my-film .mf-h{font:800 clamp(52px,8.02vw,118px)/.9 "Saira Condensed",system-ui,sans-serif;text-align:right}
+.mf-h em{font-style:normal;color:var(--red-2)}
+.mf-screen{position:relative;display:block;width:100%;aspect-ratio:16/9;padding:0;border:0;background:#000;overflow:hidden;cursor:pointer;color:#fff}
+.mf-screen img,.mf-screen video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mf-screen video{opacity:0;transition:opacity .24s ease}
+.mf-screen video.on{opacity:1}
+.mf-screen:focus-visible{outline:3px solid var(--red-2);outline-offset:4px}
+.mf-screen .btn{position:absolute;inset-inline-end:0;bottom:0;padding:18px 28px;font-size:20px}
+.mf-c{position:absolute;width:34px;height:34px;border:2px solid rgba(255,255,255,.9)}
+.mf-c.tl{top:18px;inset-inline-start:18px;border-inline-end:0;border-bottom:0}
+.mf-c.tr{top:18px;inset-inline-end:18px;border-inline-start:0;border-bottom:0}
+.mf-c.bl{bottom:18px;inset-inline-start:18px;border-inline-end:0;border-top:0}
+.mf-foot{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:22px}
+.mf-foot p{margin:0;font:400 19px/1.45 var(--f-body);color:#DADAD6}
+.mf-foot span{font:500 14px var(--f-mono);color:#BDBDB8;white-space:nowrap}
+.my-film+.marquee{border-top:0}
+@media(hover:hover) and (pointer:fine){.mf-screen:hover .btn-hot{background:#9F0B24}}
+@media(max-width:700px){
+  html .v-d .my-film .mf-h{font-size:16.2vw;white-space:normal;margin:18px 0 20px}
+  html[lang=ar] .v-d .my-film .mf-h{font-size:16.2vw}
+  .mf-h em{display:block}
+  .mf-foot span{justify-self:start}
+  .mf-screen{width:100vw;margin-inline:calc(50% - 50vw)}
+  .mf-screen .btn{padding:12px 18px;font-size:17px}
+  .mf-c{width:24px;height:24px}
+  .mf-foot{display:grid;gap:12px}
+  .hero-ctas{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .hero-ctas .btn{justify-content:center;text-align:center;padding-inline:8px}
+  .hero-ctas .btn-hot{grid-column:1/-1}
+  .hero-ctas .lg{display:none}
+  .hero-ctas .sm{display:inline}
+}

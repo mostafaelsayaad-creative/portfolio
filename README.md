@@ -7,6 +7,7 @@ Live at https://mostafaelsayaad-creative.github.io/portfolio/
 - `lab.html`, `lab-a.html` to `lab-c.html`, `css/lab-*.css`, `js/lab.js`: earlier design proposals, not linked from the site.
 - `ai/`: the AI studio site, kept as its own page at `/portfolio/ai/`.
 - `media/`: web-sized videos (`v/`), posters (`p/`), photos (`i/`, thumbnails in `t/`), covers (`c/`) and the two hero reels (`reel/`).
+- `media/film/`: Mostafa's own film (section `#film` on the main site, first film on the AI site's opening screen; preview for the AI site in `ai/x/c/myfilm.mp4`). It is not in `js/data.js`; its entry is in `js/app2.js` and `ai/x/data.js` (`MINE`).
 - `tools/build_data.py`: scans `media/` and `ai/` and rewrites `js/data.js`. Project names, categories and credits are edited at the top of that file.
 
 To add a film: drop the mp4 in `media/v/<project number>/`, add a poster jpg with the same name in `media/p/<project number>/`, then run `python3 tools/build_data.py`.

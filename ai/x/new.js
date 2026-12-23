@@ -69,14 +69,15 @@ document.addEventListener('pointermove', e => { if (!live || e.pointerType !== '
 if (touch) { let q = 0; const near = () => { q = 0; let best = null, bd = innerHeight * .3; $$('#wFilms .w,#wShorts .w').forEach(b => { const r = b.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return; const d = Math.abs(r.top + r.height / 2 - innerHeight * .5) + (Math.abs(r.left + r.width / 2 - innerWidth / 2)) * .12; if (d < bd) { bd = d; best = b; } }); scan(best); }; let h; addEventListener('scroll', () => { clearTimeout(h); h = setTimeout(near, 160); }, { passive: true }); }
 
 /* ---------- opening screen ---------- */
-const PICK = ['nahool', 'qafila169', 'rawaa', 'anthem', 'skechers'].map(i => FILMS.find(f => f.id === i)), sv = $('#scV'); let pi = 0, seen = true;
+const MINE = { ...film(D.MINE), r: 16 / 9, poster: 'x/p/myfilm.webp', clip: 'x/c/myfilm.mp4', src: '../media/film/the-guy-who-figures-it-out.mp4' };
+const PICK = [MINE, ...['nahool', 'qafila169', 'rawaa', 'anthem', 'skechers'].map(i => FILMS.find(f => f.id === i))], sv = $('#scV'); let pi = 0, seen = true;
 function pick(i, by) {
   pi = (i + PICK.length) % PICK.length; const x = PICK[pi], s = $('#screen'); s.classList.remove('on', 'sw'); void s.offsetWidth; if (i !== 0 || by) s.classList.add('sw'); $('#scP').src = x.poster; $('#scP').alt = L(x.title); $('#scC').textContent = L(x.client); $('#scT').textContent = L(x.title); $('#scS').textContent = L(x.line);
   $('#picks').innerHTML = PICK.map((p, k) => `<button type="button" data-k="${k}" aria-pressed="${k === pi}">${k === pi ? '<i></i>' : ''}${esc(L(p.title))}</button>`).join(''); if (by && innerWidth <= 900) { const b = $('#picks').children[pi]; $('#picks').scrollTo({ left: b.offsetLeft - 20, behavior: 'smooth' }); }
   if (calm || thrift) return; sv.src = x.clip; sv.onplaying = () => s.classList.add('on'); if (seen) sv.play().catch(() => {});
 }
 sv.ontimeupdate = () => { const i = $('#picks i'); if (i && sv.duration) i.style.transform = `scaleX(${sv.currentTime / sv.duration})`; }; sv.onended = () => pick(pi + 1);
-$('#picks').onclick = e => { const b = e.target.closest('button'); if (b) pick(+b.dataset.k, 1); }; $('#screen').onclick = () => play(FILMS, FILMS.indexOf(PICK[pi]));
+$('#picks').onclick = e => { const b = e.target.closest('button'); if (b) pick(+b.dataset.k, 1); }; $('#screen').onclick = () => PICK[pi] === MINE ? play([MINE], 0) : play(FILMS, FILMS.indexOf(PICK[pi]));
 new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (calm || thrift) return; seen ? sv.play().catch(() => {}) : sv.pause(); }, { threshold: .15 }).observe($('#screen'));
 
 /* ---------- series ---------- */

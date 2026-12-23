@@ -238,6 +238,9 @@
   var t = function (k) { return T[lang][k]; };
   var byId = {};
   P.forEach(function (p) { byId[p.id] = p; });
+  // Mostafa's own film: has its own section, so it stays out of the project lists in data.js.
+  byId['the-guy-who-figures-it-out'] = { id: 'the-guy-who-figures-it-out', client: 'Mostafa Elsayaad', title: 'The Guy Who Figures It Out', cats: [], images: [], credits: [],
+    videos: [{ src: 'media/film/the-guy-who-figures-it-out.mp4', poster: 'media/film/poster.jpg', w: 1280, h: 720, d: 148, t: '' }] };
   var inCat = function (c) { return P.filter(function (p) { return p.cats.indexOf(c) > -1; }); };
   var fmt = function (s) { return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); };
   var vTitle = function (p, v, i) {
@@ -553,6 +556,16 @@
     if (ivCur && ivCur._pv) play(ivCur._pv);
   }
   $('#vwClose').addEventListener('click', closeViewer);
+  // silent preview in the film section
+  (function () {
+    var v = $('#myFilmLoop'), seen = false; if (!v || reduce || !('IntersectionObserver' in window)) return;
+    v.addEventListener('playing', function () { v.classList.add('on'); });
+    new IntersectionObserver(function (es) {
+      seen = es[es.length - 1].isIntersecting;
+      if (seen && !dlg.open) { if (!v.src) v.src = v.getAttribute('data-src'); play(v); } else v.pause();
+    }, { threshold: 0.25 }).observe(v.parentNode);
+    dlg.addEventListener('close', function () { if (seen) play(v); });
+  })();
   dlg.addEventListener('cancel', function (e) { e.preventDefault(); closeViewer(); });
   $$('[data-open]').forEach(function (b) {
     b.addEventListener('click', function () {
