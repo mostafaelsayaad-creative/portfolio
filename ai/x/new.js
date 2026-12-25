@@ -69,7 +69,7 @@ document.addEventListener('pointermove', e => { if (!live || e.pointerType !== '
 if (touch) { let q = 0; const near = () => { q = 0; let best = null, bd = innerHeight * .3; $$('#wFilms .w,#wShorts .w').forEach(b => { const r = b.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return; const d = Math.abs(r.top + r.height / 2 - innerHeight * .5) + (Math.abs(r.left + r.width / 2 - innerWidth / 2)) * .12; if (d < bd) { bd = d; best = b; } }); scan(best); }; let h; addEventListener('scroll', () => { clearTimeout(h); h = setTimeout(near, 160); }, { passive: true }); }
 
 /* ---------- opening screen ---------- */
-const MINE = { ...film(D.MINE), r: 16 / 9, poster: 'x/p/myfilm.webp?v=2', clip: 'x/c/myfilm.mp4?v=2', src: '../media/film/the-guy-who-figures-it-out.mp4?v=3' };
+const MINE = { ...film(D.MINE), r: 16 / 9, poster: 'x/p/myfilm.webp?v=3', clip: 'x/c/myfilm.mp4?v=3', src: '../media/film/the-guy-who-figures-it-out.mp4?v=4' };
 const PICK = [MINE, ...['nahool', 'qafila169', 'rawaa', 'anthem', 'skechers'].map(i => FILMS.find(f => f.id === i))], sv = $('#scV'); let pi = 0, seen = true;
 function pick(i, by) {
   pi = (i + PICK.length) % PICK.length; const x = PICK[pi], s = $('#screen'); s.classList.remove('on', 'sw'); void s.offsetWidth; if (i !== 0 || by) s.classList.add('sw'); $('#scP').src = x.poster; $('#scP').alt = L(x.title); $('#scC').textContent = L(x.client); $('#scT').textContent = L(x.title); $('#scS').textContent = L(x.line);
